@@ -15,7 +15,7 @@ const ge = (a: A, k: string, v: number) => (n(a, k) ?? -Infinity) >= v;
 const le = (a: A, k: string, v: number) => (n(a, k) ?? Infinity) <= v;
 const row = (p: Product, k: string) => p.rows.find((r) => r.k === k)?.v;
 
-function budget(steps: number[], hint = '決まっていなければ「決めていない」で大丈夫です'): Question {
+function budget(steps: number[], hint = '金額が出なければ「安め」か「気にしない」で大丈夫です'): Question {
   return {
     id: 'budget',
     ask: 'ご予算はどれくらいですか？',
@@ -25,7 +25,9 @@ function budget(steps: number[], hint = '決まっていなければ「決めて
     noAny: true,
     options: [
       ...steps.map((v): Option => ({ id: String(v), label: `${yen(v)}まで`, budget: v })),
-      { id: 'none', label: '決めていない', budget: null },
+      // 抽象枠（本人指示 2026-12-10）。「気にしない」は旧「決めていない」と同じ働きなので置き換え（id 'none' はURL互換のため据え置き）
+      { id: 'cheap', label: '安め', sub: '条件に合う中で安いほうから', budget: null, cheap: true },
+      { id: 'none', label: '気にしない', sub: '予算でしぼらない', budget: null },
     ],
   };
 }

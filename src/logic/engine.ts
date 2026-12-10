@@ -7,6 +7,26 @@ export const SCORE_MARGIN = 2;
 export const MAX_PICKS = 4;
 /** 予算内が0件の時に出す予算外の数 */
 export const MAX_OVER = 2;
+/** 「安め」：価格の順位に付ける重み（いちばん安い＝+CHEAP_WEIGHT、いちばん高い＝0。下位半分だけ残すので実際は約+1.5〜+3） */
+export const CHEAP_WEIGHT = 3;
+/** 「安め」：残す件数の下限（候補がこれ以上ある時。最安1個だけにしない） */
+export const CHEAP_MIN = 2;
+
+/**
+ * 「安め」の定義（カテゴリ横断で同じ）：
+ * 条件（need）に合った候補を価格の安い順に並べ、安いほうから半分（端数切り上げ・最低 CHEAP_MIN 件、同じ価格は一緒に残す）を残す。
+ * 残した中で、好みの点数に「安さの順位」の点（0〜CHEAP_WEIGHT）を足して並べる。
+ */
+export function cheapHalf<T extends { p: Product }>(cands: T[]): { kept: T[]; bonus: (p: Product) => number; rankOf: (p: Product) => number } {
+  const prices = [...new Set(cands.map((x) => x.p.price))].sort((a, b) => a - b);
+  const sorted = [...cands].sort((a, b) => a.p.price - b.p.price);
+  const k = Math.min(sorted.length, Math.max(CHEAP_MIN, Math.ceil(sorted.length / 2)));
+  const cut = sorted.length ? sorted[k - 1].p.price : 0;
+  const kept = cands.filter((x) => x.p.price <= cut);
+  const bonus = (p: Product) => (prices.length < 2 ? CHEAP_WEIGHT : CHEAP_WEIGHT * (1 - prices.indexOf(p.price) / (prices.length - 1)));
+  const rankOf = (p: Product) => sorted.filter((x) => x.p.price < p.price).length + 1;
+  return { kept, bonus, rankOf };
+}
 
 export const yen = (n: number) => `¥${n.toLocaleString('ja-JP')}`;
 
@@ -86,12 +106,14 @@ export function diffsFromTop(p: Product, top: Product): string[] {
  * 2. 好み（score）の合計で並べる。同点は在庫あり→安い順
  * 3. 予算内から、1位との点差 SCORE_MARGIN 以内を最大4個
  * 4. 予算内が0件なら、予算外から安い順に最大2個（「予算を超えます」の札）
+ * 予算「安め」：3 の代わりに cheapHalf（安いほう半分に絞り、安さの点を足して並べる・最低2件）
  * 5. 条件で0件なら、どの答えを「特にない」にすると何件出るか（blockers）
  */
 export function recommend(logic: CategoryLogic, products: Product[], answers: Answers): Outcome {
   const picks = chosen(logic, answers);
   const budgetPick = picks.find(({ q }) => q.kind === 'budget');
   const budget = budgetPick?.o.budget ?? null;
+  const isCheap = !!budgetPick?.o.cheap;
   const withAddons = picks.some(({ o }) => o.withAddons);
   const pool = products.filter((p) => p.cat === logic.id && (withAddons || p.role === 'main'));
   const cond = picks.filter(({ q }) => q.kind !== 'budget');
@@ -105,13 +127,14 @@ export function recommend(logic: CategoryLogic, products: Product[], answers: An
       const n = pool.filter((p) => passes(p, rest)).length;
       if (n > 0) blockers.push({ qid: c.q.id, ask: c.q.short, label: c.o.label, count: n });
     }
-    return { picks: [], budgetRelaxed: false, budget, blockers };
+    return { picks: [], budgetRelaxed: false, budget, cheap: null, blockers };
   }
 
   const scored = cands.map((p) => ({
     p,
     score: cond.reduce((s, { o }) => s + (o.score ? o.score(p) : 0), 0),
   }));
+  const ch = isCheap ? cheapHalf(scored) : null;
   const reasonsOf = (p: Product, over: number) => {
     const rs: string[] = [];
     for (const { o } of cond) {
@@ -119,6 +142,10 @@ export function recommend(logic: CategoryLogic, products: Product[], answers: An
       if (w && !rs.some((r) => r.includes(w) || w.includes(r))) rs.push(w);
     }
     if (budget !== null && over === 0) rs.push(`ご予算（${yen(budget)}まで）の範囲内`);
+    if (ch) {
+      const r = ch.rankOf(p);
+      rs.push(cands.length === 1 ? '安め：条件に合うのはこの1件' : r === 1 ? `安め：条件に合う${cands.length}件の中でいちばん安い` : `安め：条件に合う${cands.length}件の中で安いほうから${r}番目`);
+    }
     if (rs.length === 0) rs.push(p.short);
     return rs;
   };
@@ -126,7 +153,12 @@ export function recommend(logic: CategoryLogic, products: Product[], answers: An
   const within = budget === null ? scored : scored.filter((x) => x.p.price <= budget);
   let chosenList: { p: Product; score: number }[];
   let relaxed = false;
-  if (within.length > 0) {
+  if (ch) {
+    const adj = ch.kept.map((x) => ({ p: x.p, score: x.score + ch.bonus(x.p) })).sort(rank);
+    const top = adj[0].score;
+    const near = adj.filter((x) => x.score >= top - SCORE_MARGIN);
+    chosenList = (near.length >= CHEAP_MIN ? near : adj.slice(0, CHEAP_MIN)).slice(0, MAX_PICKS);
+  } else if (within.length > 0) {
     within.sort(rank);
     const top = within[0].score;
     chosenList = within.filter((x) => x.score >= top - SCORE_MARGIN).slice(0, MAX_PICKS);
@@ -144,7 +176,7 @@ export function recommend(logic: CategoryLogic, products: Product[], answers: An
     return { p: x.p, score: x.score, reasons: reasonsOf(x.p, over), overBudget: over, diffs: [] };
   });
   for (let i = 1; i < out.length; i++) out[i].diffs = diffsFromTop(out[i].p, out[0].p);
-  return { picks: out, budgetRelaxed: relaxed, budget, blockers: [] };
+  return { picks: out, budgetRelaxed: relaxed, budget, cheap: ch ? { of: cands.length, kept: ch.kept.length } : null, blockers: [] };
 }
 
 /** 比較画面：各行で「この中でいちばん良い」商品の id（数値の行だけ。全員同じなら無し） */

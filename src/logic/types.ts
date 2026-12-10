@@ -45,8 +45,10 @@ export interface Option {
   score?: (p: Product) => number;
   /** おすすめ理由の1文（その商品に当てはまる時だけ返す）。スペックに書いてあることだけ */
   why?: (p: Product) => string | null | undefined;
-  /** 予算の質問：上限（円）。null＝決めていない */
+  /** 予算の質問：上限（円）。null＝気にしない（予算で絞らない） */
   budget?: number | null;
+  /** 予算の質問「安め」：条件に合う候補の中で価格の安いほう（下位半分）から、安さに重みを付けて出す */
+  cheap?: boolean;
   /** 付属品・周辺機器も候補に入れる */
   withAddons?: boolean;
 }
@@ -78,6 +80,8 @@ export interface Outcome {
   /** 予算内が0件で、予算外から出している */
   budgetRelaxed: boolean;
   budget: number | null;
+  /** 予算「安め」の時：条件に合った件数と、そこから残した安いほうの件数。それ以外は null */
+  cheap: { of: number; kept: number } | null;
   /** 0件の時：どの答えを変えると何件出るか */
   blockers: Blocker[];
 }

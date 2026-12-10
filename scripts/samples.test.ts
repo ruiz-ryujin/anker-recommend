@@ -9,7 +9,7 @@ const S: [string, string, Record<string, string>][] = [
   ['charger', 'スマホ1台・持ち歩き・予算3千', { what: 'phone', where: 'carry', cable: 'any', budget: '3000' }],
   ['charger', 'スマホ＋タブ・家・USB-Aも・5千', { what: 'multi', where: 'home', cable: 'a', budget: '5000' }],
   ['charger', 'ノートPC・持ち歩き・ケーブルほしい・1万', { what: 'laptop', where: 'carry', cable: 'want', budget: '10000' }],
-  ['charger', '4台以上を机で・決めていない', { what: 'many', where: 'home', cable: 'any', budget: 'none' }],
+  ['charger', '4台以上を机で・気にしない', { what: 'many', where: 'home', cable: 'any', budget: 'none' }],
   ['charger', '海外・スマホ・3千（予算超え）', { what: 'phone', where: 'abroad', cable: 'any', budget: '3000' }],
   ['battery', 'USB-C・2回・ケーブル不要・5千', { what: 'c', cap: '2', style: 'nocable', budget: '5000' }],
   ['battery', 'iPhone・2回・マグネット・決めてない', { what: 'c', cap: '2', style: 'magnet', budget: 'none' }],

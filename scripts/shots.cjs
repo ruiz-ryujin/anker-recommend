@@ -21,6 +21,9 @@ const SCENES = [
   ['09-results-empty', '#/earbuds/r?use=aware&form=cuff&prio=wlc&budget=none'],
   ['10-detail-projector', '#/projector/c?where=living&_ids=b25'],
   ['11-wizard-budget', '#/projector/q/budget?where=living&room=bright&res=any'],
+  ['13-wizard-budget-earbuds', '#/earbuds/q/budget?use=commute&prio=quiet'],
+  ['14-results-cheap-earbuds', '#/earbuds/r?use=commute&prio=quiet&budget=cheap'],
+  ['15-results-cheap-charger', '#/charger/r?what=phone&where=home&cable=c&budget=cheap'],
 ];
 
 (async () => {

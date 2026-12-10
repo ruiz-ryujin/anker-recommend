@@ -71,6 +71,14 @@ export function Results({ cat, logic, answers, data }: { cat: Category; logic: C
           <p className={s.relaxed} role="status"><Wallet aria-hidden="true" />ご予算（{yen(out.budget)}まで）に収まる商品はありません。条件に合うもののうち、ご予算に近いものを出しています。</p>
         )}
 
+        {out.cheap && out.picks.length > 0 && (
+          <p className={s.relaxed} role="status"><Wallet aria-hidden="true" />
+            {out.cheap.of === out.cheap.kept
+              ? `「安め」：条件に合う${out.cheap.of}件を、安いものほど上に出しています。`
+              : `「安め」：条件に合う${out.cheap.of}件のうち、安いほうの${out.cheap.kept}件から、安いものほど上に出しています。`}
+          </p>
+        )}
+
         {top && (
           <div className={s.layout}>
             <PickCard pick={top} rank={1} relaxed={out.budgetRelaxed} byId={byId} checked={data.meta.checked}
