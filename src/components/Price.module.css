@@ -1,0 +1,10 @@
+@layer components {
+  .wrap { display: grid; gap: var(--space-1); }
+  .price { display: flex; align-items: baseline; gap: var(--space-1); font-weight: var(--fw-num); line-height: 1.2; font-feature-settings: "palt"; }
+  .lg .price { font-size: var(--fs-display); }
+  .md .price { font-size: var(--fs-title); }
+  .sm .price { font-size: var(--fs-choice); font-weight: var(--fw-bold); }
+  .from { font-weight: var(--fw-bold); font-size: 0.6em; }
+  .tax { font-weight: var(--fw-regular); font-size: var(--fs-micro); color: var(--color-text-muted); margin-left: var(--space-1); }
+  .variants { font-size: var(--fs-small); line-height: 1.5; color: var(--color-text-muted); }
+}

@@ -1,0 +1,14 @@
+/* 接客ナビで足したトークンとレイアウトの共通部品（v3 のトークンはそのまま流用） */
+@layer tokens {
+  :root {
+    --wide-max: 1080px;      /* 結果・比較の最大幅（PC） */
+    --col-label: 88px;        /* 比較表の見出し列 */
+    --col-item: 168px;        /* 比較表の商品列（スマホ） */
+    --bottom-h: 80px;         /* 下端の固定領域 */
+  }
+}
+@layer base {
+  .page { width: 100%; max-width: var(--content-max); margin: 0 auto; padding: var(--space-6) var(--space-4) var(--space-12); }
+  .page-wide { width: 100%; max-width: var(--wide-max); margin: 0 auto; padding: var(--space-6) var(--space-4) var(--space-12); }
+  .sec-label { font-size: var(--fs-small); font-weight: var(--fw-bold); color: var(--color-text-muted); line-height: 1.5; }
+}

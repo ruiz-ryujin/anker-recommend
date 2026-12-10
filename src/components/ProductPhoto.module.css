@@ -1,0 +1,33 @@
+@layer components {
+  .plate {
+    position: relative;
+    display: grid;
+    place-items: center;
+    aspect-ratio: 1;
+    background: var(--color-photo-plate);
+    border-radius: var(--radius-tile);
+    overflow: hidden;
+    flex: none;
+  }
+  .plate img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    mix-blend-mode: multiply;
+    transition: opacity var(--dur-fade) var(--ease-out);
+  }
+  .plate[data-state="loading"] img { opacity: 0; }
+  .sm { width: 56px; border-radius: 10px; }
+  .md { width: 120px; }
+  .lg { width: min(220px, 60vw); }
+  .fill { width: 100%; }
+  .missing {
+    display: grid;
+    justify-items: center;
+    gap: var(--space-1);
+    color: var(--color-text-muted);
+    font-size: var(--fs-micro);
+  }
+  .missing svg { width: 24px; height: 24px; }
+  /* ダーク：写真台は明るい灰（白い島を「台」として1種類に統一） */
+}

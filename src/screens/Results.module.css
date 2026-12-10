@@ -1,0 +1,84 @@
+@layer components {
+  .page { display: grid; gap: var(--space-6); align-content: start; }
+  .hasBar { padding-bottom: calc(var(--bottom-h) + var(--space-12) + env(safe-area-inset-bottom)); }
+
+  /* 答えのチップ：タップでその質問に戻って変える */
+  .chips { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+  .chip {
+    display: inline-flex; align-items: center; gap: var(--space-2); min-height: 44px; padding: var(--space-1) var(--space-3);
+    border-radius: var(--radius-pill); border: 1px solid var(--color-line-strong); background: var(--color-bg);
+    font-size: var(--fs-small); line-height: 1.4; text-align: left;
+    transition: border-color var(--dur-fade) var(--ease-out), background-color var(--dur-fade) var(--ease-out);
+  }
+  .chip svg { width: 14px; height: 14px; color: var(--color-text-muted); flex: none; }
+  .chip:active { background: var(--color-bg-sunken); }
+  @media (hover: hover) { .chip:hover { border-color: var(--color-primary); } }
+  .chipK { color: var(--color-text-muted); }
+  .chipV { font-weight: var(--fw-bold); }
+  .muted { font-weight: var(--fw-regular); color: var(--color-text-muted); }
+
+  .relaxed { display: flex; gap: var(--space-2); padding: var(--space-3) var(--space-4); border-radius: var(--radius-control); background: var(--color-bg-sunken); font-size: var(--fs-small); line-height: 1.6; }
+  .relaxed svg { width: 18px; height: 18px; flex: none; margin-top: 2px; }
+
+  /* PC：1位（主役）を左、ほかの候補を右に */
+  .layout { display: grid; gap: var(--space-6); align-items: start; }
+  @media (min-width: 960px) { .layout { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: var(--space-8); } }
+  .others { display: grid; gap: var(--space-3); }
+
+  .card { display: grid; gap: var(--space-4); padding: var(--space-4); border-radius: var(--radius-tile); background: var(--color-bg-raised); border: 1px solid var(--color-line); }
+  /* 主役の面は1位カードだけ：青い2pxの枠 */
+  .hero { border: var(--border) solid var(--color-primary-strong); padding: var(--space-6) var(--space-4); }
+  @media (min-width: 960px) { .hero { position: sticky; top: calc(var(--topbar-h) + var(--space-6)); } }
+  .cardHead { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2); }
+  .rank { font-size: var(--fs-small); font-weight: var(--fw-bold); color: var(--color-text-muted); }
+  .rank1 { color: var(--color-on-primary); background: var(--color-primary); border-radius: var(--radius-chip); padding: 2px var(--space-3); }
+  .over { display: inline-flex; align-items: center; gap: var(--space-1); font-size: var(--fs-micro); font-weight: var(--fw-bold); border: 1px dashed var(--color-line-strong); border-radius: var(--radius-chip); padding: 2px var(--space-2); }
+  .over svg { width: 14px; height: 14px; }
+
+  .main { display: grid; grid-template-columns: auto 1fr; gap: var(--space-4); align-items: start; }
+  .hero .main { grid-template-columns: 1fr; justify-items: center; text-align: center; }
+  .hero .main > span { width: min(220px, 60vw); }
+  .compact .main > span { width: 88px; }
+  @media (min-width: 560px) {
+    .hero .main { grid-template-columns: auto 1fr; justify-items: start; text-align: left; }
+    .hero .main > span { width: 200px; }
+    .compact .main > span { width: 104px; }
+  }
+  .info { display: grid; gap: var(--space-2); min-width: 0; justify-items: inherit; }
+  .name { font-size: var(--fs-choice); font-weight: var(--fw-bold); line-height: 1.45; overflow-wrap: anywhere; }
+  .hero .name { font-size: var(--fs-ask); line-height: var(--lh-ask); }
+  .short { font-size: var(--fs-small); color: var(--color-text-muted); line-height: 1.5; }
+
+  .diffs { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+  .diffs li { font-size: var(--fs-small); line-height: 1.5; padding: 2px var(--space-2); border-radius: var(--radius-chip); background: var(--color-bg-sunken); }
+  .diffs li:first-child { font-weight: var(--fw-bold); }
+
+  .block { display: grid; gap: var(--space-2); }
+  .blockTitle { font-size: var(--fs-small); font-weight: var(--fw-bold); color: var(--color-text-muted); }
+  .reasons, .checks { display: grid; gap: var(--space-2); }
+  .reasons li, .checks li { display: grid; grid-template-columns: 20px 1fr; gap: var(--space-2); font-size: var(--fs-body); line-height: 1.6; }
+  .reasons svg { width: 20px; height: 20px; margin-top: 3px; color: var(--color-primary-text); }
+  .checks svg { width: 20px; height: 20px; margin-top: 3px; color: var(--color-text); }
+  .addons { font-size: var(--fs-small); color: var(--color-text-muted); line-height: 1.6; border-top: 1px solid var(--color-line); padding-top: var(--space-3); }
+
+  .actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-1) var(--space-4); border-top: 1px solid var(--color-line); padding-top: var(--space-2); }
+  .pickBox { display: inline-flex; align-items: center; gap: var(--space-2); min-height: var(--target-min); font-size: var(--fs-small); font-weight: var(--fw-bold); cursor: pointer; }
+  .pickBox input { width: 22px; height: 22px; accent-color: var(--color-primary); margin: 0; }
+  .link { display: inline-flex; align-items: center; gap: var(--space-1); min-height: var(--target-min); font-size: var(--fs-small); font-weight: var(--fw-bold); color: var(--color-primary-text); text-decoration: none; }
+  .link svg { width: 14px; height: 14px; }
+  .link:active { opacity: 0.7; }
+
+  .empty { display: grid; gap: var(--space-4); justify-items: center; text-align: center; padding: var(--space-8) 0; }
+  .emptyIcon { width: 40px; height: 40px; color: var(--color-text-muted); }
+  .emptyTitle { font-size: var(--fs-ask); font-weight: var(--fw-bold); line-height: var(--lh-ask); word-break: keep-all; overflow-wrap: anywhere; }
+  .emptyText { color: var(--color-text-muted); }
+  .blockers { display: grid; gap: var(--space-2); width: 100%; max-width: 480px; }
+
+  .bottom {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 10;
+    background: var(--color-bg); border-top: 1px solid var(--color-line); box-shadow: var(--shadow-sheet);
+    padding: var(--space-3) var(--space-4) calc(var(--space-3) + env(safe-area-inset-bottom));
+  }
+  .bottomInner { display: flex; gap: var(--space-3); align-items: center; max-width: var(--content-max); margin: 0 auto; }
+  .restart { flex: none; }
+}

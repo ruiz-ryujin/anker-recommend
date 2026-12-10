@@ -1,0 +1,34 @@
+@layer components {
+  .barTitle { display: inline-flex; align-items: center; gap: var(--space-2); color: var(--color-text); }
+  .barTitle svg { color: var(--color-primary-text); }
+  .qhead { display: grid; gap: var(--space-2); margin-bottom: var(--space-6); }
+  .step { font-size: var(--fs-small); color: var(--color-text-muted); font-weight: var(--fw-bold); }
+  .ask { font-size: var(--fs-title); line-height: var(--lh-title); font-weight: var(--fw-bold); word-break: keep-all; overflow-wrap: anywhere; font-feature-settings: "palt"; }
+  .ask:focus { outline: none; }
+  .hint { display: flex; gap: var(--space-2); font-size: var(--fs-small); color: var(--color-text-muted); line-height: 1.6; }
+  .hint svg { width: 16px; height: 16px; flex: none; margin-top: 3px; }
+
+  .options { display: grid; gap: var(--space-3); }
+  .opt {
+    width: 100%; min-height: 64px; display: grid; grid-template-columns: 1fr 24px; align-items: center; gap: var(--space-3);
+    padding: var(--space-3) var(--space-4);
+    background: var(--color-bg-raised); border: var(--border) solid var(--color-line); border-radius: var(--radius-tile);
+    box-shadow: 0 var(--lip) 0 var(--color-line); margin-bottom: var(--lip);
+    transition: transform var(--dur-fast) var(--ease-spring-fast), box-shadow var(--dur-fast) var(--ease-spring-fast), border-color var(--dur-fade) var(--ease-out), background-color var(--dur-fade) var(--ease-out);
+    touch-action: manipulation;
+  }
+  .opt:active { transform: translateY(var(--lip)); box-shadow: 0 0 0 var(--color-line); transition-duration: 0ms; }
+  @media (hover: hover) { .opt:hover { border-color: var(--color-primary); } }
+  .optText { display: grid; min-width: 0; }
+  .label { font-size: var(--fs-choice); font-weight: var(--fw-bold); line-height: 1.5; }
+  .sub { font-size: var(--fs-small); color: var(--color-text-muted); line-height: 1.5; }
+  .mark { display: grid; place-items: center; color: var(--color-text-muted); }
+  .mark svg { width: 20px; height: 20px; }
+  .on { border-color: var(--color-primary-strong); background: var(--color-primary-wash); box-shadow: 0 var(--lip) 0 var(--color-primary-lip); }
+  .on .mark { color: var(--color-primary-text); }
+  .on .mark svg { width: 24px; height: 24px; stroke-width: 3; }
+  /* 「わからない・特にない」：控えめ（点線・唇なし）。最後に置く */
+  .any { min-height: 56px; border-style: dashed; box-shadow: none; margin-bottom: 0; background: transparent; }
+  .any .label { font-weight: var(--fw-regular); color: var(--color-text-muted); }
+  .any:active { transform: none; background: var(--color-bg-sunken); }
+}

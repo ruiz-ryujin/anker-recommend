@@ -1,0 +1,6 @@
+@layer components {
+  .wrap { min-height: 100dvh; display: grid; place-content: center; justify-items: center; gap: var(--space-4); padding: var(--space-6) var(--space-4); text-align: center; }
+  .icon { width: 40px; height: 40px; color: var(--color-text-muted); }
+  .title { font-size: var(--fs-ask); line-height: var(--lh-ask); font-weight: var(--fw-bold); }
+  .text { color: var(--color-text-muted); max-width: 32em; }
+}

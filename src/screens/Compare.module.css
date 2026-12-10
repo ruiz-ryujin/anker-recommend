@@ -1,0 +1,47 @@
+@layer components {
+  .page { display: grid; gap: var(--space-4); }
+  .legend { display: flex; align-items: center; gap: var(--space-2); font-size: var(--fs-small); color: var(--color-text-muted); }
+  .legend svg { width: 16px; height: 16px; color: var(--color-primary-text); flex: none; }
+  .scroller { overflow-x: auto; margin: 0 calc(-1 * var(--space-4)); padding: 0 var(--space-4); -webkit-overflow-scrolling: touch; overscroll-behavior-x: contain; }
+  .scroller:focus-visible { outline-offset: -3px; }
+  .table { border-collapse: separate; border-spacing: 0; width: max-content; min-width: 100%; }
+  .table th, .table td { vertical-align: top; text-align: left; padding: var(--space-3); border-bottom: 1px solid var(--color-line); font-size: var(--fs-small); line-height: 1.6; }
+  /* 商品列は同じ幅（スマホは2列＋見出し列が見え、残りは横スクロール） */
+  .table td, .table .head { width: var(--col-item); min-width: var(--col-item); max-width: var(--col-item); }
+  .single td, .single .head { width: auto; min-width: 0; max-width: none; }
+  @media (min-width: 960px) { .table td, .table .head { width: 220px; min-width: 220px; max-width: 220px; } .single td, .single .head { width: auto; max-width: none; } }
+  /* 見出し列は横スクロールしても左に残す */
+  .table th[scope="row"], .corner {
+    position: sticky; left: calc(-1 * var(--space-4)); z-index: 1; background: var(--color-bg);
+    width: var(--col-label); min-width: var(--col-label); font-weight: var(--fw-bold); color: var(--color-text-muted);
+    box-shadow: 1px 0 0 var(--color-line);
+  }
+  .thSub { display: block; font-weight: var(--fw-regular); font-size: var(--fs-micro); }
+  .head { display: table-cell; font-weight: var(--fw-regular); }
+  .head > * + * { margin-top: var(--space-2); }
+  .head > span:first-child { max-width: 120px; margin: 0 auto; }
+  .pname { display: block; font-weight: var(--fw-bold); font-size: var(--fs-small); line-height: 1.45; overflow-wrap: anywhere; }
+  .section th { position: static; background: var(--color-bg-sunken); color: var(--color-text); font-size: var(--fs-small); padding: var(--space-2) var(--space-3); box-shadow: none; }
+  .list { display: grid; gap: var(--space-2); }
+  .list li { display: grid; grid-template-columns: 16px 1fr; gap: var(--space-2); }
+  .list svg { width: 16px; height: 16px; margin-top: 4px; }
+  .pro { color: var(--color-go-text); }
+  .con { color: var(--color-text-muted); }
+  .plain { display: grid; gap: var(--space-1); list-style: disc; padding-left: var(--space-4); }
+  .sup { display: grid; gap: var(--space-1); }
+  .sup li, .best { display: inline-flex; align-items: center; gap: var(--space-1); font-weight: var(--fw-bold); color: var(--color-primary-text); }
+  .sup svg, .best svg { width: 14px; height: 14px; flex: none; }
+  .best { display: flex; font-size: var(--fs-micro); margin-top: var(--space-1); }
+  .bestCell { background: var(--color-primary-wash); }
+  .na { color: var(--color-text-muted); }
+  .link { display: inline-flex; align-items: center; gap: var(--space-1); min-height: var(--target-min); font-weight: var(--fw-bold); color: var(--color-primary-text); text-decoration: none; }
+  .link svg { width: 14px; height: 14px; }
+  .note { font-size: var(--fs-micro); color: var(--color-text-muted); line-height: 1.5; }
+  .foot { font-size: var(--fs-micro); color: var(--color-text-muted); line-height: 1.6; }
+}
+@layer components {
+  /* 1件（詳細）は画面幅に収める：見出し列＋本文列 */
+  .table.single { width: 100%; table-layout: fixed; }
+  .single td, .single .head { overflow-wrap: anywhere; }
+  .single .head > span:first-child { max-width: 200px; margin: 0; }
+}

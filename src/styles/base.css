@@ -1,0 +1,82 @@
+@layer reset, tokens, base, components, utilities;
+
+@layer reset {
+  *, *::before, *::after { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body { min-height: 100dvh; }
+  img, svg { display: block; max-width: 100%; }
+  button, input, textarea, select { font: inherit; color: inherit; }
+  button { background: none; border: 0; padding: 0; cursor: pointer; text-align: inherit; }
+  h1, h2, h3, h4, p, ol, ul, figure, blockquote { margin: 0; padding: 0; }
+  ol, ul { list-style: none; }
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    font-size: 100%;
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+    -webkit-font-smoothing: antialiased;
+    -webkit-tap-highlight-color: transparent;
+    /* 和文組版（r2-03 §2）：効くブラウザでだけ効く */
+    line-break: strict;
+    text-autospace: normal;
+    text-spacing-trim: trim-start;
+  }
+  body {
+    background: var(--color-bg);
+    color: var(--color-text);
+    font-size: var(--fs-body);
+    line-height: var(--lh-body);
+    font-weight: var(--fw-regular);
+    font-feature-settings: normal;
+  }
+  #root { min-height: 100dvh; display: flex; flex-direction: column; }
+
+  :focus { outline: none; }
+  :focus-visible {
+    outline: 3px solid var(--color-focus);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+
+  /* 数字は等幅（r2-03 §3） */
+  .num { font-variant-numeric: tabular-nums; }
+
+  .visually-hidden {
+    position: absolute !important;
+    width: 1px; height: 1px; margin: -1px; padding: 0; border: 0;
+    overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap;
+  }
+
+  /* 英数字の塊・商品名を途中で折らない（r2-03 §2-3） */
+  .nb { white-space: nowrap; }
+  /* 文節で折る（NoBreakWords が <wbr> を入れる）。1文節が行より長い時だけ途中で折る */
+  .phr { word-break: keep-all; overflow-wrap: break-word; }
+
+  /* ---------- 画面遷移（View Transitions、r2-04 §3） ---------- */
+  ::view-transition-old(root),
+  ::view-transition-new(root) {
+    animation-duration: var(--dur-slow);
+  }
+  html[data-nav="forward"]::view-transition-old(root) { animation: vt-out-left var(--dur-slow) var(--ease-spring-slow) both; }
+  html[data-nav="forward"]::view-transition-new(root) { animation: vt-in-right var(--dur-slow) var(--ease-spring-slow) both; }
+  html[data-nav="back"]::view-transition-old(root) { animation: vt-out-right var(--dur-slow) var(--ease-spring-slow) both; }
+  html[data-nav="back"]::view-transition-new(root) { animation: vt-in-left var(--dur-slow) var(--ease-spring-slow) both; }
+  html[data-nav="finish"]::view-transition-old(root) { animation: vt-out-down var(--dur-slow) var(--ease-spring-slow) both; }
+  html[data-nav="finish"]::view-transition-new(root) { animation: vt-fade-in var(--dur-slow) var(--ease-out) both; }
+
+  @keyframes vt-out-left { to { transform: translateX(-8%); opacity: 0; } }
+  @keyframes vt-in-right { from { transform: translateX(8%); opacity: 0; } }
+  @keyframes vt-out-right { to { transform: translateX(8%); opacity: 0; } }
+  @keyframes vt-in-left { from { transform: translateX(-8%); opacity: 0; } }
+  @keyframes vt-out-down { to { transform: translateY(4%); opacity: 0; } }
+  @keyframes vt-fade-in { from { opacity: 0; } }
+
+  @media (prefers-reduced-motion: reduce) {
+    html[data-nav]::view-transition-old(root) { animation: vt-fade-out 150ms var(--ease-out) both; }
+    html[data-nav]::view-transition-new(root) { animation: vt-fade-in 150ms var(--ease-out) both; }
+    @keyframes vt-fade-out { to { opacity: 0; } }
+  }
+}

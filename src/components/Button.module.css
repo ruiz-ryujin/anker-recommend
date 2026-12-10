@@ -1,0 +1,71 @@
+@layer components {
+  .btn {
+    --bg: var(--color-primary);
+    --fg: var(--color-on-primary);
+    --lip-color: var(--color-primary-lip);
+    --edge: transparent;
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-2);
+    min-height: var(--target-min);
+    padding: 0 var(--space-6);
+    border-radius: var(--radius-control);
+    border: var(--border) solid var(--edge);
+    background: var(--bg);
+    color: var(--fg);
+    font-weight: var(--fw-bold);
+    font-size: var(--fs-choice);
+    line-height: 1.2;
+    font-feature-settings: "palt";
+    letter-spacing: 0.02em;
+    box-shadow: 0 var(--lip) 0 var(--lip-color);
+    margin-bottom: var(--lip);
+    transform: translateY(0);
+    transition:
+      transform var(--dur-fast) var(--ease-spring-fast),
+      box-shadow var(--dur-fast) var(--ease-spring-fast),
+      background-color var(--dur-fade) var(--ease-out),
+      color var(--dur-fade) var(--ease-out);
+    user-select: none;
+    -webkit-user-select: none;
+    touch-action: manipulation;
+  }
+  .lg { min-height: var(--button-h); width: auto; }
+  .md { min-height: var(--target-min); padding: 0 var(--space-4); font-size: var(--fs-body); }
+  .block { width: 100%; }
+  .label { min-width: 0; }
+  .icon { display: inline-flex; flex: none; }
+  .icon svg { width: 20px; height: 20px; }
+
+  /* 押下：唇の厚みぶん沈む。押す瞬間は即時、戻りはバネ */
+  .btn:active:not(:disabled) {
+    transform: translateY(var(--lip));
+    box-shadow: 0 0 0 var(--lip-color);
+    transition-duration: 0ms;
+  }
+  @media (hover: hover) {
+    .btn:hover:not(:disabled) { filter: brightness(1.04); }
+  }
+
+  .primary { --bg: var(--color-primary); --fg: var(--color-on-primary); --lip-color: var(--color-primary-lip); }
+  .onHero { --bg: var(--color-hero-btn); --fg: var(--color-hero-btn-text); --lip-color: var(--color-hero-btn-lip); }
+  .go { --bg: var(--color-go); --fg: var(--color-on-go); --lip-color: var(--color-go-lip); }
+  .neutral { --bg: var(--color-neutral-btn); --fg: var(--color-on-neutral); --lip-color: var(--color-neutral-btn-lip); }
+  .secondary { --bg: var(--color-bg-raised); --fg: var(--color-text); --lip-color: var(--color-line); --edge: var(--color-line); }
+  .ghost {
+    --bg: transparent; --fg: var(--color-text); --lip-color: transparent;
+    box-shadow: none; margin-bottom: 0; padding: 0 var(--space-3);
+  }
+  .ghost:active:not(:disabled) { transform: none; background: var(--color-bg-sunken); }
+
+  .btn:disabled {
+    --bg: var(--color-bg-sunken);
+    --fg: var(--color-text-muted);
+    --lip-color: var(--color-line);
+    --edge: transparent;
+    cursor: not-allowed;
+  }
+  .ghost:disabled { --bg: transparent; }
+}

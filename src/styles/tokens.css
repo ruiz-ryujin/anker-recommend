@@ -1,0 +1,239 @@
+/*
+ * トークン（primitive → semantic）。コンポーネントは semantic 以降だけを参照する。
+ * 根拠：design-study/round2-anker/design-plan.md §1（2026-12-09 16:15 本人の方向修正で「白×青」に改訂）、notes/r2-03〜r2-06
+ * 色の名前：紙 Paper／墨 Ink（紺寄り）／線 Line／青 Blue（主色）／正解 Go／不正解 Stop
+ * 充電イエローは主役から外した（本人「良さが消えた」）。青は Anker 公式のシアン系（#00A9E0 前後）とは
+ * 色相・明度をずらした深いロイヤルブルーで、ロゴの丸写しにしない。
+ */
+@layer tokens {
+  :root {
+    /* ---------- primitive（直接使わない） ---------- */
+    --p-white: #ffffff;
+    --p-mist-50: #f2f6fb;   /* 青みの紙（沈んだ面） */
+    --p-mist-100: #e8eef6;
+    --p-mist-200: #d9e2ec;  /* 線 */
+    --p-mist-400: #7a8ba0;  /* 強い線 白地 3.5:1 */
+    --p-ink-600: #4e5d70;   /* 二次の文字 白地 6.7:1 */
+    --p-ink-900: #0f1b2d;   /* 墨（紺） 白地 17.3:1 */
+    --p-night-950: #0a1019;
+    --p-night-900: #0e1621;
+    --p-night-800: #152030;
+    --p-night-600: #2a3a4f;
+    --p-night-500: #6b7d95;
+    --p-night-300: #9fb0c4;
+    --p-night-100: #e8eef6;
+    --p-blue-50: #ebf2fe;
+    --p-blue-100: #e3edfd;
+    --p-blue-300: #7db0ff;
+    --p-blue-400: #5b9bff;
+    --p-blue-600: #1262e0;  /* 主色。白文字 5.5:1、白地の文字 5.5:1 */
+    --p-blue-700: #0b4ab0;  /* 唇 */
+    --p-blue-800: #1a4fb0;  /* ダークのヒーロー面（白文字 7.5:1） */
+    --p-blue-night-wash: #12243f;
+    --p-go-600: #15803d;
+    --p-go-800: #0f6e35;
+    --p-go-50: #e7f6ec;
+    --p-go-300: #4ade80;
+    --p-go-dark-wash: #16301f;
+    --p-stop-500: #d23b3b;
+    --p-stop-700: #b42323;
+    --p-stop-50: #fdeded;
+    --p-stop-300: #ff7a7a;
+    --p-stop-dark-wash: #3a1c1c;
+
+    /* ---------- semantic：ライト ---------- */
+    color-scheme: light;
+    --color-bg: var(--p-white);            /* 紙：主の面 */
+    --color-bg-sunken: var(--p-mist-50);   /* 紙：PC の地・沈んだ面（わずかに青み） */
+    --color-bg-raised: var(--p-white);     /* シート・ポップオーバー */
+    --color-text: var(--p-ink-900);        /* 墨 17:1 */
+    --color-text-muted: var(--p-ink-600);  /* 墨（二次）6.7:1 */
+    --color-line: var(--p-mist-200);       /* 線：枠・唇 */
+    --color-line-strong: var(--p-mist-400);/* 線（強）3.5:1 */
+    --color-photo-plate: transparent;      /* 写真の台（ライトは透明＝下の面の色に溶ける。multiply で白背景が消える） */
+
+    /* 青：押す所（主ボタン）・選択中の印・進んだ量（進捗・電池）・ホームの主役の面 */
+    --color-primary: var(--p-blue-600);
+    --color-primary-lip: var(--p-blue-700);
+    --color-on-primary: var(--p-white);
+    --color-primary-strong: var(--p-blue-600);  /* 選択中の枠 白地 5.5:1 */
+    --color-primary-text: var(--p-blue-600);    /* 白地・洗いに置く青の文字 4.9:1 以上 */
+    --color-primary-wash: var(--p-blue-50);
+    /* ホームの主役（青い面の上の白） */
+    --color-hero-bg: var(--p-blue-600);
+    --color-hero-text: var(--p-white);
+    --color-hero-muted: var(--p-blue-100);      /* 青面の上 4.6:1 */
+    --color-hero-btn: var(--p-white);
+    --color-hero-btn-text: var(--p-blue-600);
+    --color-hero-btn-lip: var(--p-blue-700);
+    --color-hero-track: rgb(255 255 255 / 0.28);
+
+    --color-go: var(--p-go-600);
+    --color-go-lip: var(--p-go-800);
+    --color-go-text: var(--p-go-800);
+    --color-go-wash: var(--p-go-50);
+    --color-on-go: var(--p-white);
+
+    --color-stop: var(--p-stop-500);
+    --color-stop-text: var(--p-stop-700);
+    --color-stop-wash: var(--p-stop-50);
+    --color-on-stop: var(--p-white);
+
+    --color-neutral-btn: var(--p-ink-900);  /* 不正解時の「次へ」など中立の主ボタン */
+    --color-neutral-btn-lip: #000000;
+    --color-on-neutral: var(--p-white);
+    --color-focus: var(--p-blue-600);
+    --color-scrim: rgb(15 27 45 / 0.32);
+    --shadow-sheet: 0 -8px 24px rgb(15 27 45 / 0.08);
+
+    /* ---------- 書体（r2-03） ---------- */
+    --font-sans: "Figtree Variable", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP Variable", "Noto Sans CJK JP", system-ui, sans-serif;
+    --fs-display: 2rem;    /* 32 結果の数字 */
+    --fs-title: 1.5rem;    /* 24 */
+    --fs-ask: 1.25rem;     /* 20 問い */
+    --fs-choice: 1.0625rem;/* 17 選択肢・ボタン */
+    --fs-body: 1rem;       /* 16 */
+    --fs-small: 0.875rem;  /* 14 */
+    --fs-micro: 0.75rem;   /* 12 */
+    --lh-tight: 1.25;
+    --lh-title: 1.35;
+    --lh-ask: 1.5;
+    --lh-body: 1.75;
+    --fw-regular: 400;
+    --fw-bold: 700;
+    --fw-num: 800;
+
+    /* ---------- 間隔（4/8 の階段だけ） ---------- */
+    --space-1: 4px;
+    --space-2: 8px;
+    --space-3: 12px;
+    --space-4: 16px;
+    --space-6: 24px;
+    --space-8: 32px;
+    --space-10: 40px;
+    --space-12: 48px;
+
+    /* ---------- 角丸（役割で固定。Duolingo 実測 16/12 に合わせる） ---------- */
+    --radius-chip: 8px;
+    --radius-control: 12px;
+    --radius-tile: 16px;
+    --radius-sheet: 20px;
+    --radius-pill: 999px;
+
+    /* ---------- 押せる面の唇（r2-06 §1-1） ---------- */
+    --lip: 4px;
+    --lip-small: 2px;
+    --border: 2px;
+
+    /* ---------- サイズ ---------- */
+    --target-min: 48px;
+    --button-h: 52px;
+    --content-max: 640px;
+    --topbar-h: 56px;
+
+    /* ---------- モーション（r2-04。M3 Standard のバネを linear() にしたもの） ---------- */
+    --dur-fast: 210ms;  /* k1400 ζ0.9 */
+    --dur-base: 280ms;  /* k700 ζ0.9 */
+    --dur-slow: 410ms;  /* k300 ζ0.9 */
+    --dur-pop: 400ms;   /* k800 ζ0.6（行き過ぎ 9%。✓ の出現だけ） */
+    --dur-fade: 180ms;
+    --ease-spring-fast: linear(0, 0.022 2.4%, 0.086 5.6%, 0.174 8.9%, 0.487 19.3%, 0.571 22.5%, 0.646 25.8%, 0.711 29%, 0.779 33%, 0.823 36.2%, 0.868 40.3%, 0.909 45.1%, 0.939 49.9%, 0.963 55.6%, 0.978 61.2%, 0.996 75.7%, 1);
+    --ease-spring: linear(0, 0.006 1.2%, 0.026 3%, 0.058 4.7%, 0.098 6.5%, 0.176 9.5%, 0.482 20.1%, 0.572 23.6%, 0.651 27.2%, 0.719 30.7%, 0.776 34.3%, 0.824 37.8%, 0.863 41.4%, 0.904 46.1%, 0.934 50.8%, 0.958 56.1%, 0.976 62.1%, 0.995 76.2%, 1);
+    --ease-spring-slow: linear(0, 0.008 1.6%, 0.027 3.2%, 0.096 6.9%, 0.178 10.1%, 0.478 21%, 0.567 24.6%, 0.645 28.2%, 0.706 31.5%, 0.765 35.1%, 0.814 38.7%, 0.855 42.4%, 0.898 47.2%, 0.929 52.1%, 0.954 57.3%, 0.973 63.4%, 0.994 77.5%, 1);
+    --ease-pop: linear(0, 0.007 0.8%, 0.031 2.1%, 0.069 3.3%, 0.119 4.6%, 0.243 7%, 0.634 14.1%, 0.754 16.6%, 0.84 18.7%, 0.912 20.7%, 0.98 23.2%, 1.03 25.7%, 1.063 28.2%, 1.087 31.9%, 1.088 36.1%, 1.016 52.7%, 0.994 62.6%, 1);
+    --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+    --ease-in: cubic-bezier(0.4, 0, 1, 1);
+  }
+
+  /* linear() 非対応ブラウザ（Safari < 17.2 等）は ease-out に落とす */
+  @supports not (transition-timing-function: linear(0, 1)) {
+    :root {
+      --ease-spring-fast: cubic-bezier(0.22, 1, 0.36, 1);
+      --ease-spring: cubic-bezier(0.22, 1, 0.36, 1);
+      --ease-spring-slow: cubic-bezier(0.22, 1, 0.36, 1);
+      --ease-pop: cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+  }
+
+  /* ---------- semantic：ダーク（OS 追従、または手動 data-theme="dark"） ---------- */
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --color-bg: var(--p-night-900);
+    --color-bg-sunken: var(--p-night-950);
+    --color-bg-raised: var(--p-night-800);
+    --color-text: var(--p-night-100);
+    --color-text-muted: var(--p-night-300);
+    --color-line: var(--p-night-600);
+    --color-line-strong: var(--p-night-500);
+    --color-photo-plate: #eef2f7;
+    --color-primary: var(--p-blue-400);
+    --color-primary-lip: #2f6fd8;
+    --color-on-primary: var(--p-night-950);
+    --color-primary-strong: var(--p-blue-400);
+    --color-primary-text: var(--p-blue-300);
+    --color-primary-wash: var(--p-blue-night-wash);
+    --color-hero-bg: var(--p-blue-800);
+    --color-hero-muted: var(--p-blue-100);
+    --color-hero-btn: var(--p-white);
+    --color-hero-btn-text: var(--p-blue-800);
+    --color-hero-btn-lip: #0b3a8a;
+    --color-go-text: var(--p-go-300);
+    --color-go-wash: var(--p-go-dark-wash);
+    --color-stop-text: var(--p-stop-300);
+    --color-stop-wash: var(--p-stop-dark-wash);
+    --color-neutral-btn: var(--p-night-100);
+    --color-neutral-btn-lip: var(--p-night-300);
+    --color-on-neutral: var(--p-night-900);
+    --color-focus: var(--p-blue-300);
+    --color-scrim: rgb(0 0 0 / 0.5);
+    --shadow-sheet: 0 -8px 24px rgb(0 0 0 / 0.4);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      color-scheme: dark;
+      --color-bg: var(--p-night-900);
+      --color-bg-sunken: var(--p-night-950);
+      --color-bg-raised: var(--p-night-800);
+      --color-text: var(--p-night-100);
+      --color-text-muted: var(--p-night-300);
+      --color-line: var(--p-night-600);
+      --color-line-strong: var(--p-night-500);
+      --color-photo-plate: #eef2f7;
+      --color-primary: var(--p-blue-400);
+      --color-primary-lip: #2f6fd8;
+      --color-on-primary: var(--p-night-950);
+      --color-primary-strong: var(--p-blue-400);
+      --color-primary-text: var(--p-blue-300);
+      --color-primary-wash: var(--p-blue-night-wash);
+      --color-hero-bg: var(--p-blue-800);
+      --color-hero-muted: var(--p-blue-100);
+      --color-hero-btn: var(--p-white);
+      --color-hero-btn-text: var(--p-blue-800);
+      --color-hero-btn-lip: #0b3a8a;
+      --color-go-text: var(--p-go-300);
+      --color-go-wash: var(--p-go-dark-wash);
+      --color-stop-text: var(--p-stop-300);
+      --color-stop-wash: var(--p-stop-dark-wash);
+      --color-neutral-btn: var(--p-night-100);
+      --color-neutral-btn-lip: var(--p-night-300);
+      --color-on-neutral: var(--p-night-900);
+      --color-focus: var(--p-blue-300);
+      --color-scrim: rgb(0 0 0 / 0.5);
+      --shadow-sheet: 0 -8px 24px rgb(0 0 0 / 0.4);
+    }
+  }
+
+  /* reduced-motion（r2-04 §5）：移動は全部フェード／即時に。押下の 4px は残す */
+  @media (prefers-reduced-motion: reduce) {
+    :root {
+      --dur-fast: 0ms;
+      --dur-base: 150ms;
+      --dur-slow: 150ms;
+      --dur-pop: 0ms;
+      --ease-spring-fast: linear;
+      --ease-spring: var(--ease-out);
+      --ease-spring-slow: var(--ease-out);
+      --ease-pop: linear;
+    }
+  }
+}
