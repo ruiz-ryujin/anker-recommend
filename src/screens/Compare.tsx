@@ -1,4 +1,4 @@
-import { useMemo } from 'react';
+import { useMemo, type ReactNode } from 'react';
 import { CircleAlert, CircleCheck, CircleMinus, ExternalLink, Trophy } from 'lucide-react';
 import type { Answers, Catalog, Category, Product } from '../logic/types.ts';
 import { bestInRows, superlatives } from '../logic/engine.ts';
@@ -14,11 +14,15 @@ import s from './Compare.module.css';
  * 比較（1件なら詳細）。列＝商品、行＝良い点・気になる点・スペック。
  * 数値の行は「この中でいちばん良い値」に印（色＋文字）。スペックの行はカテゴリごとに接客で使う行だけ（design.md 論点E）。
  */
-export function Compare({ cat, answers, ids, data }: { cat: Category; answers: Answers; ids: string[]; data: Catalog }) {
+export function Compare({ cat, answers, ids, data, onBack, title, after }: {
+  cat: Category; answers: Answers; ids: string[]; data: Catalog;
+  /** 商品一覧から開いた時：戻り先・見出し・表の下に足す操作 */
+  onBack?: () => void; title?: string; after?: ReactNode;
+}) {
   const items = useMemo(() => ids.map((id) => data.products.find((p) => p.id === id)).filter((p): p is Product => !!p), [ids, data]);
   const best = useMemo(() => bestInRows(items), [items]);
   const sup = useMemo(() => superlatives(items), [items]);
-  const back = () => (history.length > 1 ? history.back() : go({ name: 'r', cat: cat.id, answers }));
+  const back = onBack ?? (() => (history.length > 1 ? history.back() : go({ name: 'r', cat: cat.id, answers })));
   if (items.length === 0) {
     return (
       <>
@@ -32,7 +36,7 @@ export function Compare({ cat, answers, ids, data }: { cat: Category; answers: A
   const isBest = (k: string, id: string) => best[k]?.includes(id);
   return (
     <>
-      <TopBar title={single ? '良い点・気になる点' : `${items.length}件を比べる`} onBack={back} onHome={() => go({ name: 'home' })} />
+      <TopBar title={title ?? (single ? '良い点・気になる点' : `${items.length}件を比べる`)} onBack={back} onHome={() => go({ name: 'home' })} />
       <main className={['page-wide', s.page].join(' ')}>
         {!single && <p className={s.legend}><Trophy aria-hidden="true" />＝比べた中でいちばん良い値。横にスクロールできます。</p>}
         <div className={s.scroller} role="region" aria-label="比較表" tabIndex={0}>
@@ -108,6 +112,7 @@ export function Compare({ cat, answers, ids, data }: { cat: Category; answers: A
             </tbody>
           </table>
         </div>
+        {after}
         <p className={s.foot}>価格：Anker Japan公式ストアの税込価格（{data.meta.checked.replace(/-/g, '/')}確認）。スペック：公式ページ（一部は店頭の比較表。出典欄の注記）。「記載なし」は公式のスペック欄に書かれていない項目で、「無い」という意味ではありません。</p>
       </main>
     </>

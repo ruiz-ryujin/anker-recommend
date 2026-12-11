@@ -1,0 +1,108 @@
+import { describe, expect, it } from 'vitest';
+import { readFileSync } from 'node:fs';
+import type { Catalog } from '../src/logic/types.ts';
+import { countByCat, filterSort, LIST_DEFAULT, LIST_SORTS, matches, norm, type ListState } from '../src/logic/list.ts';
+import { href, parse } from '../src/lib/route.ts';
+import { LOGIC } from '../src/logic/categories.ts';
+
+const catalog: Catalog = JSON.parse(readFileSync(new URL('../public/data/catalog.json', import.meta.url), 'utf8'));
+const P = catalog.products;
+const ids = (xs: { id: string }[]) => xs.map((x) => x.id);
+
+describe('商品一覧', () => {
+  it('絞り込みなしで、価格確認済みの全商品（meta.count 点）がちょうど1回ずつ出る', () => {
+    const all = filterSort(catalog, LIST_DEFAULT);
+    expect(all.length).toBe(catalog.meta.count);
+    expect(new Set(ids(all)).size).toBe(P.length);
+  });
+  it('未確認で外した商品は、一覧に入らない（注記だけに出る）', () => {
+    const all = new Set(ids(filterSort(catalog, LIST_DEFAULT)));
+    expect(catalog.meta.excluded.length).toBe(3);
+    for (const e of catalog.meta.excluded) expect(all.has(e.id), e.id).toBe(false);
+  });
+  it('カテゴリで絞ると、そのカテゴリの全商品（ホームの件数と同じ）だけが出る', () => {
+    for (const c of catalog.cats) {
+      for (const { id: sort } of LIST_SORTS) {
+        const r = filterSort(catalog, { cat: c.id, sort, q: '' });
+        expect(r.length, c.id).toBe(c.count);
+        expect(r.every((p) => p.cat === c.id)).toBe(true);
+      }
+    }
+  });
+  it('並び順：安い順・高い順は価格順、カテゴリ順はホームのカテゴリ順→その中は安い順', () => {
+    const asc = filterSort(catalog, { ...LIST_DEFAULT, sort: 'asc' }).map((p) => p.price);
+    expect(asc).toEqual([...asc].sort((a, b) => a - b));
+    const desc = filterSort(catalog, { ...LIST_DEFAULT, sort: 'desc' }).map((p) => p.price);
+    expect(desc).toEqual([...desc].sort((a, b) => b - a));
+    const byCat = filterSort(catalog, LIST_DEFAULT);
+    const ci = (id: string) => catalog.cats.findIndex((c) => c.id === id);
+    for (let i = 1; i < byCat.length; i++) {
+      const a = byCat[i - 1], b = byCat[i];
+      expect(ci(a.cat) < ci(b.cat) || (a.cat === b.cat && a.price <= b.price), `${a.id}→${b.id}`).toBe(true);
+    }
+  });
+  it('商品名で探すと、どの商品も自分の名前で見つかる（全角・大文字小文字の違いも吸収）', () => {
+    for (const p of P) {
+      expect(ids(filterSort(catalog, { ...LIST_DEFAULT, q: p.name })), p.id).toContain(p.id);
+      expect(ids(filterSort(catalog, { ...LIST_DEFAULT, q: p.name.toUpperCase().normalize('NFKC') })), p.id).toContain(p.id);
+    }
+    const r = filterSort(catalog, { ...LIST_DEFAULT, q: 'ｓｏｕｎｄｃｏｒｅ' });
+    expect(r.length).toBeGreaterThan(0);
+    expect(r.every((p) => norm(p.name + p.short).includes('soundcore'))).toBe(true);
+    expect(norm('ぷろじぇくたー')).toBe(norm('プロジェクター'));
+  });
+  it('検索語を複数入れると全部を含むものだけ／カテゴリ名でも引ける', () => {
+    const cat = catalog.cats.find((c) => c.id === 'earbuds')!;
+    const r = filterSort(catalog, { ...LIST_DEFAULT, q: 'イヤホン' });
+    expect(r.filter((p) => p.cat === 'earbuds').length).toBe(cat.count);
+    expect(matches(P[0], catalog.cats[0], 'zzzzzz')).toBe(false);
+  });
+  it('チップの件数は、検索語を当てた後の件数と一致する', () => {
+    for (const q of ['', 'anker', '100w', 'soundcore', 'zzz']) {
+      const n = countByCat(catalog, q);
+      for (const c of catalog.cats) expect(n[c.id] ?? 0, `${q} ${c.id}`).toBe(filterSort(catalog, { cat: c.id, sort: 'cat', q }).length);
+    }
+  });
+  it('行き止まりなし：全商品が詳細（写真・公式価格・良い点・気になる点・スペック・公式ページ）を持ち、詳細からそのカテゴリの質問へ進める', () => {
+    for (const p of P) {
+      expect(p.img, p.id).toBeTruthy();
+      expect(Number.isInteger(p.price) && p.price > 0, p.id).toBe(true);
+      expect(p.pros.length && p.cons.length, p.id).toBeTruthy();
+      expect(p.rows.length, p.id).toBeGreaterThan(0);
+      expect(p.url, p.id).toMatch(/^https:\/\//);
+      expect(LOGIC[p.cat], p.cat).toBeDefined();
+    }
+  });
+  it('全カテゴリ×全並び×（検索あり／なし）：0件の時は必ず「すべてのカテゴリ」か「検索語を消す」で戻れる', () => {
+    for (const cat of ['', ...catalog.cats.map((c) => c.id)]) {
+      for (const { id: sort } of LIST_SORTS) {
+        for (const q of ['', 'anker', 'zzz']) {
+          const st: ListState = { cat, sort, q };
+          const r = filterSort(catalog, st);
+          if (r.length === 0) {
+            const total = Object.values(countByCat(catalog, q)).reduce((a, b) => a + b, 0);
+            expect(!!q || (!!cat && total > 0), JSON.stringify(st)).toBe(true);
+            expect(filterSort(catalog, { ...st, q: '' }).length, JSON.stringify(st)).toBeGreaterThan(0);
+          }
+        }
+      }
+    }
+  });
+});
+
+describe('URL（一覧・詳細）', () => {
+  it('一覧の状態は URL を行き来しても同じ', () => {
+    const cases: ListState[] = [LIST_DEFAULT, { cat: 'charger', sort: 'asc', q: '' }, { cat: '', sort: 'desc', q: 'Anker 737 ＆?#' }];
+    for (const l of cases) {
+      expect(parse(href({ name: 'list', list: l }))).toEqual({ name: 'list', list: l });
+      expect(parse(href({ name: 'item', id: 'a05', list: l }))).toEqual({ name: 'item', id: 'a05', list: l });
+    }
+    expect(href({ name: 'list', list: LIST_DEFAULT })).toBe('#/list');
+    expect(parse('#/list?sort=bogus')).toEqual({ name: 'list', list: LIST_DEFAULT });
+  });
+  it('既存の画面の URL は変わらない', () => {
+    expect(parse('#/')).toEqual({ name: 'home' });
+    expect(parse('#/charger/r?what=laptop').name).toBe('r');
+    expect(parse('#/charger/c?_ids=a03,a11')).toMatchObject({ name: 'c', ids: ['a03', 'a11'] });
+  });
+});

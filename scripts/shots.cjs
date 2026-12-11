@@ -24,6 +24,11 @@ const SCENES = [
   ['13-wizard-budget-earbuds', '#/earbuds/q/budget?use=commute&prio=quiet'],
   ['14-results-cheap-earbuds', '#/earbuds/r?use=commute&prio=quiet&budget=cheap'],
   ['15-results-cheap-charger', '#/charger/r?what=phone&where=home&cable=c&budget=cheap'],
+  ['16-list-all', '#/list'],
+  ['17-list-charger-asc', '#/list?cat=charger&sort=asc'],
+  ['18-list-search', '#/list?sort=desc&q=soundcore'],
+  ['19-list-empty', '#/list?cat=speaker&q=100w'],
+  ['20-item-detail', '#/list/b17?cat=earbuds'],
 ];
 
 (async () => {

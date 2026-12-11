@@ -1,8 +1,9 @@
-import { ChevronRight, Info } from 'lucide-react';
+import { ChevronRight, Info, List } from 'lucide-react';
 import type { Catalog } from '../logic/types.ts';
 import { LOGIC } from '../logic/categories.ts';
 import { visibleQuestions, yen } from '../logic/engine.ts';
 import { go } from '../lib/route.ts';
+import { LIST_DEFAULT } from '../logic/list.ts';
 import { CatIcon } from '../components/CatIcon.tsx';
 import { AppMark } from '../components/AppMark.tsx';
 import s from './Home.module.css';
@@ -21,6 +22,18 @@ export function Home({ data }: { data: Catalog }) {
         <h1 className={s.title}>お客さまの使い方とご予算から、<wbr />おすすめを1〜4個にしぼります</h1>
         <p className={s.lead}>カテゴリを選んで、質問を読み上げながら答えをタップするだけ。最後に良い点・気になる点を比べられます。</p>
       </header>
+
+      <section aria-labelledby="all">
+        <h2 id="all" className="sec-label">商品を探す</h2>
+        <button type="button" className={s.listEntry} onClick={() => go({ name: 'list', list: LIST_DEFAULT })}>
+          <span className={s.icon}><List aria-hidden="true" /></span>
+          <span className={s.text}>
+            <span className={s.name}>商品一覧（{data.meta.count}点）</span>
+            <span className={s.sub}>質問なしで全商品の公式価格・写真を一覧に。カテゴリ・商品名・価格順で引けます</span>
+          </span>
+          <ChevronRight className={s.listChev} aria-hidden="true" />
+        </button>
+      </section>
 
       <section aria-labelledby="cats">
         <h2 id="cats" className="sec-label">カテゴリを選ぶ</h2>

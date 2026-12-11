@@ -1,5 +1,6 @@
 @layer components {
   .home { display: grid; gap: var(--space-8); }
+  .home > section[aria-labelledby="all"] + section { margin-top: calc(-1 * var(--space-4)); }
   .head { display: grid; gap: var(--space-3); }
   .brand { display: flex; align-items: center; gap: var(--space-2); font-weight: var(--fw-bold); font-size: var(--fs-body); letter-spacing: 0.04em; }
   .unofficial { font-size: var(--fs-micro); font-weight: var(--fw-bold); color: var(--color-text-muted); border: 1px solid var(--color-line-strong); border-radius: var(--radius-chip); padding: 0 var(--space-2); line-height: 1.6; letter-spacing: 0; }
@@ -34,4 +35,18 @@
   .details { font-size: var(--fs-small); color: var(--color-text-muted); }
   .details summary { cursor: pointer; min-height: var(--target-min); display: flex; align-items: center; font-weight: var(--fw-bold); }
   .details ul { display: grid; gap: var(--space-1); padding-left: var(--space-4); list-style: disc; }
+}
+@layer components {
+  /* 商品一覧への入口（おすすめのタイルとは別。横長1枚） */
+  .listEntry {
+    width: 100%; display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: var(--space-3);
+    margin-top: var(--space-3); padding: var(--space-3) var(--space-4); min-height: 72px;
+    background: var(--color-bg-raised); border: var(--border) solid var(--color-line); border-radius: var(--radius-tile);
+    box-shadow: 0 var(--lip-small) 0 var(--color-line); margin-bottom: var(--lip-small);
+    transition: transform var(--dur-fast) var(--ease-spring-fast), box-shadow var(--dur-fast) var(--ease-spring-fast), border-color var(--dur-fade) var(--ease-out);
+    touch-action: manipulation;
+  }
+  .listEntry:active { transform: translateY(var(--lip-small)); box-shadow: 0 0 0 var(--color-line); transition-duration: 0ms; }
+  @media (hover: hover) { .listEntry:hover { border-color: var(--color-primary); } }
+  .listChev { width: 20px; height: 20px; color: var(--color-text-muted); }
 }
