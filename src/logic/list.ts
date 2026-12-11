@@ -52,3 +52,47 @@ export function countByCat(data: Catalog, q: string): Record<string, number> {
   for (const p of data.products) if (matches(p, catById.get(p.cat), q)) out[p.cat] = (out[p.cat] ?? 0) + 1;
   return out;
 }
+
+/**
+ * 一覧の見出し（塊）。2026-12-11 本人指示「カテゴリの見出しで区切って塊で見せる」。
+ *   カテゴリ順 … カテゴリの見出しで区切る（絞り込み中・検索中も同じ。当たりの無いカテゴリは出さない）
+ *   安い順・高い順 … 全体の価格の並びを崩さないため、カテゴリではなく「価格帯」の見出しで区切る
+ *                   （カテゴリはそれぞれの行の札で見せる）
+ * どの場合も、塊を上から順につなげると filterSort() の並びと完全に同じになる。
+ */
+export const PRICE_BANDS: { min: number; label: string }[] = [
+  { min: 0, label: '¥5,000未満' },
+  { min: 5000, label: '¥5,000〜¥9,999' },
+  { min: 10000, label: '¥10,000〜¥19,999' },
+  { min: 20000, label: '¥20,000〜¥49,999' },
+  { min: 50000, label: '¥50,000以上' },
+];
+export function bandOf(price: number): number {
+  let i = 0;
+  while (i + 1 < PRICE_BANDS.length && price >= PRICE_BANDS[i + 1].min) i++;
+  return i;
+}
+
+export type ListGroup =
+  | { kind: 'cat'; key: string; cat: Category; items: Product[] }
+  | { kind: 'band'; key: string; label: string; items: Product[] };
+
+export function groupList(data: Catalog, st: ListState, items: Product[] = filterSort(data, st)): ListGroup[] {
+  const out: ListGroup[] = [];
+  if (st.sort === 'cat') {
+    const catById = new Map(data.cats.map((c) => [c.id, c]));
+    for (const p of items) {
+      const last = out[out.length - 1];
+      if (last && last.kind === 'cat' && last.cat.id === p.cat) last.items.push(p);
+      else out.push({ kind: 'cat', key: `cat-${p.cat}`, cat: catById.get(p.cat)!, items: [p] });
+    }
+    return out;
+  }
+  for (const p of items) {
+    const b = bandOf(p.price);
+    const last = out[out.length - 1];
+    if (last && last.key === `band-${b}`) last.items.push(p);
+    else out.push({ kind: 'band', key: `band-${b}`, label: PRICE_BANDS[b].label, items: [p] });
+  }
+  return out;
+}

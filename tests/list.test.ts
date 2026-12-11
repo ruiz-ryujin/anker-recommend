@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { readFileSync } from 'node:fs';
 import type { Catalog } from '../src/logic/types.ts';
-import { countByCat, filterSort, LIST_DEFAULT, LIST_SORTS, matches, norm, type ListState } from '../src/logic/list.ts';
+import { bandOf, countByCat, filterSort, groupList, LIST_DEFAULT, LIST_SORTS, matches, norm, PRICE_BANDS, type ListState } from '../src/logic/list.ts';
 import { href, parse } from '../src/lib/route.ts';
 import { LOGIC } from '../src/logic/categories.ts';
 
@@ -104,5 +104,57 @@ describe('URL（一覧・詳細）', () => {
     expect(parse('#/')).toEqual({ name: 'home' });
     expect(parse('#/charger/r?what=laptop').name).toBe('r');
     expect(parse('#/charger/c?_ids=a03,a11')).toMatchObject({ name: 'c', ids: ['a03', 'a11'] });
+  });
+});
+
+describe('一覧の見出し（塊）', () => {
+  const QS = ['', 'anker', 'soundcore', '100w', 'ケーブル', 'zzz'];
+  const allStates = (): ListState[] => {
+    const out: ListState[] = [];
+    for (const cat of ['', ...catalog.cats.map((c) => c.id)]) for (const { id: sort } of LIST_SORTS) for (const q of QS) out.push({ cat, sort, q });
+    return out;
+  };
+  it('全カテゴリ×全並び×検索語：塊をつなげると一覧の並びと完全に同じ（抜け・重複・順番の入れ替わりなし）', () => {
+    for (const st of allStates()) {
+      const items = filterSort(catalog, st);
+      const gs = groupList(catalog, st, items);
+      expect(ids(gs.flatMap((g) => g.items)), JSON.stringify(st)).toEqual(ids(items));
+      expect(gs.every((g) => g.items.length > 0), JSON.stringify(st)).toBe(true);
+      expect(new Set(gs.map((g) => g.key)).size, JSON.stringify(st)).toBe(gs.length); // 同じ見出しが2回出ない
+    }
+  });
+  it('カテゴリ順はカテゴリの見出しで区切り、見出しの順はホームのタイルと同じ（絞り込み・検索中も）', () => {
+    const order = catalog.cats.map((c) => c.id);
+    for (const st of allStates().filter((x) => x.sort === 'cat')) {
+      const gs = groupList(catalog, st);
+      for (const g of gs) {
+        expect(g.kind).toBe('cat');
+        if (g.kind === 'cat') expect(g.items.every((p) => p.cat === g.cat.id)).toBe(true);
+      }
+      const idx = gs.map((g) => (g.kind === 'cat' ? order.indexOf(g.cat.id) : -1));
+      expect(idx.every((v, i) => i === 0 || idx[i - 1] < v), JSON.stringify(st)).toBe(true);
+    }
+    // 絞り込みなしは14カテゴリすべての見出しが出て、件数はホームと同じ
+    const gs = groupList(catalog, LIST_DEFAULT);
+    expect(gs.length).toBe(catalog.cats.length);
+    for (const g of gs) if (g.kind === 'cat') expect(g.items.length, g.cat.id).toBe(g.cat.count);
+    // 1カテゴリに絞った時も、そのカテゴリの見出しが1つ出る
+    expect(groupList(catalog, { cat: 'earbuds', sort: 'cat', q: '' }).map((g) => g.key)).toEqual(['cat-earbuds']);
+  });
+  it('安い順・高い順は価格帯の見出しで区切る（全体の価格の並びは崩さない）', () => {
+    for (const st of allStates().filter((x) => x.sort !== 'cat')) {
+      const gs = groupList(catalog, st);
+      for (const g of gs) {
+        expect(g.kind).toBe('band');
+        const b = bandOf(g.items[0].price);
+        expect(g.items.every((p) => bandOf(p.price) === b)).toBe(true);
+        if (g.kind === 'band') expect(g.label).toBe(PRICE_BANDS[b].label);
+      }
+      const bs = gs.map((g) => bandOf(g.items[0].price));
+      expect(bs.every((v, i) => i === 0 || (st.sort === 'asc' ? bs[i - 1] < v : bs[i - 1] > v)), JSON.stringify(st)).toBe(true);
+    }
+  });
+  it('価格帯の境目', () => {
+    expect([0, 4999, 5000, 9999, 10000, 19999, 20000, 49999, 50000, 449900].map(bandOf)).toEqual([0, 0, 1, 1, 2, 2, 3, 3, 4, 4]);
   });
 });

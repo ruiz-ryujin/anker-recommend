@@ -2,7 +2,7 @@ import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { ChevronRight, Info, Search, SearchX, X } from 'lucide-react';
 import type { Catalog, Product } from '../logic/types.ts';
 import { yen } from '../logic/engine.ts';
-import { countByCat, filterSort, LIST_SORTS, type ListState } from '../logic/list.ts';
+import { countByCat, filterSort, groupList, LIST_SORTS, type ListState } from '../logic/list.ts';
 import { go, href } from '../lib/route.ts';
 import { TopBar } from '../components/TopBar.tsx';
 import { ProductPhoto } from '../components/ProductPhoto.tsx';
@@ -19,6 +19,7 @@ const SCROLL_KEY = 'navi:list-scroll';
 export function ProductList({ data, initial }: { data: Catalog; initial: ListState }) {
   const [st, setSt] = useState<ListState>(initial);
   const items = useMemo(() => filterSort(data, st), [data, st]);
+  const groups = useMemo(() => groupList(data, st, items), [data, st, items]);
   const counts = useMemo(() => countByCat(data, st.q), [data, st.q]);
   const total = useMemo(() => Object.values(counts).reduce((a, b) => a + b, 0), [counts]);
   const catById = useMemo(() => new Map(data.cats.map((c) => [c.id, c])), [data]);
@@ -45,7 +46,8 @@ export function ProductList({ data, initial }: { data: Catalog; initial: ListSta
   const remember = () => {
     try { sessionStorage.setItem(SCROLL_KEY, JSON.stringify({ h: href({ name: 'list', list: st }), y: window.scrollY })); } catch { /* 無視 */ }
   };
-  const grouped = st.sort === 'cat' && !st.cat;
+  // カテゴリ順はカテゴリの見出しで区切る（行のカテゴリ札は要らない）。安い順・高い順は価格帯の見出し＋行に札
+  const grouped = st.sort === 'cat';
   const curCat = st.cat ? catById.get(st.cat) : undefined;
 
   const row = (p: Product) => (
@@ -56,7 +58,7 @@ export function ProductList({ data, initial }: { data: Catalog; initial: ListSta
           <span className={s.name}>{p.name}</span>
           <span className={s.short}>{p.short}</span>
           <span className={s.tags}>
-            {!grouped && <span className={s.cat}>{catById.get(p.cat)?.name}</span>}
+            {!grouped && !st.cat && <span className={s.cat}>{catById.get(p.cat)?.name}</span>}
             {p.role === 'addon' && <span className={s.tag}>周辺機器</span>}
             {!p.inStock && <span className={[s.tag, s.warn].join(' ')}>公式在庫なし（{md}時点）</span>}
             {p.tag && <span className={s.tag}>{p.tag === '予約販売' ? `予約販売（${md}時点）` : p.tag}</span>}
@@ -121,19 +123,27 @@ export function ProductList({ data, initial }: { data: Catalog; initial: ListSta
               {st.q && <Button variant="ghost" icon={<X />} onClick={() => set({ q: '' })}>検索語を消す</Button>}
             </div>
           </section>
-        ) : grouped ? (
-          data.cats.map((c) => {
-            const its = items.filter((p) => p.cat === c.id);
-            if (!its.length) return null;
-            return (
-              <section key={c.id} className={s.group} aria-labelledby={`g-${c.id}`}>
-                <h2 id={`g-${c.id}`} className={s.gHead}><CatIcon name={c.icon} size={18} />{c.name}<span className={s.n}>{its.length}点</span></h2>
-                <ul className={s.list}>{its.map(row)}</ul>
-              </section>
-            );
-          })
         ) : (
-          <ul className={s.list}>{items.map(row)}</ul>
+          <>
+            {!grouped && <p className={s.hint}>{st.sort === 'asc' ? '安い順' : '高い順'}の時は、価格帯で区切っています。カテゴリごとに見るなら「カテゴリ順」へ。</p>}
+            {groups.map((g) => (
+              <section key={g.key} className={s.group} aria-labelledby={`g-${g.key}`}>
+                {g.kind === 'cat' ? (
+                  <h2 id={`g-${g.key}`} className={s.gHead}>
+                    <span className={s.gIcon}><CatIcon name={g.cat.icon} size={18} /></span>
+                    <span className={s.gName}>{g.cat.name}</span>
+                    {' '}<span className={s.gMeta}><span className="num">{g.items.length}</span>点・<span className="num">{yen(g.items.reduce((m, p) => Math.min(m, p.price), Infinity))}</span>〜</span>
+                  </h2>
+                ) : (
+                  <h2 id={`g-${g.key}`} className={[s.gHead, s.gBand].join(' ')}>
+                    <span className={s.gName}><span className="num">{g.label}</span></span>
+                    {' '}<span className={s.gMeta}><span className="num">{g.items.length}</span>点</span>
+                  </h2>
+                )}
+                <ul className={s.list}>{g.items.map(row)}</ul>
+              </section>
+            ))}
+          </>
         )}
 
         <footer className={s.foot}>

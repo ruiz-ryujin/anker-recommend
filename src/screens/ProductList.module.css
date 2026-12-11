@@ -58,16 +58,23 @@
   .countSub { font-weight: var(--fw-regular); color: var(--color-text-muted); }
 
   /* ---------- 表 ---------- */
+  .hint { font-size: var(--fs-micro); color: var(--color-text-muted); line-height: 1.6; margin-top: calc(-1 * var(--space-2)); }
   .group { display: grid; }
+  .group + .group { margin-top: var(--space-4); }
+  /* 塊の見出し：青い左帯＋カテゴリアイコン。スクロール中も上に残る */
   .gHead {
     position: sticky; top: calc(var(--topbar-h) + env(safe-area-inset-top)); z-index: 2;
-    display: flex; align-items: center; gap: var(--space-2);
-    padding: var(--space-2) var(--space-3); margin: var(--space-2) 0 0;
-    background: var(--color-bg-sunken); border-radius: var(--radius-chip);
-    font-size: var(--fs-small); font-weight: var(--fw-bold);
+    display: flex; align-items: center; gap: var(--space-2); min-height: 48px;
+    padding: var(--space-2) var(--space-3);
+    background: var(--color-bg-sunken); border-radius: var(--radius-control);
+    box-shadow: inset 4px 0 0 var(--color-primary);
+    font-size: var(--fs-body); font-weight: var(--fw-bold); line-height: 1.4;
   }
-  .gHead svg { color: var(--color-primary-text); }
-  .gHead .n { color: var(--color-text-muted); }
+  .gIcon { display: grid; place-items: center; width: 32px; height: 32px; flex: none; border-radius: 10px; background: var(--color-bg); color: var(--color-primary-text); }
+  .gName { min-width: 0; overflow-wrap: anywhere; }
+  .gMeta { margin-left: auto; flex: none; font-size: var(--fs-small); font-weight: var(--fw-regular); color: var(--color-text-muted); white-space: nowrap; }
+  .gBand { padding-left: var(--space-4); }
+  @media (min-width: 960px) { .gHead { font-size: var(--fs-choice); } }
 
   .list { display: grid; }
   .list > li + li { border-top: 1px solid var(--color-line); }

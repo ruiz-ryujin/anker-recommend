@@ -29,6 +29,8 @@ const SCENES = [
   ['18-list-search', '#/list?sort=desc&q=soundcore'],
   ['19-list-empty', '#/list?cat=speaker&q=100w'],
   ['20-item-detail', '#/list/b17?cat=earbuds'],
+  ['21-list-desc-all', '#/list?sort=desc'],
+  ['22-list-earbuds-cat', '#/list?cat=earbuds'],
 ];
 
 (async () => {

@@ -1,4 +1,5 @@
-import { ChevronRight, Info, List } from 'lucide-react';
+import { useRef } from 'react';
+import { ChevronDown, ChevronRight, Info, List, MessageCircleQuestion } from 'lucide-react';
 import type { Catalog } from '../logic/types.ts';
 import { LOGIC } from '../logic/categories.ts';
 import { visibleQuestions, yen } from '../logic/engine.ts';
@@ -8,35 +9,49 @@ import { CatIcon } from '../components/CatIcon.tsx';
 import { AppMark } from '../components/AppMark.tsx';
 import s from './Home.module.css';
 
-/** カテゴリ選択（ホーム）。主役は「カテゴリのタイル」1面 */
+/**
+ * ホーム。上に入口の大きな2枚（おすすめを探す／商品一覧を見る）、その下にカテゴリのタイル（2026-12-11 本人と合意）。
+ * 「おすすめを探す」は別画面に行かず、すぐ下のカテゴリのタイルへスクロールする（慣れた人はタイルを直接押せる）。
+ */
 export function Home({ data }: { data: Catalog }) {
   const start = (cat: string) => {
     const first = visibleQuestions(LOGIC[cat], {})[0];
     go({ name: 'q', cat, qid: first.id, answers: {} });
   };
   const checked = data.meta.checked.replace(/-/g, '/');
+  const catsHead = useRef<HTMLHeadingElement>(null);
+  const toCats = () => {
+    const h = catsHead.current;
+    if (!h) return;
+    const reduce = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+    h.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+    h.focus({ preventScroll: true });
+  };
   return (
     <main className={['page-wide', s.home].join(' ')}>
       <header className={s.head}>
         <p className={s.brand}><AppMark size={28} /><span>接客ナビ</span><span className={s.unofficial}>非公式</span></p>
         <h1 className={s.title}>お客さまの使い方とご予算から、<wbr />おすすめを1〜4個にしぼります</h1>
-        <p className={s.lead}>カテゴリを選んで、質問を読み上げながら答えをタップするだけ。最後に良い点・気になる点を比べられます。</p>
+        <p className={s.lead}>質問を読み上げながら答えをタップするだけ。<wbr />値段や写真をさっと見たい時は商品一覧へ。</p>
       </header>
 
-      <section aria-labelledby="all">
-        <h2 id="all" className="sec-label">商品を探す</h2>
-        <button type="button" className={s.listEntry} onClick={() => go({ name: 'list', list: LIST_DEFAULT })}>
-          <span className={s.icon}><List aria-hidden="true" /></span>
-          <span className={s.text}>
-            <span className={s.name}>商品一覧（{data.meta.count}点）</span>
-            <span className={s.sub}>質問なしで全商品の公式価格・写真を一覧に。カテゴリ・商品名・価格順で引けます</span>
-          </span>
-          <ChevronRight className={s.listChev} aria-hidden="true" />
+      <nav className={s.entries} aria-label="始め方">
+        <button type="button" className={[s.entry, s.entryMain].join(' ')} onClick={toCats}>
+          <span className={s.eIcon}><MessageCircleQuestion aria-hidden="true" /></span>
+          <span className={s.eName}>おすすめを探す</span>
+          <span className={s.eSub}>カテゴリを選んで、質問で1〜4個にしぼる</span>
+          <ChevronDown className={s.eArrow} aria-hidden="true" />
         </button>
-      </section>
+        <button type="button" className={s.entry} onClick={() => go({ name: 'list', list: LIST_DEFAULT })}>
+          <span className={s.eIcon}><List aria-hidden="true" /></span>
+          <span className={s.eName}>商品一覧を見る</span>
+          <span className={s.eSub}>全{data.meta.count}点の公式価格・写真をカテゴリごとに</span>
+          <ChevronRight className={s.eArrow} aria-hidden="true" />
+        </button>
+      </nav>
 
       <section aria-labelledby="cats">
-        <h2 id="cats" className="sec-label">カテゴリを選ぶ</h2>
+        <h2 id="cats" className={['sec-label', s.catsHead].join(' ')} ref={catsHead} tabIndex={-1}>カテゴリを選んで、おすすめを探す</h2>
         <ul className={s.grid}>
           {data.cats.map((c) => (
             <li key={c.id}>
