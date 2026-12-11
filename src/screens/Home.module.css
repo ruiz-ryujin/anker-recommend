@@ -36,11 +36,11 @@
   .details ul { display: grid; gap: var(--space-1); padding-left: var(--space-4); list-style: disc; }
 }
 @layer components {
-  /* 入口の大きな2枚。スマホでも横並び（下のタイルが1画面目に見えるように）。主＝青の面、もう1枚＝白 */
-  .entries { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-3); margin-top: calc(-1 * var(--space-2)); }
+  /* 「商品一覧を見る」の入口1枚（2026-12-11 「おすすめを探す」を外して1枚に）。
+     横長の1行（アイコン・名前と説明・右矢印）。低めにして、下のカテゴリのタイルが1画面目に多く見えるように。白＋青い枠 */
   .entry {
-    position: relative; width: 100%; min-height: 148px; display: grid; align-content: start; gap: var(--space-1); text-align: left;
-    padding: var(--space-4) var(--space-3) var(--space-3);
+    width: 100%; display: grid; grid-template-columns: auto minmax(0, 1fr) auto; column-gap: var(--space-3); align-items: center; text-align: left;
+    min-height: 72px; padding: var(--space-3) var(--space-4) var(--space-3) var(--space-3); margin-top: calc(-1 * var(--space-2));
     background: var(--color-bg-raised); color: var(--color-text);
     border: var(--border) solid var(--color-primary); border-radius: var(--radius-tile);
     box-shadow: 0 var(--lip-small) 0 var(--color-primary-lip); margin-bottom: var(--lip-small);
@@ -49,21 +49,15 @@
   }
   .entry:active { transform: translateY(var(--lip-small)); box-shadow: 0 0 0 var(--color-primary-lip); transition-duration: 0ms; }
   @media (hover: hover) { .entry:hover { background: var(--color-primary-wash); } }
-  .entryMain { background: var(--color-hero-bg); color: var(--color-hero-text); }
-  @media (hover: hover) { .entryMain:hover { background: var(--color-primary-lip); } }
-  .eIcon { display: grid; place-items: center; width: 44px; height: 44px; margin-bottom: var(--space-2); border-radius: var(--radius-control); background: var(--color-primary-wash); color: var(--color-primary-text); }
-  .entryMain .eIcon { background: var(--color-hero-btn); color: var(--color-hero-btn-text); }
-  .eName { font-size: var(--fs-choice); font-weight: var(--fw-bold); line-height: 1.35; word-break: keep-all; overflow-wrap: anywhere; padding-right: 20px; }
-  .eSub { font-size: var(--fs-micro); line-height: 1.5; color: var(--color-text-muted); }
-  .entryMain .eSub { color: var(--color-hero-muted); }
-  .eArrow { position: absolute; top: var(--space-4); right: var(--space-3); width: 22px; height: 22px; opacity: 0.85; }
+  .eIcon { grid-row: span 2; display: grid; place-items: center; width: 44px; height: 44px; border-radius: var(--radius-control); background: var(--color-primary-wash); color: var(--color-primary-text); }
+  .eName { grid-column: 2; font-size: var(--fs-choice); font-weight: var(--fw-bold); line-height: 1.35; word-break: keep-all; overflow-wrap: anywhere; }
+  .eSub { grid-column: 2; word-break: keep-all; overflow-wrap: anywhere; font-size: var(--fs-micro); line-height: 1.5; color: var(--color-text-muted); }
+  .eArrow { grid-column: 3; grid-row: 1 / span 2; width: 22px; height: 22px; color: var(--color-primary-text); }
   @media (min-width: 720px) {
-    .entry { min-height: 0; grid-template-columns: auto minmax(0, 1fr); column-gap: var(--space-4); align-items: center; padding: var(--space-5, 20px) var(--space-6); }
-    .eIcon { grid-row: span 2; width: 56px; height: 56px; margin: 0; }
-    .eIcon svg { width: 28px; height: 28px; }
-    .eName { font-size: var(--fs-title-s, 1.375rem); }
+    .entry { column-gap: var(--space-4); padding: var(--space-4) var(--space-6) var(--space-4) var(--space-4); }
+    .eIcon { width: 52px; height: 52px; }
+    .eIcon svg { width: 26px; height: 26px; }
     .eSub { font-size: var(--fs-small); }
-    .eArrow { top: 50%; right: var(--space-5, 20px); transform: translateY(-50%); width: 26px; height: 26px; }
+    .eArrow { width: 26px; height: 26px; }
   }
-  .catsHead { scroll-margin-top: var(--space-4); outline: none; }
 }

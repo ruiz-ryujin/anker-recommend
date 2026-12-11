@@ -15,14 +15,17 @@ const ok = (c, m) => { console.log(c ? 'OK ' : 'NG ', m); if (!c) process.exitCo
       const page = await (await b.newContext({ viewport: { width: w, height: h }, serviceWorkers: 'block' })).newPage();
       await page.goto(BASE + '#/', { waitUntil: 'networkidle' });
       await page.waitForFunction(() => !document.getElementById('boot'));
-      // ホームの入口2枚
-      ok(await page.getByRole('button', { name: /おすすめを探す/ }).count() === 1 && await page.getByRole('button', { name: /商品一覧を見る/ }).count() === 1, 'ホームに入口2枚');
+      // ホームの入口：「商品一覧を見る」1枚だけ（「おすすめを探す」カードは 2026-12-11 に外した）＋カテゴリのタイル14枚
+      ok(await page.getByRole('button', { name: /おすすめを探す/ }).count() === 0, '「おすすめを探す」カードは無い');
+      ok(await page.getByRole('button', { name: /商品一覧を見る/ }).count() === 1, '「商品一覧を見る」カードは1枚');
       ok(await page.locator('main ul button').count() === 14, 'カテゴリのタイル14枚も残る');
-      await page.getByRole('button', { name: /おすすめを探す/ }).click();
-      await page.waitForTimeout(900);
-      const headTop = await page.evaluate(() => document.getElementById('cats').getBoundingClientRect().top);
-      ok(headTop >= 0 && headTop < 80, `「おすすめを探す」でカテゴリのタイルへ（見出しの位置 ${Math.round(headTop)}px）`);
-      ok(await page.evaluate(() => document.activeElement?.id === 'cats'), 'フォーカスもカテゴリの見出しへ');
+      ok(await page.evaluate(() => document.getElementById('cats')?.textContent === 'カテゴリを選んで、おすすめを探す'), 'タイルの見出し「カテゴリを選んで、おすすめを探す」');
+      { // 1枚目のタイルが最初の画面に見えているか（カードを1枚にして上が詰まったか）
+        const t = await page.locator('main ul button').first().boundingBox();
+        ok(t && t.y + t.height <= h, `最初のタイルが1画面目に見える（下端 ${Math.round(t.y + t.height)}px / 画面 ${h}px）`);
+        const c = await page.getByRole('button', { name: /商品一覧を見る/ }).boundingBox();
+        ok(c && c.height >= 44, `「商品一覧を見る」の高さ ${Math.round(c.height)}px（44px以上）`);
+      }
       await page.locator('main ul button').first().click();
       await page.waitForURL(/#\/charger\/q\//);
       ok(true, 'タイルからそのまま質問へ');
