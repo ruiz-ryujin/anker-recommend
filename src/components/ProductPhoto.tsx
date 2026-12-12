@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { ImageOff } from 'lucide-react';
+import { usePack } from '../i18n/LangContext.tsx';
 import s from './ProductPhoto.module.css';
 
 /**
@@ -7,6 +8,7 @@ import s from './ProductPhoto.module.css';
  * ダークでは明るい「写真台」に載せる。不透明度で薄めない（W2）。
  */
 export function ProductPhoto({ src, alt, size = 'md', priority }: { src?: string; alt: string; size?: 'sm' | 'md' | 'lg' | 'fill'; priority?: boolean }) {
+  const { pack: { t } } = usePack();
   const [state, setState] = useState<'loading' | 'ok' | 'error'>(src ? 'loading' : 'error');
   return (
     <span className={[s.plate, s[size]].join(' ')} data-state={state}>
@@ -26,7 +28,7 @@ export function ProductPhoto({ src, alt, size = 'md', priority }: { src?: string
       {state === 'error' && (
         <span className={s.missing}>
           <ImageOff aria-hidden="true" />
-          <span>写真なし</span>
+          <span>{t.noPhoto}</span>
         </span>
       )}
     </span>

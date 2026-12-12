@@ -1,0 +1,652 @@
+{
+"s0001": [
+"Chargers",
+"充电器",
+"충전기"
+],
+"s0002": [
+"For phones and PCs, travel-ready too",
+"适用于手机和PC，也有海外通用款",
+"스마트폰·PC용, 해외 대응도"
+],
+"s0003": [
+"Power Banks",
+"移动电源",
+"보조배터리"
+],
+"s0004": [
+"Built-in cable, magnetic, for PCs",
+"一体线、磁吸、PC用",
+"케이블 일체형·마그네틱·PC용"
+],
+"s0005": [
+"Wireless Charging",
+"无线充电",
+"무선 충전"
+],
+"s0006": [
+"3-in-1, stands, car mounts",
+"3合1、支架、车载",
+"3-in-1·스탠드·차량용"
+],
+"s0007": [
+"Desk & Power Strips",
+"桌面周边、插线板",
+"데스크 주변·멀티탭"
+],
+"s0008": [
+"Power strips, docks, cables",
+"插线板、扩展坞、线缆",
+"멀티탭·도크·케이블"
+],
+"s0009": [
+"Earbuds",
+"耳机",
+"이어폰"
+],
+"s0010": [
+"NC (noise cancelling), open-ear, sports",
+"降噪（NC）、开放式、运动",
+"NC(노이즈 캔슬링)·오픈형·운동"
+],
+"s0011": [
+"Headphones",
+"头戴式耳机",
+"헤드폰"
+],
+"s0012": [
+"NC (noise cancelling), long battery",
+"降噪（NC）、长续航",
+"NC(노이즈 캔슬링)·장시간"
+],
+"s0013": [
+"Speakers",
+"音箱",
+"스피커"
+],
+"s0014": [
+"Outdoor, waterproof",
+"户外、防水",
+"아웃도어·방수"
+],
+"s0015": [
+"Projectors",
+"投影仪",
+"프로젝터"
+],
+"s0016": [
+"Portable Power Stations",
+"便携式电源",
+"휴대용 파워 스테이션"
+],
+"s0017": [
+"Power outages, car camping",
+"停电备用、车中过夜",
+"정전 대비·차박"
+],
+"s0018": [
+"Robot Vacuums",
+"扫地机器人",
+"로봇청소기"
+],
+"s0019": [
+"Mopping, climbing thresholds",
+"拖地、越障",
+"물걸레·문턱 넘기"
+],
+"s0020": [
+"Home & Security Cameras",
+"看护、安防摄像头",
+"홈·보안 카메라"
+],
+"s0021": [
+"Indoor, outdoor",
+"室内、室外",
+"실내·실외"
+],
+"s0022": [
+"Item Trackers",
+"防丢标签",
+"분실 방지 태그"
+],
+"s0023": [
+"Wallets, keys",
+"钱包、钥匙",
+"지갑·열쇠"
+],
+"s0024": [
+"UV Printer",
+"UV打印机",
+"UV 프린터"
+],
+"s0025": [
+"EufyMake E1 and accessories",
+"EufyMake E1 及配件",
+"EufyMake E1과 주변 제품"
+],
+"s0026": [
+"Pouches & Others",
+"收纳包、其他",
+"파우치·기타"
+],
+"s0027": [
+"Pouches, scales, recorders",
+"收纳包、体重秤、录音笔",
+"파우치·체중계·녹음기"
+],
+"s0028": [
+"Charging",
+"要充电的设备",
+"충전할 기기"
+],
+"s0029": [
+"1 phone",
+"1部手机",
+"스마트폰 1대"
+],
+"s0030": [
+"Phone + tablet or earbuds",
+"手机＋平板或耳机",
+"스마트폰＋태블릿이나 이어폰"
+],
+"s0031": [
+"Laptop PC too",
+"也要给笔记本电脑（PC）充电",
+"노트북 PC도"
+],
+"s0032": [
+"High-power laptop PC",
+"高功率笔记本电脑（PC）",
+"고출력 노트북 PC"
+],
+"s0033": [
+"4+ devices incl. a PC, on a desk",
+"在桌上给包括PC在内的4台以上设备充电",
+"PC 포함 4대 이상을 책상에서"
+],
+"s0034": [
+"Not sure / no preference",
+"不确定、无特别要求",
+"잘 모름·특별히 없음"
+],
+"s0035": [
+"Where",
+"使用场所",
+"사용 장소"
+],
+"s0036": [
+"Home / office",
+"家里、公司",
+"집·직장"
+],
+"s0037": [
+"On the go",
+"随身携带",
+"휴대"
+],
+"s0038": [
+"Also abroad",
+"也在海外使用",
+"해외에서도 사용"
+],
+"s0039": [
+"Cable",
+"线缆",
+"케이블"
+],
+"s0040": [
+"Has a USB-C cable",
+"有USB-C线",
+"USB-C 케이블이 있음"
+],
+"s0041": [
+"Wants to use USB-A cables too",
+"也想用USB-A线",
+"USB-A 케이블도 쓰고 싶음"
+],
+"s0042": [
+"Wants a cable included",
+"希望附带线缆",
+"케이블도 함께 원함"
+],
+"s0043": [
+"Budget",
+"预算",
+"예산"
+],
+"s0044": [
+"Up to ¥3,000",
+"¥3,000以内",
+"¥3,000까지"
+],
+"s0045": [
+"Up to ¥5,000",
+"¥5,000以内",
+"¥5,000까지"
+],
+"s0046": [
+"Up to ¥10,000",
+"¥10,000以内",
+"¥10,000까지"
+],
+"s0047": [
+"Up to ¥20,000",
+"¥20,000以内",
+"¥20,000까지"
+],
+"s0048": [
+"Lower-priced",
+"偏便宜",
+"저렴한 편"
+],
+"s0049": [
+"Doesn't matter",
+"不在意",
+"상관없음"
+],
+"s0050": [
+"USB-C phone",
+"USB-C接口手机",
+"USB-C 스마트폰"
+],
+"s0051": [
+"Lightning phone",
+"Lightning接口手机",
+"Lightning 스마트폰"
+],
+"s0052": [
+"Capacity",
+"容量",
+"용량"
+],
+"s0053": [
+"1 charge is enough",
+"充1次就够",
+"1회 충전이면 충분"
+],
+"s0054": [
+"About 2 charges",
+"约2次",
+"2회 정도"
+],
+"s0055": [
+"4 or more charges",
+"4次以上",
+"4회 이상"
+],
+"s0056": [
+"Priority",
+"最看重",
+"중시하는 점"
+],
+"s0057": [
+"No cable to carry",
+"不想带线",
+"케이블을 들고 다니고 싶지 않음"
+],
+"s0058": [
+"Magnetic attach to iPhone",
+"想磁吸在iPhone上",
+"iPhone에 마그네틱으로 부착"
+],
+"s0059": [
+"Also works as a charger",
+"兼作充电器",
+"충전기 겸용"
+],
+"s0060": [
+"Thin and light",
+"轻薄",
+"얇고 가벼움"
+],
+"s0061": [
+"See remaining charge as a number",
+"想用数字查看剩余电量",
+"잔량을 숫자로 확인"
+],
+"s0062": [
+"Up to ¥8,000",
+"¥8,000以内",
+"¥8,000까지"
+],
+"s0063": [
+"Up to ¥12,000",
+"¥12,000以内",
+"¥12,000까지"
+],
+"s0064": [
+"Up to ¥25,000",
+"¥25,000以内",
+"¥25,000까지"
+],
+"s0065": [
+"Phone only",
+"只有手机",
+"스마트폰만"
+],
+"s0066": [
+"iPhone + Apple Watch + earbuds",
+"iPhone＋Apple Watch＋耳机",
+"iPhone＋Apple Watch＋이어폰"
+],
+"s0067": [
+"Desk / bedside",
+"桌上、床边",
+"책상·침대 옆"
+],
+"s0068": [
+"Also for trips",
+"旅行、出差也带着",
+"여행·출장에도 가져감"
+],
+"s0069": [
+"In the car",
+"车内",
+"차 안"
+],
+"s0070": [
+"Charging speed",
+"充电速度",
+"충전 속도"
+],
+"s0071": [
+"Upright, watching the screen",
+"竖着边看屏幕边充",
+"세워서 화면을 보면서"
+],
+"s0072": [
+"Charger included",
+"希望附带充电器",
+"충전기도 세트로"
+],
+"s0073": [
+"As cheap as possible",
+"尽量便宜",
+"최대한 저렴하게"
+],
+"s0074": [
+"Up to ¥15,000",
+"¥15,000以内",
+"¥15,000까지"
+],
+"s0075": [
+"Goal",
+"想做的事",
+"하고 싶은 것"
+],
+"s0076": [
+"More outlets / USB ports",
+"增加插座、USB口",
+"콘센트·USB 늘리기"
+],
+"s0077": [
+"Connect a laptop PC to monitors",
+"笔记本电脑（PC）连接显示器",
+"노트북 PC를 모니터에 연결"
+],
+"s0078": [
+"SD card photos to iPhone",
+"把SD卡照片导入iPhone",
+"SD 카드 사진을 iPhone으로"
+],
+"s0079": [
+"Cable for TV / game console",
+"连接电视、游戏机的线",
+"TV·게임기 연결 케이블"
+],
+"s0080": [
+"Laptop PC charging cable",
+"笔记本电脑（PC）充电线",
+"노트북 PC 충전용 케이블"
+],
+"s0081": [
+"Charging base for Prime Power Bank",
+"Prime Power Bank 充电底座",
+"Prime Power Bank 충전 거치대"
+],
+"s0082": [
+"Placement",
+"放置方式",
+"설치 방법"
+],
+"s0083": [
+"On the desk",
+"放在桌上",
+"책상 위에 둠"
+],
+"s0084": [
+"Clamp to the desk",
+"固定在桌板上",
+"책상 상판에 고정"
+],
+"s0085": [
+"Carry and use",
+"随身携带使用",
+"들고 다니며 사용"
+],
+"s0086": [
+"USB charging",
+"USB充电",
+"USB로 충전"
+],
+"s0087": [
+"Mainly phones / tablets",
+"主要是手机、平板",
+"주로 스마트폰·태블릿"
+],
+"s0088": [
+"A USB-C cable attached would be nice",
+"最好附带USB-C线",
+"USB-C 케이블도 달려 있으면 좋음"
+],
+"s0089": [
+"Monitors",
+"显示器",
+"모니터"
+],
+"s0090": [
+"2 × 4K monitors",
+"2台4K显示器",
+"4K 모니터 2대"
+],
+"s0091": [
+"Fast, with a Thunderbolt PC",
+"Thunderbolt PC高速连接",
+"Thunderbolt 지원 PC로 고속"
+],
+"s0092": [
+"Up to ¥50,000",
+"¥50,000以内",
+"¥50,000까지"
+],
+"s0093": [
+"Use",
+"使用场景",
+"사용 방식"
+],
+"s0094": [
+"Commuting / trains",
+"通勤、电车",
+"출퇴근·전철"
+],
+"s0095": [
+"Exercise / gym",
+"运动、健身房",
+"운동·헬스장"
+],
+"s0096": [
+"Meetings / calls",
+"会议、通话",
+"회의·통화"
+],
+"s0097": [
+"Listening while staying aware",
+"边听边留意周围",
+"주변 소리 들으며 듣기"
+],
+"s0098": [
+"Fit",
+"佩戴方式",
+"착용 방식"
+],
+"s0099": [
+"In-ear",
+"入耳式",
+"귀에 넣는 타입"
+],
+"s0100": [
+"Open-ear (ears not covered)",
+"开放式（不堵耳）",
+"귀를 막지 않는 타입"
+],
+"s0101": [
+"Clip on the ear",
+"夹在耳朵上",
+"귀에 끼움"
+],
+"s0102": [
+"Hook over the ear",
+"挂在耳朵上",
+"귀에 걸침"
+],
+"s0103": [
+"Quietness",
+"安静程度",
+"조용함"
+],
+"s0104": [
+"Sound quality",
+"音质",
+"음질"
+],
+"s0105": [
+"Battery life",
+"续航",
+"배터리 지속 시간"
+],
+"s0106": [
+"Charge the case just by setting it down",
+"盒子放上去就能充电",
+"케이스를 올려두기만 하면 충전"
+],
+"s0107": [
+"Up to ¥6,000",
+"¥6,000以内",
+"¥6,000까지"
+],
+"s0108": [
+"Commuting / on the move",
+"通勤、移动中",
+"출퇴근·이동 중"
+],
+"s0109": [
+"Music at home",
+"在家好好听音乐",
+"집에서 차분히 음악 감상"
+],
+"s0110": [
+"Remote work / meetings",
+"居家办公、会议",
+"재택근무·회의"
+],
+"s0111": [
+"Fold and carry",
+"折叠携带",
+"접어서 휴대"
+],
+"s0112": [
+"Indoors",
+"室内",
+"실내"
+],
+"s0113": [
+"Outdoors / camping",
+"户外、露营",
+"아웃도어·캠핑"
+],
+"s0114": [
+"Beach / waterside",
+"海边、水边",
+"바다·물가"
+],
+"s0115": [
+"Loud sound",
+"大音量",
+"큰 소리"
+],
+"s0116": [
+"Lightness",
+"轻便",
+"가벼움"
+],
+"s0117": [
+"Play on 2+ speakers",
+"想用2台以上一起播放",
+"2대 이상으로 재생"
+],
+"s0118": [
+"Viewing place",
+"观看场所",
+"보는 장소"
+],
+"s0119": [
+"Big screen in the living room",
+"客厅大屏",
+"거실의 대화면"
+],
+"s0120": [
+"Project on the bedroom ceiling",
+"在卧室投到天花板",
+"침실 천장에 투사"
+],
+"s0121": [
+"Camping / taking it out",
+"露营、外出携带",
+"캠핑·외부 반출"
+],
+"s0122": [
+"Just the stand",
+"只要支架",
+"스탠드만"
+],
+"s0123": [
+"Room brightness",
+"房间亮度",
+"방 밝기"
+],
+"s0124": [
+"Can make it dark",
+"可以调暗",
+"어둡게 할 수 있음"
+],
+"s0125": [
+"Want to watch with some light on",
+"想在稍亮的环境下看",
+"조금 밝은 채로 보고 싶음"
+],
+"s0126": [
+"Picture quality",
+"画质",
+"화질"
+],
+"s0127": [
+"Want 4K",
+"想看4K",
+"4K로 보고 싶음"
+],
+"s0128": [
+"Full HD is enough",
+"全高清（Full HD）就够",
+"풀HD면 충분"
+],
+"s0129": [
+"Up to ¥100,000",
+"¥100,000以内",
+"¥100,000까지"
+],
+"s0130": [
+"Up to ¥150,000",
+"¥150,000以内",
+"¥150,000까지"
+]
+}

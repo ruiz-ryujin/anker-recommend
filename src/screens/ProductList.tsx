@@ -2,31 +2,38 @@ import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { Check, ChevronRight, Columns3, Info, Search, SearchX, X } from 'lucide-react';
 import type { Catalog, Product } from '../logic/types.ts';
 import { yen } from '../logic/engine.ts';
-import { cleanPick, countByCat, filterSort, groupList, LIST_SORTS, pickBlock, pickCat, PICK_MAX, PICK_MIN, togglePick, type ListState } from '../logic/list.ts';
+import { cleanPick, countByCat, filterSort, groupList, LIST_SORTS, pickBlock, pickCat, PICK_MAX, PICK_MIN, PRICE_BANDS, togglePick, type ExtraHay, type ListSort, type ListState } from '../logic/list.ts';
 import { go, href } from '../lib/route.ts';
 import { TopBar } from '../components/TopBar.tsx';
 import { ProductPhoto } from '../components/ProductPhoto.tsx';
 import { CatIcon } from '../components/CatIcon.tsx';
 import { Button } from '../components/Button.tsx';
+import { useI18n } from '../i18n/LangContext.tsx';
 import s from './ProductList.module.css';
 
 const SCROLL_KEY = 'navi:list-scroll';
+type Notice = { k: 'cat'; cat: string } | { k: 'max' } | { k: 'narrow'; cat: string };
 
 /**
  * 商品一覧。接客中に「あれいくらだっけ」をさっと引くための表（読み物ではない）。
  * 絞り込み・並び・検索語は URL に持つ（詳細から「戻る」で同じ一覧・同じ位置に戻る）。
  */
 export function ProductList({ data, initial }: { data: Catalog; initial: ListState }) {
+  const { pack: { t, tx, pn, lang } } = useI18n();
   const [st, setSt] = useState<ListState>(() => ({ ...initial, pick: cleanPick(data, initial.pick) }));
-  const [notice, setNotice] = useState('');
+  /** トレイのお知らせ。言語を切り替えても今の言語で出るよう、文ではなく「文の作り方」を持つ */
+  const [notice, setNotice] = useState<Notice | null>(null);
   /** 1つ目を選んで一覧をそのカテゴリにしぼった時、選んだ行が指の下から動かないように位置を合わせる */
   const keepRow = useRef<{ id: string; top: number } | null>(null);
-  const items = useMemo(() => filterSort(data, st), [data, st]);
+  // 日本語以外の表示では、表示中の言語の説明・カテゴリ名でも探せる（日本語でも引き続き探せる）
+  const extra = useMemo<ExtraHay | undefined>(() => (lang === 'ja' ? undefined : (p, c) => `${pn(p.name)} ${tx(p.short)} ${c ? tx(c.name) : ''}`), [lang, tx, pn]);
+  const items = useMemo(() => filterSort(data, st, extra), [data, st, extra]);
   const groups = useMemo(() => groupList(data, st, items), [data, st, items]);
-  const counts = useMemo(() => countByCat(data, st.q), [data, st.q]);
+  const counts = useMemo(() => countByCat(data, st.q, extra), [data, st.q, extra]);
+  const sortName = (id: ListSort) => (id === 'cat' ? t.sortCat : id === 'asc' ? t.sortAsc : t.sortDesc);
+  const bandName = (b: number) => (b === 0 ? t.bandUnder(yen(PRICE_BANDS[1].min)) : b === PRICE_BANDS.length - 1 ? t.bandOver(yen(PRICE_BANDS[b].min)) : t.bandRange(yen(PRICE_BANDS[b].min), yen(PRICE_BANDS[b + 1].min - 1)));
   const total = useMemo(() => Object.values(counts).reduce((a, b) => a + b, 0), [counts]);
   const catById = useMemo(() => new Map(data.cats.map((c) => [c.id, c])), [data]);
-  const md = data.meta.checked.slice(5).replace('-', '/').replace(/^0/, '');
   const chipsRef = useRef<HTMLDivElement>(null);
 
   // 今の状態を URL に（履歴は増やさない）
@@ -47,18 +54,19 @@ export function ProductList({ data, initial }: { data: Catalog; initial: ListSta
 
   const set = (patch: Partial<ListState>) => setSt((v) => ({ ...v, ...patch }));
   const pc = pickCat(data, st.pick);
-  const pickCatName = pc ? catById.get(pc)?.name : undefined;
+  const catName = (id: string | undefined) => tx(id ? catById.get(id)?.name : undefined);
+  const noticeText = (n: Notice) => (n.k === 'cat' ? t.pickBlockedCat(catName(n.cat), catName(pc)) : n.k === 'max' ? t.pickBlockedMax(PICK_MAX) : t.pickNarrowed(catName(n.cat)));
   const onPick = (p: Product) => {
     const r = togglePick(data, st.pick, p);
-    if (r.blocked === 'cat') { setNotice(`${catById.get(p.cat)?.name}は選べません。比べられるのは${pickCatName}どうしです（「解除」で選び直せます）`); return; }
-    if (r.blocked === 'max') { setNotice(`比べられるのは${PICK_MAX}つまでです。どれかを外してから選んでください`); return; }
+    if (r.blocked === 'cat') { setNotice({ k: 'cat', cat: p.cat }); return; }
+    if (r.blocked === 'max') { setNotice({ k: 'max' }); return; }
     // 1つ目を選んだら、一覧をそのカテゴリにしぼる（2つ目をすぐ探せる。ほかのカテゴリはどうせ選べない）
     const narrow = st.pick.length === 0 && r.pick.length === 1 && !st.cat;
     if (narrow) {
       const el = document.querySelector<HTMLElement>(`[data-pid="${p.id}"]`);
       if (el) keepRow.current = { id: p.id, top: el.getBoundingClientRect().top };
     }
-    setNotice(narrow ? `一覧を${catById.get(p.cat)?.name}にしぼりました` : '');
+    setNotice(narrow ? { k: 'narrow', cat: p.cat } : null);
     set(narrow ? { pick: r.pick, cat: p.cat } : { pick: r.pick });
   };
   useLayoutEffect(() => {
@@ -82,24 +90,25 @@ export function ProductList({ data, initial }: { data: Catalog; initial: ListSta
     return (
     <li key={p.id} data-pid={p.id} className={[s.item, n ? s.picked : ''].join(' ')}>
       <button type="button" className={[s.pick, block ? s.pickOff : ''].join(' ')} aria-pressed={n > 0} aria-disabled={block ? true : undefined}
-        aria-label={`比べる：${p.name}`} onClick={() => onPick(p)}>
+        aria-label={t.pickLabel(pn(p.name))} onClick={() => onPick(p)}>
         <span className={s.box} aria-hidden="true">{n ? <span className="num">{n}</span> : <Check />}</span>
       </button>
       <a className={s.row} href={href({ name: 'item', id: p.id, list: st })} onClick={remember}>
         <ProductPhoto src={p.img ?? undefined} alt="" size="sm" />
         <span className={s.body}>
-          <span className={s.name}>{p.name}</span>
-          <span className={s.short}>{p.short}</span>
+          <span className={s.name}>{pn(p.name)}</span>
+          <span className={s.short}>{tx(p.short)}</span>
           <span className={s.tags}>
-            {!grouped && !st.cat && <span className={s.cat}>{catById.get(p.cat)?.name}</span>}
-            {p.role === 'addon' && <span className={s.tag}>周辺機器</span>}
-            {!p.inStock && <span className={[s.tag, s.warn].join(' ')}>公式在庫なし（{md}時点）</span>}
-            {p.tag && <span className={s.tag}>{p.tag === '予約販売' ? `予約販売（${md}時点）` : p.tag}</span>}
+            {!grouped && !st.cat && <span className={s.cat}>{tx(catById.get(p.cat)?.name)}</span>}
+            {p.role === 'addon' && <span className={s.tag}>{t.addonTag}</span>}
+            {!p.inStock && <span className={[s.tag, s.warn].join(' ')}>{t.outOfStockShort(data.meta.checked)}</span>}
+            {p.tag && <span className={s.tag}>{p.tag === '予約販売' ? t.preorderShort(data.meta.checked) : tx(p.tag)}</span>}
           </span>
         </span>
         <span className={s.price}>
+          {p.priceMax > p.price && t.fromPrefix && <span className={s.from}>{t.fromPrefix}</span>}
           <span className="num">{yen(p.price)}</span>
-          {p.priceMax > p.price && <span className={s.from}>〜</span>}
+          {p.priceMax > p.price && t.fromMark && <span className={s.from}>{t.fromMark}</span>}
         </span>
         <ChevronRight className={s.chev} aria-hidden="true" />
       </a>
@@ -109,70 +118,70 @@ export function ProductList({ data, initial }: { data: Catalog; initial: ListSta
 
   return (
     <>
-      <TopBar title="商品一覧" onBack={() => go({ name: 'home' })} onHome={() => go({ name: 'home' })} />
+      <TopBar title={t.listTitle} onBack={() => go({ name: 'home' })} onHome={() => go({ name: 'home' })} lang backLabel={t.back} homeLabel={t.toHome} />
       <main className={['page-wide', s.page, st.pick.length ? s.hasTray : ''].join(' ')}>
         <div className={s.controls}>
           <div className={s.searchRow}>
             <label className={s.search}>
               <Search aria-hidden="true" />
-              <span className="visually-hidden">商品名で探す</span>
+              <span className="visually-hidden">{t.searchLabel}</span>
               <input
                 type="search" value={st.q} enterKeyHint="search" autoComplete="off"
-                placeholder="商品名で探す（例：Nano、Soundcore）"
+                placeholder={t.searchPlaceholder}
                 onChange={(e) => set({ q: e.target.value })}
               />
               {st.q && (
-                <button type="button" className={s.clear} onClick={() => set({ q: '' })} aria-label="検索語を消す"><X aria-hidden="true" /></button>
+                <button type="button" className={s.clear} onClick={() => set({ q: '' })} aria-label={t.clearSearch}><X aria-hidden="true" /></button>
               )}
             </label>
-            <div className={s.sort} role="group" aria-label="並び順">
+            <div className={s.sort} role="group" aria-label={t.sortLabel}>
               {LIST_SORTS.map((o) => (
-                <button key={o.id} type="button" aria-pressed={st.sort === o.id} onClick={() => set({ sort: o.id })}>{o.label}</button>
+                <button key={o.id} type="button" aria-pressed={st.sort === o.id} onClick={() => set({ sort: o.id })}>{sortName(o.id)}</button>
               ))}
             </div>
           </div>
-          <div className={s.chips} role="group" aria-label="カテゴリで絞る" ref={chipsRef}>
+          <div className={s.chips} role="group" aria-label={t.catFilter} ref={chipsRef}>
             <button type="button" className={s.chip} aria-pressed={!st.cat} onClick={() => set({ cat: '' })}>
-              すべて<span className={s.n}>{total}</span>
+              {t.all}<span className={s.n}>{total}</span>
             </button>
             {data.cats.map((c) => (
               <button key={c.id} type="button" className={s.chip} aria-pressed={st.cat === c.id} onClick={() => set({ cat: st.cat === c.id ? '' : c.id })}>
-                <CatIcon name={c.icon} size={16} />{c.name}<span className={s.n}>{counts[c.id] ?? 0}</span>
+                <CatIcon name={c.icon} size={16} />{tx(c.name)}<span className={s.n}>{counts[c.id] ?? 0}</span>
               </button>
             ))}
           </div>
         </div>
 
         <p className={s.count} aria-live="polite">
-          {curCat ? `${curCat.name}：` : ''}{st.q ? `「${st.q}」で ` : ''}<span className="num">{items.length}</span>点
-          <span className={s.countSub}>（{LIST_SORTS.find((o) => o.id === st.sort)!.label}・税込・{md}確認）</span>
+          {curCat ? t.countCat(tx(curCat.name)) : ''}{st.q ? t.countQ(st.q) : ''}<span className="num">{items.length}</span>{t.countUnit(items.length)}
+          <span className={s.countSub}>{t.countSub(sortName(st.sort), data.meta.checked)}</span>
         </p>
 
         {items.length === 0 ? (
           <section className={s.empty}>
             <SearchX aria-hidden="true" />
-            <p>{st.q ? `「${st.q}」に当てはまる商品は${curCat ? `「${curCat.name}」に` : ''}ありません。` : 'このカテゴリの商品はありません。'}</p>
+            <p>{st.q ? t.noneForQ(st.q, curCat ? tx(curCat.name) : undefined) : t.noneInCat}</p>
             <div className={s.emptyActions}>
-              {st.cat && total > 0 && <Button variant="secondary" onClick={() => set({ cat: '' })}>すべてのカテゴリで探す（{total}点）</Button>}
-              {st.q && <Button variant="ghost" icon={<X />} onClick={() => set({ q: '' })}>検索語を消す</Button>}
+              {st.cat && total > 0 && <Button variant="secondary" onClick={() => set({ cat: '' })}>{t.searchAllCats(total)}</Button>}
+              {st.q && <Button variant="ghost" icon={<X />} onClick={() => set({ q: '' })}>{t.clearSearch}</Button>}
             </div>
           </section>
         ) : (
           <>
-            <p className={s.hint}><Check aria-hidden="true" className={s.hintIcon} />左の□で{PICK_MIN}〜{PICK_MAX}個選ぶと、良い点・気になる点・スペックを並べて比べられます（同じカテゴリどうし）。</p>
-            {!grouped && <p className={s.hint}>{st.sort === 'asc' ? '安い順' : '高い順'}の時は、価格帯で区切っています。カテゴリごとに見るなら「カテゴリ順」へ。</p>}
+            <p className={s.hint}><Check aria-hidden="true" className={s.hintIcon} />{t.pickHint(PICK_MIN, PICK_MAX)}</p>
+            {!grouped && <p className={s.hint}>{t.bandHint(sortName(st.sort))}</p>}
             {groups.map((g) => (
               <section key={g.key} className={s.group} aria-labelledby={`g-${g.key}`}>
                 {g.kind === 'cat' ? (
                   <h2 id={`g-${g.key}`} className={s.gHead}>
                     <span className={s.gIcon}><CatIcon name={g.cat.icon} size={18} /></span>
-                    <span className={s.gName}>{g.cat.name}</span>
-                    {' '}<span className={s.gMeta}><span className="num">{g.items.length}</span>点・<span className="num">{yen(g.items.reduce((m, p) => Math.min(m, p.price), Infinity))}</span>〜</span>
+                    <span className={s.gName}>{tx(g.cat.name)}</span>
+                    {' '}<span className={s.gMeta}><span className="num">{g.items.length}</span>{t.countUnit(g.items.length)}{t.metaSep}<span className="num">{yen(g.items.reduce((m, p) => Math.min(m, p.price), Infinity))}</span>{t.groupFrom}</span>
                   </h2>
                 ) : (
                   <h2 id={`g-${g.key}`} className={[s.gHead, s.gBand].join(' ')}>
-                    <span className={s.gName}><span className="num">{g.label}</span></span>
-                    {' '}<span className={s.gMeta}><span className="num">{g.items.length}</span>点</span>
+                    <span className={s.gName}><span className="num">{bandName(g.band)}</span></span>
+                    {' '}<span className={s.gMeta}><span className="num">{g.items.length}</span>{t.countUnit(g.items.length)}</span>
                   </h2>
                 )}
                 <ul className={s.list}>{g.items.map(row)}</ul>
@@ -182,24 +191,24 @@ export function ProductList({ data, initial }: { data: Catalog; initial: ListSta
         )}
 
         <footer className={s.foot}>
-          <p className={s.note}><Info aria-hidden="true" />価格はAnker Japan公式ストアの税込価格（{data.meta.checked.replace(/-/g, '/')}確認、{data.meta.count}点）。「〜」は色・容量で価格が違う商品（いちばん安い価格）。価格・在庫は変わることがあるので、レジ・公式ページで最終確認してください。</p>
+          <p className={s.note}><Info aria-hidden="true" />{t.listFoot(data.meta.checked, data.meta.count)}{t.translatedNote && <> {t.translatedNote}</>}</p>
           <details className={s.details}>
-            <summary>一覧・おすすめの候補から外している商品（{data.meta.excluded.length}点）</summary>
-            <ul>{data.meta.excluded.map((e) => <li key={e.id}>{e.name}：{e.reason}</li>)}</ul>
+            <summary>{t.excluded(data.meta.excluded.length)}</summary>
+            <ul>{data.meta.excluded.map((e) => <li key={e.id}>{t.excludedItem(tx(e.name), tx(e.reason))}</li>)}</ul>
           </details>
         </footer>
       </main>
 
       {st.pick.length > 0 && (
-        <div className={s.tray} role="region" aria-label="比べる商品">
+        <div className={s.tray} role="region" aria-label={t.trayLabel}>
           <div className={s.trayInner}>
             <div className={s.trayInfo}>
-              <p className={s.trayTitle}><span className="num">{st.pick.length}</span>/{PICK_MAX} 選択中<span className={s.trayCat}>（{pickCatName}どうし）</span></p>
-              <p className={s.trayMsg} aria-live="polite">{notice || (st.pick.length < PICK_MIN ? 'もう1つ選ぶと比べられます' : '「比べる」で表にします')}</p>
+              <p className={s.trayTitle}><span className="num">{st.pick.length}</span>/{PICK_MAX}{t.traySelected}<span className={s.trayCat}>{t.trayCat(catName(pc))}</span></p>
+              <p className={s.trayMsg} aria-live="polite">{notice ? noticeText(notice) : st.pick.length < PICK_MIN ? t.trayNeedMore : t.trayReady}</p>
             </div>
-            <Button variant="ghost" size="md" icon={<X />} className={s.trayClear} onClick={() => { setNotice(''); set({ pick: [] }); }}>解除</Button>
+            <Button variant="ghost" size="md" icon={<X />} className={s.trayClear} onClick={() => { setNotice(null); set({ pick: [] }); }}>{t.trayClear}</Button>
             <Button size="md" icon={<Columns3 />} className={s.trayGo} disabled={st.pick.length < PICK_MIN} onClick={compare}>
-              {st.pick.length < PICK_MIN ? '比べる' : `${st.pick.length}件を比べる`}
+              {st.pick.length < PICK_MIN ? t.compareBox : t.selectMany(st.pick.length)}
             </Button>
           </div>
         </div>

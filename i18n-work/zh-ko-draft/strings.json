@@ -1,0 +1,8232 @@
+[
+ {
+  "id": "s0001",
+  "ja": "充電器",
+  "ctx": "cat:charger"
+ },
+ {
+  "id": "s0002",
+  "ja": "スマホ・PC用、海外対応も",
+  "ctx": "cat-sub:charger"
+ },
+ {
+  "id": "s0003",
+  "ja": "モバイルバッテリー",
+  "ctx": "cat:battery"
+ },
+ {
+  "id": "s0004",
+  "ja": "ケーブル一体・マグネット・PC用",
+  "ctx": "cat-sub:battery"
+ },
+ {
+  "id": "s0005",
+  "ja": "ワイヤレス充電",
+  "ctx": "cat:wireless"
+ },
+ {
+  "id": "s0006",
+  "ja": "3-in-1・スタンド・車載",
+  "ctx": "cat-sub:wireless"
+ },
+ {
+  "id": "s0007",
+  "ja": "デスク周り・電源タップ",
+  "ctx": "cat:desk"
+ },
+ {
+  "id": "s0008",
+  "ja": "タップ・ドック・ケーブル",
+  "ctx": "cat-sub:desk"
+ },
+ {
+  "id": "s0009",
+  "ja": "イヤホン",
+  "ctx": "cat:earbuds"
+ },
+ {
+  "id": "s0010",
+  "ja": "NC・オープンイヤー・運動",
+  "ctx": "cat-sub:earbuds"
+ },
+ {
+  "id": "s0011",
+  "ja": "ヘッドホン",
+  "ctx": "cat:headphones"
+ },
+ {
+  "id": "s0012",
+  "ja": "NC・長時間",
+  "ctx": "cat-sub:headphones"
+ },
+ {
+  "id": "s0013",
+  "ja": "スピーカー",
+  "ctx": "cat:speaker"
+ },
+ {
+  "id": "s0014",
+  "ja": "アウトドア・防水",
+  "ctx": "cat-sub:speaker"
+ },
+ {
+  "id": "s0015",
+  "ja": "プロジェクター",
+  "ctx": "cat:projector"
+ },
+ {
+  "id": "s0016",
+  "ja": "ポータブル電源",
+  "ctx": "cat:power"
+ },
+ {
+  "id": "s0017",
+  "ja": "停電・車中泊",
+  "ctx": "cat-sub:power"
+ },
+ {
+  "id": "s0018",
+  "ja": "ロボット掃除機",
+  "ctx": "cat:vacuum"
+ },
+ {
+  "id": "s0019",
+  "ja": "水拭き・段差",
+  "ctx": "cat-sub:vacuum"
+ },
+ {
+  "id": "s0020",
+  "ja": "見守り・防犯カメラ",
+  "ctx": "cat:camera"
+ },
+ {
+  "id": "s0021",
+  "ja": "屋内・屋外",
+  "ctx": "cat-sub:camera"
+ },
+ {
+  "id": "s0022",
+  "ja": "紛失防止タグ",
+  "ctx": "cat:tracker"
+ },
+ {
+  "id": "s0023",
+  "ja": "財布・鍵",
+  "ctx": "cat-sub:tracker"
+ },
+ {
+  "id": "s0024",
+  "ja": "UVプリンター",
+  "ctx": "cat:uvprinter"
+ },
+ {
+  "id": "s0025",
+  "ja": "EufyMake E1 と周辺品",
+  "ctx": "cat-sub:uvprinter"
+ },
+ {
+  "id": "s0026",
+  "ja": "ポーチ・その他",
+  "ctx": "cat:other"
+ },
+ {
+  "id": "s0027",
+  "ja": "ポーチ・体重計・録音",
+  "ctx": "cat-sub:other"
+ },
+ {
+  "id": "s0028",
+  "ja": "充電するもの",
+  "ctx": "q-short:charger.what"
+ },
+ {
+  "id": "s0029",
+  "ja": "スマホ1台",
+  "ctx": "opt:charger.what.phone"
+ },
+ {
+  "id": "s0030",
+  "ja": "スマホ＋タブレットやイヤホン",
+  "ctx": "opt:charger.what.multi"
+ },
+ {
+  "id": "s0031",
+  "ja": "ノートPCも",
+  "ctx": "opt:charger.what.laptop"
+ },
+ {
+  "id": "s0032",
+  "ja": "高出力のノートPC",
+  "ctx": "opt:charger.what.bigpc"
+ },
+ {
+  "id": "s0033",
+  "ja": "PCを含めて4台以上を机で",
+  "ctx": "opt:charger.what.many"
+ },
+ {
+  "id": "s0034",
+  "ja": "わからない・特にない",
+  "ctx": "opt:charger.what.any"
+ },
+ {
+  "id": "s0035",
+  "ja": "使う場所",
+  "ctx": "q-short:charger.where"
+ },
+ {
+  "id": "s0036",
+  "ja": "家・職場",
+  "ctx": "opt:charger.where.home"
+ },
+ {
+  "id": "s0037",
+  "ja": "持ち歩く",
+  "ctx": "opt:charger.where.carry"
+ },
+ {
+  "id": "s0038",
+  "ja": "海外でも使う",
+  "ctx": "opt:charger.where.abroad"
+ },
+ {
+  "id": "s0039",
+  "ja": "ケーブル",
+  "ctx": "q-short:charger.cable"
+ },
+ {
+  "id": "s0040",
+  "ja": "USB-Cのケーブルがある",
+  "ctx": "opt:charger.cable.c"
+ },
+ {
+  "id": "s0041",
+  "ja": "USB-Aのケーブルも使いたい",
+  "ctx": "opt:charger.cable.a"
+ },
+ {
+  "id": "s0042",
+  "ja": "ケーブルも一緒にほしい",
+  "ctx": "opt:charger.cable.want"
+ },
+ {
+  "id": "s0043",
+  "ja": "予算",
+  "ctx": "q-short:charger.budget"
+ },
+ {
+  "id": "s0044",
+  "ja": "¥3,000まで",
+  "ctx": "opt:charger.budget.3000"
+ },
+ {
+  "id": "s0045",
+  "ja": "¥5,000まで",
+  "ctx": "opt:charger.budget.5000"
+ },
+ {
+  "id": "s0046",
+  "ja": "¥10,000まで",
+  "ctx": "opt:charger.budget.10000"
+ },
+ {
+  "id": "s0047",
+  "ja": "¥20,000まで",
+  "ctx": "opt:charger.budget.20000"
+ },
+ {
+  "id": "s0048",
+  "ja": "安め",
+  "ctx": "opt:charger.budget.cheap"
+ },
+ {
+  "id": "s0049",
+  "ja": "気にしない",
+  "ctx": "opt:charger.budget.none"
+ },
+ {
+  "id": "s0050",
+  "ja": "USB-Cのスマホ",
+  "ctx": "opt:battery.what.c"
+ },
+ {
+  "id": "s0051",
+  "ja": "Lightningのスマホ",
+  "ctx": "opt:battery.what.lightning"
+ },
+ {
+  "id": "s0052",
+  "ja": "容量",
+  "ctx": "q-short:battery.cap"
+ },
+ {
+  "id": "s0053",
+  "ja": "1回分で十分",
+  "ctx": "opt:battery.cap.1"
+ },
+ {
+  "id": "s0054",
+  "ja": "2回分くらい",
+  "ctx": "opt:battery.cap.2"
+ },
+ {
+  "id": "s0055",
+  "ja": "4回分以上",
+  "ctx": "opt:battery.cap.4"
+ },
+ {
+  "id": "s0056",
+  "ja": "重視",
+  "ctx": "q-short:battery.style"
+ },
+ {
+  "id": "s0057",
+  "ja": "ケーブルを持ち歩きたくない",
+  "ctx": "opt:battery.style.nocable"
+ },
+ {
+  "id": "s0058",
+  "ja": "iPhoneにマグネットで付けたい",
+  "ctx": "opt:battery.style.magnet"
+ },
+ {
+  "id": "s0059",
+  "ja": "充電器も兼ねたい",
+  "ctx": "opt:battery.style.fusion"
+ },
+ {
+  "id": "s0060",
+  "ja": "薄さ・軽さ",
+  "ctx": "opt:battery.style.thin"
+ },
+ {
+  "id": "s0061",
+  "ja": "残量を数字で見たい",
+  "ctx": "opt:battery.style.display"
+ },
+ {
+  "id": "s0062",
+  "ja": "¥8,000まで",
+  "ctx": "opt:battery.budget.8000"
+ },
+ {
+  "id": "s0063",
+  "ja": "¥12,000まで",
+  "ctx": "opt:battery.budget.12000"
+ },
+ {
+  "id": "s0064",
+  "ja": "¥25,000まで",
+  "ctx": "opt:battery.budget.25000"
+ },
+ {
+  "id": "s0065",
+  "ja": "スマホだけ",
+  "ctx": "opt:wireless.n.1"
+ },
+ {
+  "id": "s0066",
+  "ja": "iPhone＋Apple Watch＋イヤホン",
+  "ctx": "opt:wireless.n.3"
+ },
+ {
+  "id": "s0067",
+  "ja": "机・ベッドの横",
+  "ctx": "opt:wireless.where.desk"
+ },
+ {
+  "id": "s0068",
+  "ja": "旅行・出張にも持って行く",
+  "ctx": "opt:wireless.where.travel"
+ },
+ {
+  "id": "s0069",
+  "ja": "車の中",
+  "ctx": "opt:wireless.where.car"
+ },
+ {
+  "id": "s0070",
+  "ja": "充電の速さ",
+  "ctx": "opt:wireless.prio.fast"
+ },
+ {
+  "id": "s0071",
+  "ja": "立てて画面を見ながら",
+  "ctx": "opt:wireless.prio.stand"
+ },
+ {
+  "id": "s0072",
+  "ja": "充電器もセットでほしい",
+  "ctx": "opt:wireless.prio.set"
+ },
+ {
+  "id": "s0073",
+  "ja": "なるべく安く",
+  "ctx": "opt:wireless.prio.cheap"
+ },
+ {
+  "id": "s0074",
+  "ja": "¥15,000まで",
+  "ctx": "opt:wireless.budget.15000"
+ },
+ {
+  "id": "s0075",
+  "ja": "したいこと",
+  "ctx": "q-short:desk.goal"
+ },
+ {
+  "id": "s0076",
+  "ja": "コンセント・USBを増やしたい",
+  "ctx": "opt:desk.goal.outlet"
+ },
+ {
+  "id": "s0077",
+  "ja": "ノートPCをモニターにつなぎたい",
+  "ctx": "opt:desk.goal.dock"
+ },
+ {
+  "id": "s0078",
+  "ja": "SDカードの写真をiPhoneへ",
+  "ctx": "opt:desk.goal.sd"
+ },
+ {
+  "id": "s0079",
+  "ja": "テレビ・ゲーム機をつなぐケーブル",
+  "ctx": "opt:desk.goal.hdmi"
+ },
+ {
+  "id": "s0080",
+  "ja": "ノートPCの充電用ケーブル",
+  "ctx": "opt:desk.goal.usbc"
+ },
+ {
+  "id": "s0081",
+  "ja": "Prime Power Bankの充電台",
+  "ctx": "opt:desk.goal.base"
+ },
+ {
+  "id": "s0082",
+  "ja": "置き方",
+  "ctx": "q-short:desk.place"
+ },
+ {
+  "id": "s0083",
+  "ja": "机の上に置く",
+  "ctx": "opt:desk.place.top"
+ },
+ {
+  "id": "s0084",
+  "ja": "机の天板に固定したい",
+  "ctx": "opt:desk.place.clamp"
+ },
+ {
+  "id": "s0085",
+  "ja": "持ち運んで使う",
+  "ctx": "opt:desk.place.travel"
+ },
+ {
+  "id": "s0086",
+  "ja": "USBで充電",
+  "ctx": "q-short:desk.usb"
+ },
+ {
+  "id": "s0087",
+  "ja": "スマホやタブレット中心",
+  "ctx": "opt:desk.usb.phone"
+ },
+ {
+  "id": "s0088",
+  "ja": "USB-Cケーブルも付いているといい",
+  "ctx": "opt:desk.usb.cable"
+ },
+ {
+  "id": "s0089",
+  "ja": "モニター",
+  "ctx": "q-short:desk.mon"
+ },
+ {
+  "id": "s0090",
+  "ja": "4Kモニターを2枚",
+  "ctx": "opt:desk.mon.2"
+ },
+ {
+  "id": "s0091",
+  "ja": "Thunderbolt対応のPCで高速に",
+  "ctx": "opt:desk.mon.tb"
+ },
+ {
+  "id": "s0092",
+  "ja": "¥50,000まで",
+  "ctx": "opt:desk.budget.50000"
+ },
+ {
+  "id": "s0093",
+  "ja": "使い方",
+  "ctx": "q-short:earbuds.use"
+ },
+ {
+  "id": "s0094",
+  "ja": "通勤・電車",
+  "ctx": "opt:earbuds.use.commute"
+ },
+ {
+  "id": "s0095",
+  "ja": "運動・ジム",
+  "ctx": "opt:earbuds.use.sport"
+ },
+ {
+  "id": "s0096",
+  "ja": "会議・通話",
+  "ctx": "opt:earbuds.use.call"
+ },
+ {
+  "id": "s0097",
+  "ja": "ながら聴き",
+  "ctx": "opt:earbuds.use.aware"
+ },
+ {
+  "id": "s0098",
+  "ja": "着け方",
+  "ctx": "q-short:earbuds.fit"
+ },
+ {
+  "id": "s0099",
+  "ja": "耳に入れるタイプ",
+  "ctx": "opt:earbuds.fit.in"
+ },
+ {
+  "id": "s0100",
+  "ja": "耳をふさがないタイプ",
+  "ctx": "opt:earbuds.fit.open"
+ },
+ {
+  "id": "s0101",
+  "ja": "耳に挟む",
+  "ctx": "opt:earbuds.form.cuff"
+ },
+ {
+  "id": "s0102",
+  "ja": "耳に掛ける",
+  "ctx": "opt:earbuds.form.hook"
+ },
+ {
+  "id": "s0103",
+  "ja": "静かさ",
+  "ctx": "opt:earbuds.prio.quiet"
+ },
+ {
+  "id": "s0104",
+  "ja": "音質",
+  "ctx": "opt:earbuds.prio.sound"
+ },
+ {
+  "id": "s0105",
+  "ja": "電池の長さ",
+  "ctx": "opt:earbuds.prio.battery"
+ },
+ {
+  "id": "s0106",
+  "ja": "ケースを置くだけで充電",
+  "ctx": "opt:earbuds.prio.wlc"
+ },
+ {
+  "id": "s0107",
+  "ja": "¥6,000まで",
+  "ctx": "opt:earbuds.budget.6000"
+ },
+ {
+  "id": "s0108",
+  "ja": "通勤・移動中",
+  "ctx": "opt:headphones.use.move"
+ },
+ {
+  "id": "s0109",
+  "ja": "家でじっくり音楽",
+  "ctx": "opt:headphones.use.home"
+ },
+ {
+  "id": "s0110",
+  "ja": "在宅ワーク・会議",
+  "ctx": "opt:headphones.use.work"
+ },
+ {
+  "id": "s0111",
+  "ja": "折りたたんで持ち運ぶ",
+  "ctx": "opt:headphones.prio.fold"
+ },
+ {
+  "id": "s0112",
+  "ja": "家の中",
+  "ctx": "opt:speaker.where.home"
+ },
+ {
+  "id": "s0113",
+  "ja": "アウトドア・キャンプ",
+  "ctx": "opt:speaker.where.out"
+ },
+ {
+  "id": "s0114",
+  "ja": "海・水辺",
+  "ctx": "opt:speaker.where.sea"
+ },
+ {
+  "id": "s0115",
+  "ja": "大きな音",
+  "ctx": "opt:speaker.prio.loud"
+ },
+ {
+  "id": "s0116",
+  "ja": "軽さ",
+  "ctx": "opt:speaker.prio.light"
+ },
+ {
+  "id": "s0117",
+  "ja": "2台以上で鳴らしたい",
+  "ctx": "opt:speaker.prio.multi"
+ },
+ {
+  "id": "s0118",
+  "ja": "見る場所",
+  "ctx": "q-short:projector.where"
+ },
+ {
+  "id": "s0119",
+  "ja": "リビングの大画面",
+  "ctx": "opt:projector.where.living"
+ },
+ {
+  "id": "s0120",
+  "ja": "寝室で天井に映したい",
+  "ctx": "opt:projector.where.ceiling"
+ },
+ {
+  "id": "s0121",
+  "ja": "キャンプ・持ち出し",
+  "ctx": "opt:projector.where.camp"
+ },
+ {
+  "id": "s0122",
+  "ja": "スタンドだけほしい",
+  "ctx": "opt:projector.where.stand"
+ },
+ {
+  "id": "s0123",
+  "ja": "部屋の明るさ",
+  "ctx": "q-short:projector.room"
+ },
+ {
+  "id": "s0124",
+  "ja": "暗くできる",
+  "ctx": "opt:projector.room.dark"
+ },
+ {
+  "id": "s0125",
+  "ja": "少し明るいまま見たい",
+  "ctx": "opt:projector.room.bright"
+ },
+ {
+  "id": "s0126",
+  "ja": "画質",
+  "ctx": "q-short:projector.res"
+ },
+ {
+  "id": "s0127",
+  "ja": "4Kで見たい",
+  "ctx": "opt:projector.res.4k"
+ },
+ {
+  "id": "s0128",
+  "ja": "フルHDで十分",
+  "ctx": "opt:projector.res.fhd"
+ },
+ {
+  "id": "s0129",
+  "ja": "¥100,000まで",
+  "ctx": "opt:projector.budget.100000"
+ },
+ {
+  "id": "s0130",
+  "ja": "¥150,000まで",
+  "ctx": "opt:projector.budget.150000"
+ },
+ {
+  "id": "s0131",
+  "ja": "¥200,000まで",
+  "ctx": "opt:projector.budget.200000"
+ },
+ {
+  "id": "s0132",
+  "ja": "使い道",
+  "ctx": "q-short:power.use"
+ },
+ {
+  "id": "s0133",
+  "ja": "停電への備え",
+  "ctx": "opt:power.use.outage"
+ },
+ {
+  "id": "s0134",
+  "ja": "車中泊・キャンプ",
+  "ctx": "opt:power.use.car"
+ },
+ {
+  "id": "s0135",
+  "ja": "持ち運び",
+  "ctx": "q-short:power.carry"
+ },
+ {
+  "id": "s0136",
+  "ja": "運ぶので軽い方がいい",
+  "ctx": "opt:power.carry.carry"
+ },
+ {
+  "id": "s0137",
+  "ja": "ほぼ置きっぱなし",
+  "ctx": "opt:power.carry.stay"
+ },
+ {
+  "id": "s0138",
+  "ja": "拡張",
+  "ctx": "q-short:power.expand"
+ },
+ {
+  "id": "s0139",
+  "ja": "増やしたい",
+  "ctx": "opt:power.expand.yes"
+ },
+ {
+  "id": "s0140",
+  "ja": "今の容量で十分",
+  "ctx": "opt:power.expand.no"
+ },
+ {
+  "id": "s0141",
+  "ja": "¥130,000まで",
+  "ctx": "opt:power.budget.130000"
+ },
+ {
+  "id": "s0142",
+  "ja": "水拭き",
+  "ctx": "q-short:vacuum.mop"
+ },
+ {
+  "id": "s0143",
+  "ja": "水拭きもしたい",
+  "ctx": "opt:vacuum.mop.yes"
+ },
+ {
+  "id": "s0144",
+  "ja": "吸うだけでいい",
+  "ctx": "opt:vacuum.mop.no"
+ },
+ {
+  "id": "s0145",
+  "ja": "床",
+  "ctx": "q-short:vacuum.floor"
+ },
+ {
+  "id": "s0146",
+  "ja": "3cmくらいの段差がある",
+  "ctx": "opt:vacuum.floor.step"
+ },
+ {
+  "id": "s0147",
+  "ja": "ラグ・カーペットがある",
+  "ctx": "opt:vacuum.floor.rug"
+ },
+ {
+  "id": "s0148",
+  "ja": "特にない",
+  "ctx": "opt:vacuum.floor.flat"
+ },
+ {
+  "id": "s0149",
+  "ja": "お手入れを減らしたい",
+  "ctx": "opt:vacuum.prio.care"
+ },
+ {
+  "id": "s0150",
+  "ja": "吸引力",
+  "ctx": "opt:vacuum.prio.suction"
+ },
+ {
+  "id": "s0151",
+  "ja": "除菌（子ども・ペット）",
+  "ctx": "opt:vacuum.prio.clean"
+ },
+ {
+  "id": "s0152",
+  "ja": "¥30,000まで",
+  "ctx": "opt:vacuum.budget.30000"
+ },
+ {
+  "id": "s0153",
+  "ja": "場所",
+  "ctx": "q-short:camera.place"
+ },
+ {
+  "id": "s0154",
+  "ja": "家の外",
+  "ctx": "opt:camera.place.out"
+ },
+ {
+  "id": "s0155",
+  "ja": "録画の保存・映像を見る機器",
+  "ctx": "opt:camera.place.base"
+ },
+ {
+  "id": "s0156",
+  "ja": "大事なこと",
+  "ctx": "q-short:camera.want"
+ },
+ {
+  "id": "s0157",
+  "ja": "動くものを自動で追う",
+  "ctx": "opt:camera.want.track"
+ },
+ {
+  "id": "s0158",
+  "ja": "夜もカラーで見たい",
+  "ctx": "opt:camera.want.color"
+ },
+ {
+  "id": "s0159",
+  "ja": "ライトで照らしたい",
+  "ctx": "opt:camera.want.light"
+ },
+ {
+  "id": "s0160",
+  "ja": "画質（4K）",
+  "ctx": "opt:camera.want.sharp"
+ },
+ {
+  "id": "s0161",
+  "ja": "電源",
+  "ctx": "q-short:camera.power"
+ },
+ {
+  "id": "s0162",
+  "ja": "コンセントから",
+  "ctx": "opt:camera.power.wired"
+ },
+ {
+  "id": "s0163",
+  "ja": "バッテリー（配線なし）",
+  "ctx": "opt:camera.power.battery"
+ },
+ {
+  "id": "s0164",
+  "ja": "ソーラーで充電の手間を減らす",
+  "ctx": "opt:camera.power.solar"
+ },
+ {
+  "id": "s0165",
+  "ja": "スマホ",
+  "ctx": "q-short:tracker.os"
+ },
+ {
+  "id": "s0166",
+  "ja": "付けるもの",
+  "ctx": "q-short:tracker.form"
+ },
+ {
+  "id": "s0167",
+  "ja": "財布",
+  "ctx": "opt:tracker.form.card"
+ },
+ {
+  "id": "s0168",
+  "ja": "鍵・バッグ",
+  "ctx": "opt:tracker.form.tag"
+ },
+ {
+  "id": "s0169",
+  "ja": "電池",
+  "ctx": "q-short:tracker.batt"
+ },
+ {
+  "id": "s0170",
+  "ja": "交換せずに約3年",
+  "ctx": "opt:tracker.batt.3y"
+ },
+ {
+  "id": "s0171",
+  "ja": "充電して繰り返し使う",
+  "ctx": "opt:tracker.batt.charge"
+ },
+ {
+  "id": "s0172",
+  "ja": "電池を交換して長く使う",
+  "ctx": "opt:tracker.batt.swap"
+ },
+ {
+  "id": "s0173",
+  "ja": "本体",
+  "ctx": "q-short:uvprinter.own"
+ },
+ {
+  "id": "s0174",
+  "ja": "まだ持っていない",
+  "ctx": "opt:uvprinter.own.no"
+ },
+ {
+  "id": "s0175",
+  "ja": "持っている",
+  "ctx": "opt:uvprinter.own.yes"
+ },
+ {
+  "id": "s0176",
+  "ja": "マグカップなど曲面に印刷",
+  "ctx": "opt:uvprinter.goal.rotary"
+ },
+ {
+  "id": "s0177",
+  "ja": "A3より大きいシール",
+  "ctx": "opt:uvprinter.goal.film"
+ },
+ {
+  "id": "s0178",
+  "ja": "シールのラミネート加工",
+  "ctx": "opt:uvprinter.goal.laminator"
+ },
+ {
+  "id": "s0179",
+  "ja": "インクの補充",
+  "ctx": "opt:uvprinter.goal.ink"
+ },
+ {
+  "id": "s0180",
+  "ja": "探しもの",
+  "ctx": "q-short:other.what"
+ },
+ {
+  "id": "s0181",
+  "ja": "旅行用ポーチ",
+  "ctx": "opt:other.what.travel"
+ },
+ {
+  "id": "s0182",
+  "ja": "文具も入るポーチ",
+  "ctx": "opt:other.what.stationery"
+ },
+ {
+  "id": "s0183",
+  "ja": "ケーブルを机でまとめたい",
+  "ctx": "opt:other.what.holder"
+ },
+ {
+  "id": "s0184",
+  "ja": "体重計",
+  "ctx": "opt:other.what.scale"
+ },
+ {
+  "id": "s0185",
+  "ja": "会議の録音・文字起こし",
+  "ctx": "opt:other.what.recorder"
+ },
+ {
+  "id": "s0186",
+  "ja": "出力",
+  "ctx": "row-key"
+ },
+ {
+  "id": "s0187",
+  "ja": "ポート",
+  "ctx": "row-key"
+ },
+ {
+  "id": "s0188",
+  "ja": "折りたたみプラグ",
+  "ctx": "row-key"
+ },
+ {
+  "id": "s0189",
+  "ja": "海外対応",
+  "ctx": "row-key"
+ },
+ {
+  "id": "s0190",
+  "ja": "サイズ",
+  "ctx": "row-key"
+ },
+ {
+  "id": "s0191",
+  "ja": "重さ",
+  "ctx": "row-key"
+ },
+ {
+  "id": "s0192",
+  "ja": "本体への入力",
+  "ctx": "row-key"
+ },
+ {
+  "id": "s0193",
+  "ja": "同時に充電",
+  "ctx": "row-key"
+ },
+ {
+  "id": "s0194",
+  "ja": "入力",
+  "ctx": "row-key"
+ },
+ {
+  "id": "s0195",
+  "ja": "主な機能",
+  "ctx": "row-key"
+ },
+ {
+  "id": "s0196",
+  "ja": "電源・保存",
+  "ctx": "row-key"
+ },
+ {
+  "id": "s0197",
+  "ja": "映像",
+  "ctx": "row-key"
+ },
+ {
+  "id": "s0198",
+  "ja": "長さ",
+  "ctx": "row-key"
+ },
+ {
+  "id": "s0199",
+  "ja": "対応",
+  "ctx": "row-key"
+ },
+ {
+  "id": "s0200",
+  "ja": "形",
+  "ctx": "row-key"
+ },
+ {
+  "id": "s0201",
+  "ja": "ノイズキャンセリング",
+  "ctx": "row-key"
+ },
+ {
+  "id": "s0202",
+  "ja": "再生時間",
+  "ctx": "row-key"
+ },
+ {
+  "id": "s0203",
+  "ja": "短時間充電",
+  "ctx": "row-key"
+ },
+ {
+  "id": "s0204",
+  "ja": "コーデック",
+  "ctx": "row-key"
+ },
+ {
+  "id": "s0205",
+  "ja": "マルチポイント",
+  "ctx": "row-key"
+ },
+ {
+  "id": "s0206",
+  "ja": "折りたたみ",
+  "ctx": "row-key"
+ },
+ {
+  "id": "s0207",
+  "ja": "タイプ",
+  "ctx": "row-key"
+ },
+ {
+  "id": "s0208",
+  "ja": "防塵防水",
+  "ctx": "row-key"
+ },
+ {
+  "id": "s0209",
+  "ja": "ケースのワイヤレス充電",
+  "ctx": "row-key"
+ },
+ {
+  "id": "s0210",
+  "ja": "マイク",
+  "ctx": "row-key"
+ },
+ {
+  "id": "s0211",
+  "ja": "防水",
+  "ctx": "row-key"
+ },
+ {
+  "id": "s0212",
+  "ja": "2台以上で鳴らす",
+  "ctx": "row-key"
+ },
+ {
+  "id": "s0213",
+  "ja": "解像度",
+  "ctx": "row-key"
+ },
+ {
+  "id": "s0214",
+  "ja": "明るさ",
+  "ctx": "row-key"
+ },
+ {
+  "id": "s0215",
+  "ja": "光源",
+  "ctx": "row-key"
+ },
+ {
+  "id": "s0216",
+  "ja": "画面サイズ",
+  "ctx": "row-key"
+ },
+ {
+  "id": "s0217",
+  "ja": "バッテリー",
+  "ctx": "row-key"
+ },
+ {
+  "id": "s0218",
+  "ja": "音",
+  "ctx": "row-key"
+ },
+ {
+  "id": "s0219",
+  "ja": "対応機種",
+  "ctx": "row-key"
+ },
+ {
+  "id": "s0220",
+  "ja": "角度調節",
+  "ctx": "row-key"
+ },
+ {
+  "id": "s0221",
+  "ja": "AC出力",
+  "ctx": "row-key"
+ },
+ {
+  "id": "s0222",
+  "ja": "最短充電時間",
+  "ctx": "row-key"
+ },
+ {
+  "id": "s0223",
+  "ja": "出力ポート",
+  "ctx": "row-key"
+ },
+ {
+  "id": "s0224",
+  "ja": "拡張バッテリー",
+  "ctx": "row-key"
+ },
+ {
+  "id": "s0225",
+  "ja": "停電時自動切替",
+  "ctx": "row-key"
+ },
+ {
+  "id": "s0226",
+  "ja": "モップリフト",
+  "ctx": "row-key"
+ },
+ {
+  "id": "s0227",
+  "ja": "段差乗り越え",
+  "ctx": "row-key"
+ },
+ {
+  "id": "s0228",
+  "ja": "モップ洗浄・乾燥",
+  "ctx": "row-key"
+ },
+ {
+  "id": "s0229",
+  "ja": "洗剤",
+  "ctx": "row-key"
+ },
+ {
+  "id": "s0230",
+  "ja": "除菌",
+  "ctx": "row-key"
+ },
+ {
+  "id": "s0231",
+  "ja": "自動ゴミ収集",
+  "ctx": "row-key"
+ },
+ {
+  "id": "s0232",
+  "ja": "掃除時間",
+  "ctx": "row-key"
+ },
+ {
+  "id": "s0233",
+  "ja": "用途・内容",
+  "ctx": "row-key"
+ },
+ {
+  "id": "s0234",
+  "ja": "最大プリントサイズ",
+  "ctx": "row-key"
+ },
+ {
+  "id": "s0235",
+  "ja": "インク",
+  "ctx": "row-key"
+ },
+ {
+  "id": "s0236",
+  "ja": "保証",
+  "ctx": "row-key"
+ },
+ {
+  "id": "s0237",
+  "ja": "設置",
+  "ctx": "row-key"
+ },
+ {
+  "id": "s0238",
+  "ja": "首振り",
+  "ctx": "row-key"
+ },
+ {
+  "id": "s0239",
+  "ja": "ナイトビジョン",
+  "ctx": "row-key"
+ },
+ {
+  "id": "s0240",
+  "ja": "電源・電池",
+  "ctx": "row-key"
+ },
+ {
+  "id": "s0241",
+  "ja": "ソーラー",
+  "ctx": "row-key"
+ },
+ {
+  "id": "s0242",
+  "ja": "記録",
+  "ctx": "row-key"
+ },
+ {
+  "id": "s0243",
+  "ja": "USB-CとUSB-Aが1つずつの小型充電器",
+  "ctx": "p:a00 Anker 323 Charger (33W) short"
+ },
+ {
+  "id": "s0244",
+  "ja": "USB-CとUSB-Aが1つずつで、手持ちのケーブルをそのまま使える",
+  "ctx": "p:a00 Anker 323 Charger (33W) pro"
+ },
+ {
+  "id": "s0245",
+  "ja": "単ポートで最大33W",
+  "ctx": "p:a00 Anker 323 Charger (33W) pro"
+ },
+ {
+  "id": "s0246",
+  "ja": "折りたたみ式プラグ",
+  "ctx": "p:a00 Anker 323 Charger (33W) pro"
+ },
+ {
+  "id": "s0247",
+  "ja": "ケーブルは別売り",
+  "ctx": "p:a00 Anker 323 Charger (33W) con"
+ },
+ {
+  "id": "s0248",
+  "ja": "2台同時に使うとUSB-C 20W＋USB-A 12Wに下がる",
+  "ctx": "p:a00 Anker 323 Charger (33W) con"
+ },
+ {
+  "id": "s0249",
+  "ja": "お手持ちのケーブルの端子（USB-C／USB-A）",
+  "ctx": "p:a00 Anker 323 Charger (33W) check"
+ },
+ {
+  "id": "s0250",
+  "ja": "2台同時充電",
+  "ctx": "p:a00 Anker 323 Charger (33W) feat"
+ },
+ {
+  "id": "s0251",
+  "ja": "ケーブル別売り",
+  "ctx": "p:a00 Anker 323 Charger (33W) feat"
+ },
+ {
+  "id": "s0252",
+  "ja": "単ポート最大33W（2ポート時 USB-C 20W＋USB-A 12W）",
+  "ctx": "p:a00 Anker 323 Charger (33W) row:出力"
+ },
+ {
+  "id": "s0253",
+  "ja": "USB-C×1、USB-A×1",
+  "ctx": "p:a00 Anker 323 Charger (33W) row:ポート"
+ },
+ {
+  "id": "s0254",
+  "ja": "別売り",
+  "ctx": "p:a00 Anker 323 Charger (33W) row:ケーブル"
+ },
+ {
+  "id": "s0255",
+  "ja": "あり",
+  "ctx": "p:a00 Anker 323 Charger (33W) row:折りたたみプラグ"
+ },
+ {
+  "id": "s0256",
+  "ja": "記載なし",
+  "ctx": "p:a00 Anker 323 Charger (33W) row:海外対応"
+ },
+ {
+  "id": "s0257",
+  "ja": "約40×35×35mm",
+  "ctx": "p:a00 Anker 323 Charger (33W) row:サイズ"
+ },
+ {
+  "id": "s0258",
+  "ja": "約56g",
+  "ctx": "p:a00 Anker 323 Charger (33W) row:重さ"
+ },
+ {
+  "id": "s0259",
+  "ja": "ブラック",
+  "ctx": "p:a00 Anker 323 Charger (33W) variant"
+ },
+ {
+  "id": "s0260",
+  "ja": "ホワイト",
+  "ctx": "p:a00 Anker 323 Charger (33W) variant"
+ },
+ {
+  "id": "s0261",
+  "ja": "USB-C 2ポートで2台同時に急速充電",
+  "ctx": "p:a01 Anker 523 Charger (Nano 3, 47W) short"
+ },
+ {
+  "id": "s0262",
+  "ja": "USB PD対応ポートが2つで、2台同時に急速充電（27W＋20W）",
+  "ctx": "p:a01 Anker 523 Charger (Nano 3, 47W) pro"
+ },
+ {
+  "id": "s0263",
+  "ja": "単ポートなら最大45W",
+  "ctx": "p:a01 Anker 523 Charger (Nano 3, 47W) pro"
+ },
+ {
+  "id": "s0264",
+  "ja": "USB-Aポートはない",
+  "ctx": "p:a01 Anker 523 Charger (Nano 3, 47W) con"
+ },
+ {
+  "id": "s0265",
+  "ja": "お手持ちのケーブルがUSB-Cか",
+  "ctx": "p:a01 Anker 523 Charger (Nano 3, 47W) check"
+ },
+ {
+  "id": "s0266",
+  "ja": "2台同時に急速充電",
+  "ctx": "p:a01 Anker 523 Charger (Nano 3, 47W) feat"
+ },
+ {
+  "id": "s0267",
+  "ja": "単ポート最大45W／2ポート時27W＋20W（合計47W）",
+  "ctx": "p:a01 Anker 523 Charger (Nano 3, 47W) row:出力"
+ },
+ {
+  "id": "s0268",
+  "ja": "USB PD対応ポート×2",
+  "ctx": "p:a01 Anker 523 Charger (Nano 3, 47W) row:ポート"
+ },
+ {
+  "id": "s0269",
+  "ja": "約53×35×35mm",
+  "ctx": "p:a01 Anker 523 Charger (Nano 3, 47W) row:サイズ"
+ },
+ {
+  "id": "s0270",
+  "ja": "約87g",
+  "ctx": "p:a01 Anker 523 Charger (Nano 3, 47W) row:重さ"
+ },
+ {
+  "id": "s0271",
+  "ja": "ブルー",
+  "ctx": "p:a01 Anker 523 Charger (Nano 3, 47W) variant"
+ },
+ {
+  "id": "s0272",
+  "ja": "200以上の国と地域で使える海外対応の電源タップ型",
+  "ctx": "p:a02 Anker Nano トラベルアダプタ (5-in-1, 20W) short"
+ },
+ {
+  "id": "s0273",
+  "ja": "200以上の国と地域（A・C・Gタイプ）に対応",
+  "ctx": "p:a02 Anker Nano トラベルアダプタ (5-in-1, 20W) pro"
+ },
+ {
+  "id": "s0274",
+  "ja": "コンセント差込口とUSB 4ポートで最大5台",
+  "ctx": "p:a02 Anker Nano トラベルアダプタ (5-in-1, 20W) pro"
+ },
+ {
+  "id": "s0275",
+  "ja": "過電流の自動遮断",
+  "ctx": "p:a02 Anker Nano トラベルアダプタ (5-in-1, 20W) pro"
+ },
+ {
+  "id": "s0276",
+  "ja": "変圧機能はない（機器側が100〜240V対応か確認が必要）",
+  "ctx": "p:a02 Anker Nano トラベルアダプタ (5-in-1, 20W) con"
+ },
+ {
+  "id": "s0277",
+  "ja": "USBを複数使うと合計最大15W",
+  "ctx": "p:a02 Anker Nano トラベルアダプタ (5-in-1, 20W) con"
+ },
+ {
+  "id": "s0278",
+  "ja": "USB-Cは最大20Wで、ノートPCには力不足",
+  "ctx": "p:a02 Anker Nano トラベルアダプタ (5-in-1, 20W) con"
+ },
+ {
+  "id": "s0279",
+  "ja": "行き先のコンセントの形（A・C・Gタイプか）",
+  "ctx": "p:a02 Anker Nano トラベルアダプタ (5-in-1, 20W) check"
+ },
+ {
+  "id": "s0280",
+  "ja": "挿す機器が100〜240V対応か",
+  "ctx": "p:a02 Anker Nano トラベルアダプタ (5-in-1, 20W) check"
+ },
+ {
+  "id": "s0281",
+  "ja": "200以上の国と地域（A・C・Gタイプ）",
+  "ctx": "p:a02 Anker Nano トラベルアダプタ (5-in-1, 20W) feat"
+ },
+ {
+  "id": "s0282",
+  "ja": "変圧機能なし（機器側が100〜240V対応か要確認）",
+  "ctx": "p:a02 Anker Nano トラベルアダプタ (5-in-1, 20W) feat"
+ },
+ {
+  "id": "s0283",
+  "ja": "USB-C単ポート最大20W（USB複数利用時は合計最大15W）",
+  "ctx": "p:a02 Anker Nano トラベルアダプタ (5-in-1, 20W) row:出力"
+ },
+ {
+  "id": "s0284",
+  "ja": "AC差込口×1、USB-C×2、USB-A×2（最大5台同時）",
+  "ctx": "p:a02 Anker Nano トラベルアダプタ (5-in-1, 20W) row:ポート"
+ },
+ {
+  "id": "s0285",
+  "ja": "200以上の国と地域",
+  "ctx": "p:a02 Anker Nano トラベルアダプタ (5-in-1, 20W) row:海外対応"
+ },
+ {
+  "id": "s0286",
+  "ja": "約86×51×31mm",
+  "ctx": "p:a02 Anker Nano トラベルアダプタ (5-in-1, 20W) row:サイズ"
+ },
+ {
+  "id": "s0287",
+  "ja": "約128g",
+  "ctx": "p:a02 Anker Nano トラベルアダプタ (5-in-1, 20W) row:重さ"
+ },
+ {
+  "id": "s0288",
+  "ja": "1.8mのUSB-Cケーブルが付いた45W充電器",
+  "ctx": "p:a03 Anker Nano Charger (45W) with USB-C & USB-C ケーブル short"
+ },
+ {
+  "id": "s0289",
+  "ja": "USB-C & USB-Cケーブル（1.8m）が同梱",
+  "ctx": "p:a03 Anker Nano Charger (45W) with USB-C & USB-C ケーブル pro"
+ },
+ {
+  "id": "s0290",
+  "ja": "最大45W（PPS対応）で、MacBook Airにも対応",
+  "ctx": "p:a03 Anker Nano Charger (45W) with USB-C & USB-C ケーブル pro"
+ },
+ {
+  "id": "s0291",
+  "ja": "約60gと軽い",
+  "ctx": "p:a03 Anker Nano Charger (45W) with USB-C & USB-C ケーブル pro"
+ },
+ {
+  "id": "s0292",
+  "ja": "ポート数の記載はなく、複数台の同時充電は記載がない",
+  "ctx": "p:a03 Anker Nano Charger (45W) with USB-C & USB-C ケーブル con"
+ },
+ {
+  "id": "s0293",
+  "ja": "USB-C & USB-Cケーブル（1.8m）同梱",
+  "ctx": "p:a03 Anker Nano Charger (45W) with USB-C & USB-C ケーブル feat"
+ },
+ {
+  "id": "s0294",
+  "ja": "MacBook Airにも対応",
+  "ctx": "p:a03 Anker Nano Charger (45W) with USB-C & USB-C ケーブル feat"
+ },
+ {
+  "id": "s0295",
+  "ja": "最大45W（PPS対応）",
+  "ctx": "p:a03 Anker Nano Charger (45W) with USB-C & USB-C ケーブル row:出力"
+ },
+ {
+  "id": "s0296",
+  "ja": "同梱",
+  "ctx": "p:a03 Anker Nano Charger (45W) with USB-C & USB-C ケーブル row:ケーブル"
+ },
+ {
+  "id": "s0297",
+  "ja": "約37×33×32mm",
+  "ctx": "p:a03 Anker Nano Charger (45W) with USB-C & USB-C ケーブル row:サイズ"
+ },
+ {
+  "id": "s0298",
+  "ja": "約60g",
+  "ctx": "p:a03 Anker Nano Charger (45W) with USB-C & USB-C ケーブル row:重さ"
+ },
+ {
+  "id": "s0299",
+  "ja": "ノートPCも急速充電できる65W",
+  "ctx": "p:a04 Anker Nano II 65W short"
+ },
+ {
+  "id": "s0300",
+  "ja": "最大65WでMacBookやPD対応のWindows PCも急速充電",
+  "ctx": "p:a04 Anker Nano II 65W pro"
+ },
+ {
+  "id": "s0301",
+  "ja": "ケーブル同梱の記載はない",
+  "ctx": "p:a04 Anker Nano II 65W con"
+ },
+ {
+  "id": "s0302",
+  "ja": "ノートPCの必要な出力（W数）",
+  "ctx": "p:a04 Anker Nano II 65W check"
+ },
+ {
+  "id": "s0303",
+  "ja": "Anker GaN II採用",
+  "ctx": "p:a04 Anker Nano II 65W feat"
+ },
+ {
+  "id": "s0304",
+  "ja": "MacBookやPD対応Windows PCも急速充電",
+  "ctx": "p:a04 Anker Nano II 65W feat"
+ },
+ {
+  "id": "s0305",
+  "ja": "最大65W",
+  "ctx": "p:a04 Anker Nano II 65W row:出力"
+ },
+ {
+  "id": "s0306",
+  "ja": "約44×42×36mm",
+  "ctx": "p:a04 Anker Nano II 65W row:サイズ"
+ },
+ {
+  "id": "s0307",
+  "ja": "約112g",
+  "ctx": "p:a04 Anker Nano II 65W row:重さ"
+ },
+ {
+  "id": "s0308",
+  "ja": "海外対応で最大100W・4台同時の万能充電器",
+  "ctx": "p:a05 Anker Nano Universal Charger (4-in-1, 100W, Display) short"
+ },
+ {
+  "id": "s0309",
+  "ja": "最大100W・4台同時でノートPCもまとめて充電",
+  "ctx": "p:a05 Anker Nano Universal Charger (4-in-1, 100W, Display) pro"
+ },
+ {
+  "id": "s0310",
+  "ja": "ディスプレイ付き",
+  "ctx": "p:a05 Anker Nano Universal Charger (4-in-1, 100W, Display) pro"
+ },
+ {
+  "id": "s0311",
+  "ja": "オーストラリア等のIタイプには非対応",
+  "ctx": "p:a05 Anker Nano Universal Charger (4-in-1, 100W, Display) con"
+ },
+ {
+  "id": "s0312",
+  "ja": "約262gと重め",
+  "ctx": "p:a05 Anker Nano Universal Charger (4-in-1, 100W, Display) con"
+ },
+ {
+  "id": "s0313",
+  "ja": "行き先のコンセントの形（Iタイプは非対応）",
+  "ctx": "p:a05 Anker Nano Universal Charger (4-in-1, 100W, Display) check"
+ },
+ {
+  "id": "s0314",
+  "ja": "ディスプレイ搭載",
+  "ctx": "p:a05 Anker Nano Universal Charger (4-in-1, 100W, Display) feat"
+ },
+ {
+  "id": "s0315",
+  "ja": "オーストラリア等のIタイプは非対応",
+  "ctx": "p:a05 Anker Nano Universal Charger (4-in-1, 100W, Display) feat"
+ },
+ {
+  "id": "s0316",
+  "ja": "最大100W",
+  "ctx": "p:a05 Anker Nano Universal Charger (4-in-1, 100W, Display) row:出力"
+ },
+ {
+  "id": "s0317",
+  "ja": "USB-C×3、USB-A×1（最大4台同時）",
+  "ctx": "p:a05 Anker Nano Universal Charger (4-in-1, 100W, Display) row:ポート"
+ },
+ {
+  "id": "s0318",
+  "ja": "約95×50×40mm",
+  "ctx": "p:a05 Anker Nano Universal Charger (4-in-1, 100W, Display) row:サイズ"
+ },
+ {
+  "id": "s0319",
+  "ja": "約262g",
+  "ctx": "p:a05 Anker Nano Universal Charger (4-in-1, 100W, Display) row:重さ"
+ },
+ {
+  "id": "s0320",
+  "ja": "ダークグレー",
+  "ctx": "p:a05 Anker Nano Universal Charger (4-in-1, 100W, Display) variant"
+ },
+ {
+  "id": "s0321",
+  "ja": "スマホ1台用の超コンパクト20W",
+  "ctx": "p:a06 Anker Nano Charger (20W) short"
+ },
+ {
+  "id": "s0322",
+  "ja": "約30×30×30mm・約34gの超コンパクト",
+  "ctx": "p:a06 Anker Nano Charger (20W) pro"
+ },
+ {
+  "id": "s0323",
+  "ja": "カラー展開が豊富",
+  "ctx": "p:a06 Anker Nano Charger (20W) pro"
+ },
+ {
+  "id": "s0324",
+  "ja": "いちばん安い価格帯",
+  "ctx": "p:a06 Anker Nano Charger (20W) pro"
+ },
+ {
+  "id": "s0325",
+  "ja": "プラグは折りたためない",
+  "ctx": "p:a06 Anker Nano Charger (20W) con"
+ },
+ {
+  "id": "s0326",
+  "ja": "USB-C 1ポートだけ",
+  "ctx": "p:a06 Anker Nano Charger (20W) con"
+ },
+ {
+  "id": "s0327",
+  "ja": "超コンパクト",
+  "ctx": "p:a06 Anker Nano Charger (20W) feat"
+ },
+ {
+  "id": "s0328",
+  "ja": "プラグは折りたたみ不可",
+  "ctx": "p:a06 Anker Nano Charger (20W) feat"
+ },
+ {
+  "id": "s0329",
+  "ja": "最大20W",
+  "ctx": "p:a06 Anker Nano Charger (20W) row:出力"
+ },
+ {
+  "id": "s0330",
+  "ja": "なし（折りたたみ不可）",
+  "ctx": "p:a06 Anker Nano Charger (20W) row:折りたたみプラグ"
+ },
+ {
+  "id": "s0331",
+  "ja": "約30×30×30mm",
+  "ctx": "p:a06 Anker Nano Charger (20W) row:サイズ"
+ },
+ {
+  "id": "s0332",
+  "ja": "約34g",
+  "ctx": "p:a06 Anker Nano Charger (20W) row:重さ"
+ },
+ {
+  "id": "s0333",
+  "ja": "パープル",
+  "ctx": "p:a06 Anker Nano Charger (20W) variant"
+ },
+ {
+  "id": "s0334",
+  "ja": "ピンク",
+  "ctx": "p:a06 Anker Nano Charger (20W) variant"
+ },
+ {
+  "id": "s0335",
+  "ja": "グレイッシュブルー",
+  "ctx": "p:a06 Anker Nano Charger (20W) variant"
+ },
+ {
+  "id": "s0336",
+  "ja": "スマホ・タブレット向けの小型30W",
+  "ctx": "p:a07 Anker 511 Charger (Nano 3, 30W) short"
+ },
+ {
+  "id": "s0337",
+  "ja": "最大30W（PPS対応）で約40g",
+  "ctx": "p:a07 Anker 511 Charger (Nano 3, 30W) pro"
+ },
+ {
+  "id": "s0338",
+  "ja": "最大30W（PPS対応）",
+  "ctx": "p:a07 Anker 511 Charger (Nano 3, 30W) row:出力"
+ },
+ {
+  "id": "s0339",
+  "ja": "約36×29×29mm",
+  "ctx": "p:a07 Anker 511 Charger (Nano 3, 30W) row:サイズ"
+ },
+ {
+  "id": "s0340",
+  "ja": "約40g",
+  "ctx": "p:a07 Anker 511 Charger (Nano 3, 30W) row:重さ"
+ },
+ {
+  "id": "s0341",
+  "ja": "グリーン",
+  "ctx": "p:a07 Anker 511 Charger (Nano 3, 30W) variant"
+ },
+ {
+  "id": "s0342",
+  "ja": "手のひらサイズの30W（Zolo）",
+  "ctx": "p:a08 Anker Zolo Charger (30W) short"
+ },
+ {
+  "id": "s0343",
+  "ja": "手のひらに収まるコンパクトサイズ",
+  "ctx": "p:a08 Anker Zolo Charger (30W) pro"
+ },
+ {
+  "id": "s0344",
+  "ja": "4色展開",
+  "ctx": "p:a08 Anker Zolo Charger (30W) pro"
+ },
+ {
+  "id": "s0345",
+  "ja": "サイズの記載が公式ページにない",
+  "ctx": "p:a08 Anker Zolo Charger (30W) con"
+ },
+ {
+  "id": "s0346",
+  "ja": "約49g",
+  "ctx": "p:a08 Anker Zolo Charger (30W) row:重さ"
+ },
+ {
+  "id": "s0347",
+  "ja": "GaN搭載の小型20W（Zolo）",
+  "ctx": "p:a09 Anker Zolo Charger (20W) short"
+ },
+ {
+  "id": "s0348",
+  "ja": "GaN搭載のコンパクト設計（約36×32×32mm）",
+  "ctx": "p:a09 Anker Zolo Charger (20W) pro"
+ },
+ {
+  "id": "s0349",
+  "ja": "重さの記載が公式ページにない",
+  "ctx": "p:a09 Anker Zolo Charger (20W) con"
+ },
+ {
+  "id": "s0350",
+  "ja": "GaN搭載のコンパクト設計",
+  "ctx": "p:a09 Anker Zolo Charger (20W) feat"
+ },
+ {
+  "id": "s0351",
+  "ja": "約36×32×32mm",
+  "ctx": "p:a09 Anker Zolo Charger (20W) row:サイズ"
+ },
+ {
+  "id": "s0352",
+  "ja": "巻取り式USB-Cケーブル付きの35W",
+  "ctx": "p:a10 Anker Nano Charger (35W, 巻取り式 USB-Cケーブル) short"
+ },
+ {
+  "id": "s0353",
+  "ja": "約70cmの巻取り式USB-Cケーブルが一体で、ケーブルを持ち歩かなくていい",
+  "ctx": "p:a10 Anker Nano Charger (35W, 巻取り式 USB-Cケーブル) pro"
+ },
+ {
+  "id": "s0354",
+  "ja": "USB-Cポートもあり2台同時に充電",
+  "ctx": "p:a10 Anker Nano Charger (35W, 巻取り式 USB-Cケーブル) pro"
+ },
+ {
+  "id": "s0355",
+  "ja": "2台同時でも合計35W",
+  "ctx": "p:a10 Anker Nano Charger (35W, 巻取り式 USB-Cケーブル) con"
+ },
+ {
+  "id": "s0356",
+  "ja": "約110gで、同じ出力帯の単体充電器より重い",
+  "ctx": "p:a10 Anker Nano Charger (35W, 巻取り式 USB-Cケーブル) con"
+ },
+ {
+  "id": "s0357",
+  "ja": "充電する機器の端子がUSB-Cか",
+  "ctx": "p:a10 Anker Nano Charger (35W, 巻取り式 USB-Cケーブル) check"
+ },
+ {
+  "id": "s0358",
+  "ja": "ケーブル一体型",
+  "ctx": "p:a10 Anker Nano Charger (35W, 巻取り式 USB-Cケーブル) feat"
+ },
+ {
+  "id": "s0359",
+  "ja": "最大35W（2ポート時も合計35W）",
+  "ctx": "p:a10 Anker Nano Charger (35W, 巻取り式 USB-Cケーブル) row:出力"
+ },
+ {
+  "id": "s0360",
+  "ja": "巻取り式USB-Cケーブル（約70cm）×1、USB-C×1",
+  "ctx": "p:a10 Anker Nano Charger (35W, 巻取り式 USB-Cケーブル) row:ポート"
+ },
+ {
+  "id": "s0361",
+  "ja": "一体型",
+  "ctx": "p:a10 Anker Nano Charger (35W, 巻取り式 USB-Cケーブル) row:ケーブル"
+ },
+ {
+  "id": "s0362",
+  "ja": "約61×48×30mm",
+  "ctx": "p:a10 Anker Nano Charger (35W, 巻取り式 USB-Cケーブル) row:サイズ"
+ },
+ {
+  "id": "s0363",
+  "ja": "約110g",
+  "ctx": "p:a10 Anker Nano Charger (35W, 巻取り式 USB-Cケーブル) row:重さ"
+ },
+ {
+  "id": "s0364",
+  "ja": "画面付き・100Wの3ポート（ケーブル同梱）",
+  "ctx": "p:a11 Anker Charger (100W, 3 Ports) with USB-C & USB-Cケーブル short"
+ },
+ {
+  "id": "s0365",
+  "ja": "単ポート最大100WでノートPCにも",
+  "ctx": "p:a11 Anker Charger (100W, 3 Ports) with USB-C & USB-Cケーブル pro"
+ },
+ {
+  "id": "s0366",
+  "ja": "タッチ操作のモニターで出力・温度が見える",
+  "ctx": "p:a11 Anker Charger (100W, 3 Ports) with USB-C & USB-Cケーブル pro"
+ },
+ {
+  "id": "s0367",
+  "ja": "USB-C×2＋USB-A×1、折りたたみ式プラグ",
+  "ctx": "p:a11 Anker Charger (100W, 3 Ports) with USB-C & USB-Cケーブル pro"
+ },
+ {
+  "id": "s0368",
+  "ja": "約220gと重め",
+  "ctx": "p:a11 Anker Charger (100W, 3 Ports) with USB-C & USB-Cケーブル con"
+ },
+ {
+  "id": "s0369",
+  "ja": "色で価格が違う（シルバー5,990円／ダークグレー9,990円）",
+  "ctx": "p:a11 Anker Charger (100W, 3 Ports) with USB-C & USB-Cケーブル con"
+ },
+ {
+  "id": "s0370",
+  "ja": "色（価格が違う）",
+  "ctx": "p:a11 Anker Charger (100W, 3 Ports) with USB-C & USB-Cケーブル check"
+ },
+ {
+  "id": "s0371",
+  "ja": "タッチ操作のモニター（出力・温度表示）",
+  "ctx": "p:a11 Anker Charger (100W, 3 Ports) with USB-C & USB-Cケーブル feat"
+ },
+ {
+  "id": "s0372",
+  "ja": "低電流モード",
+  "ctx": "p:a11 Anker Charger (100W, 3 Ports) with USB-C & USB-Cケーブル feat"
+ },
+ {
+  "id": "s0373",
+  "ja": "単ポート最大100W",
+  "ctx": "p:a11 Anker Charger (100W, 3 Ports) with USB-C & USB-Cケーブル row:出力"
+ },
+ {
+  "id": "s0374",
+  "ja": "USB-C×2、USB-A×1",
+  "ctx": "p:a11 Anker Charger (100W, 3 Ports) with USB-C & USB-Cケーブル row:ポート"
+ },
+ {
+  "id": "s0375",
+  "ja": "約69×55×34mm",
+  "ctx": "p:a11 Anker Charger (100W, 3 Ports) with USB-C & USB-Cケーブル row:サイズ"
+ },
+ {
+  "id": "s0376",
+  "ja": "約220g",
+  "ctx": "p:a11 Anker Charger (100W, 3 Ports) with USB-C & USB-Cケーブル row:重さ"
+ },
+ {
+  "id": "s0377",
+  "ja": "シルバー",
+  "ctx": "p:a11 Anker Charger (100W, 3 Ports) with USB-C & USB-Cケーブル variant"
+ },
+ {
+  "id": "s0378",
+  "ja": "ケーブル同梱の100W・3ポート（Nano II）",
+  "ctx": "p:a12 Anker 736 Charger (Nano ll 100W) with USB-C & USB-C ケーブル short"
+ },
+ {
+  "id": "s0379",
+  "ja": "最大100W、3台同時充電",
+  "ctx": "p:a12 Anker 736 Charger (Nano ll 100W) with USB-C & USB-C ケーブル pro"
+ },
+ {
+  "id": "s0380",
+  "ja": "USB-Cケーブル（約1.5m）同梱",
+  "ctx": "p:a12 Anker 736 Charger (Nano ll 100W) with USB-C & USB-C ケーブル pro"
+ },
+ {
+  "id": "s0381",
+  "ja": "3ポート同時だと合計最大93W",
+  "ctx": "p:a12 Anker 736 Charger (Nano ll 100W) with USB-C & USB-C ケーブル con"
+ },
+ {
+  "id": "s0382",
+  "ja": "約217gと重め",
+  "ctx": "p:a12 Anker 736 Charger (Nano ll 100W) with USB-C & USB-C ケーブル con"
+ },
+ {
+  "id": "s0383",
+  "ja": "3台同時充電",
+  "ctx": "p:a12 Anker 736 Charger (Nano ll 100W) with USB-C & USB-C ケーブル feat"
+ },
+ {
+  "id": "s0384",
+  "ja": "最大100W（3ポート時は合計最大93W）",
+  "ctx": "p:a12 Anker 736 Charger (Nano ll 100W) with USB-C & USB-C ケーブル row:出力"
+ },
+ {
+  "id": "s0385",
+  "ja": "約67×57×32mm",
+  "ctx": "p:a12 Anker 736 Charger (Nano ll 100W) with USB-C & USB-C ケーブル row:サイズ"
+ },
+ {
+  "id": "s0386",
+  "ja": "約217g（充電器）",
+  "ctx": "p:a12 Anker 736 Charger (Nano ll 100W) with USB-C & USB-C ケーブル row:重さ"
+ },
+ {
+  "id": "s0387",
+  "ja": "140W・4ポートでノートPCも高速に",
+  "ctx": "p:a13 Anker Charger (140W, 4 Ports) with USB-C & USB-C ケーブル short"
+ },
+ {
+  "id": "s0388",
+  "ja": "単ポート最大140Wで16インチMacBook Proを30分で50%",
+  "ctx": "p:a13 Anker Charger (140W, 4 Ports) with USB-C & USB-C ケーブル pro"
+ },
+ {
+  "id": "s0389",
+  "ja": "USB-C×3＋USB-A×1で4台同時",
+  "ctx": "p:a13 Anker Charger (140W, 4 Ports) with USB-C & USB-C ケーブル pro"
+ },
+ {
+  "id": "s0390",
+  "ja": "USB-Cケーブル（約1.5m）同梱・ディスプレイ付き",
+  "ctx": "p:a13 Anker Charger (140W, 4 Ports) with USB-C & USB-C ケーブル pro"
+ },
+ {
+  "id": "s0391",
+  "ja": "約275gと重い",
+  "ctx": "p:a13 Anker Charger (140W, 4 Ports) with USB-C & USB-C ケーブル con"
+ },
+ {
+  "id": "s0392",
+  "ja": "出力・温度のディスプレイ（タッチ式ボタンで切替）",
+  "ctx": "p:a13 Anker Charger (140W, 4 Ports) with USB-C & USB-C ケーブル feat"
+ },
+ {
+  "id": "s0393",
+  "ja": "16インチMacBook Proを30分で50%",
+  "ctx": "p:a13 Anker Charger (140W, 4 Ports) with USB-C & USB-C ケーブル feat"
+ },
+ {
+  "id": "s0394",
+  "ja": "単ポート最大140W（USB-C1またはC2）／合計最大140W",
+  "ctx": "p:a13 Anker Charger (140W, 4 Ports) with USB-C & USB-C ケーブル row:出力"
+ },
+ {
+  "id": "s0395",
+  "ja": "USB-C×3、USB-A×1（4台同時）",
+  "ctx": "p:a13 Anker Charger (140W, 4 Ports) with USB-C & USB-C ケーブル row:ポート"
+ },
+ {
+  "id": "s0396",
+  "ja": "約69×69×36mm",
+  "ctx": "p:a13 Anker Charger (140W, 4 Ports) with USB-C & USB-C ケーブル row:サイズ"
+ },
+ {
+  "id": "s0397",
+  "ja": "約275g",
+  "ctx": "p:a13 Anker Charger (140W, 4 Ports) with USB-C & USB-C ケーブル row:重さ"
+ },
+ {
+  "id": "s0398",
+  "ja": "画面付き・スイングプラグの45W",
+  "ctx": "p:a14 Anker Nano Charger (45W, Display, スイングプラグ) short"
+ },
+ {
+  "id": "s0399",
+  "ja": "出力・温度・バッテリー残量を表示",
+  "ctx": "p:a14 Anker Nano Charger (45W, Display, スイングプラグ) pro"
+ },
+ {
+  "id": "s0400",
+  "ja": "二方向に動くスイングプラグでコンセント周りと干渉しにくい",
+  "ctx": "p:a14 Anker Nano Charger (45W, Display, スイングプラグ) pro"
+ },
+ {
+  "id": "s0401",
+  "ja": "iPhoneモデル検知（iPhone 15〜17。17eを除く）",
+  "ctx": "p:a14 Anker Nano Charger (45W, Display, スイングプラグ) pro"
+ },
+ {
+  "id": "s0402",
+  "ja": "iPhoneの機種（モデル検知は15〜17シリーズ、17e除く）",
+  "ctx": "p:a14 Anker Nano Charger (45W, Display, スイングプラグ) check"
+ },
+ {
+  "id": "s0403",
+  "ja": "Anker初のiPhoneモデル検知（iPhone 15〜17シリーズ。17eを除く）",
+  "ctx": "p:a14 Anker Nano Charger (45W, Display, スイングプラグ) feat"
+ },
+ {
+  "id": "s0404",
+  "ja": "二方向に動く折りたたみスイングプラグ",
+  "ctx": "p:a14 Anker Nano Charger (45W, Display, スイングプラグ) feat"
+ },
+ {
+  "id": "s0405",
+  "ja": "保護充電モード",
+  "ctx": "p:a14 Anker Nano Charger (45W, Display, スイングプラグ) feat"
+ },
+ {
+  "id": "s0406",
+  "ja": "最大45W",
+  "ctx": "p:a14 Anker Nano Charger (45W, Display, スイングプラグ) row:出力"
+ },
+ {
+  "id": "s0407",
+  "ja": "約40×36×36mm",
+  "ctx": "p:a14 Anker Nano Charger (45W, Display, スイングプラグ) row:サイズ"
+ },
+ {
+  "id": "s0408",
+  "ja": "約72g",
+  "ctx": "p:a14 Anker Nano Charger (45W, Display, スイングプラグ) row:重さ"
+ },
+ {
+  "id": "s0409",
+  "ja": "オレンジ",
+  "ctx": "p:a14 Anker Nano Charger (45W, Display, スイングプラグ) variant"
+ },
+ {
+  "id": "s0410",
+  "ja": "世界最小クラスの70W・3ポート",
+  "ctx": "p:a15 Anker Nano Charger (70W, 3 Ports) short"
+ },
+ {
+  "id": "s0411",
+  "ja": "単ポート最大70WでノートPCにも",
+  "ctx": "p:a15 Anker Nano Charger (70W, 3 Ports) pro"
+ },
+ {
+  "id": "s0412",
+  "ja": "USB-C×2＋USB-A×1",
+  "ctx": "p:a15 Anker Nano Charger (70W, 3 Ports) pro"
+ },
+ {
+  "id": "s0413",
+  "ja": "世界最小クラス（2025年7月時点、Anker調べ）・抜け落ちづらい設計",
+  "ctx": "p:a15 Anker Nano Charger (70W, 3 Ports) pro"
+ },
+ {
+  "id": "s0414",
+  "ja": "世界最小クラス（2025年7月時点、Anker調べ）",
+  "ctx": "p:a15 Anker Nano Charger (70W, 3 Ports) feat"
+ },
+ {
+  "id": "s0415",
+  "ja": "抜け落ちづらい設計",
+  "ctx": "p:a15 Anker Nano Charger (70W, 3 Ports) feat"
+ },
+ {
+  "id": "s0416",
+  "ja": "単ポート最大70W",
+  "ctx": "p:a15 Anker Nano Charger (70W, 3 Ports) row:出力"
+ },
+ {
+  "id": "s0417",
+  "ja": "約53×43×32mm",
+  "ctx": "p:a15 Anker Nano Charger (70W, 3 Ports) row:サイズ"
+ },
+ {
+  "id": "s0418",
+  "ja": "約120g",
+  "ctx": "p:a15 Anker Nano Charger (70W, 3 Ports) row:重さ"
+ },
+ {
+  "id": "s0419",
+  "ja": "Zoloの70W・4台同時",
+  "ctx": "p:a16 Anker Zolo Charger (70W, 4 Ports) short"
+ },
+ {
+  "id": "s0420",
+  "ja": "MacBook Airも急速充電",
+  "ctx": "p:a16 Anker Zolo Charger (70W, 4 Ports) pro"
+ },
+ {
+  "id": "s0421",
+  "ja": "折りたたみ式プラグ・抜け落ちづらい設計",
+  "ctx": "p:a16 Anker Zolo Charger (70W, 4 Ports) pro"
+ },
+ {
+  "id": "s0422",
+  "ja": "複数ポートで出力が下がる（2ポート時最大67.5W、3ポート時最大64.5W）",
+  "ctx": "p:a16 Anker Zolo Charger (70W, 4 Ports) con"
+ },
+ {
+  "id": "s0423",
+  "ja": "単ポート最大70W（2ポート時 最大67.5W、3ポート時 最大64.5W）",
+  "ctx": "p:a16 Anker Zolo Charger (70W, 4 Ports) row:出力"
+ },
+ {
+  "id": "s0424",
+  "ja": "約50×50×32mm",
+  "ctx": "p:a16 Anker Zolo Charger (70W, 4 Ports) row:サイズ"
+ },
+ {
+  "id": "s0425",
+  "ja": "約125g",
+  "ctx": "p:a16 Anker Zolo Charger (70W, 4 Ports) row:重さ"
+ },
+ {
+  "id": "s0426",
+  "ja": "薄型16mmの10000mAh・3ポート",
+  "ctx": "p:a17 Anker Power Bank (10000mAh, 22.5W) short"
+ },
+ {
+  "id": "s0427",
+  "ja": "厚さ約16mmの薄型",
+  "ctx": "p:a17 Anker Power Bank (10000mAh, 22.5W) pro"
+ },
+ {
+  "id": "s0428",
+  "ja": "USB-C×2＋USB-A×1の3ポート",
+  "ctx": "p:a17 Anker Power Bank (10000mAh, 22.5W) pro"
+ },
+ {
+  "id": "s0429",
+  "ja": "ケーブルを付属ストラップに収納できる",
+  "ctx": "p:a17 Anker Power Bank (10000mAh, 22.5W) pro"
+ },
+ {
+  "id": "s0430",
+  "ja": "最大22.5Wで、ノートPC向けではない",
+  "ctx": "p:a17 Anker Power Bank (10000mAh, 22.5W) con"
+ },
+ {
+  "id": "s0431",
+  "ja": "色で価格が違う（ブラック3,490円／ほか3,990円）",
+  "ctx": "p:a17 Anker Power Bank (10000mAh, 22.5W) con"
+ },
+ {
+  "id": "s0432",
+  "ja": "ケーブルを付属ストラップに収納可能",
+  "ctx": "p:a17 Anker Power Bank (10000mAh, 22.5W) feat"
+ },
+ {
+  "id": "s0433",
+  "ja": "最大22.5W",
+  "ctx": "p:a17 Anker Power Bank (10000mAh, 22.5W) row:出力"
+ },
+ {
+  "id": "s0434",
+  "ja": "USB-C 最大20W",
+  "ctx": "p:a17 Anker Power Bank (10000mAh, 22.5W) row:本体への入力"
+ },
+ {
+  "id": "s0435",
+  "ja": "3ポート（USB-C×2、USB-A×1）",
+  "ctx": "p:a17 Anker Power Bank (10000mAh, 22.5W) row:ポート"
+ },
+ {
+  "id": "s0436",
+  "ja": "約114×71×16mm",
+  "ctx": "p:a17 Anker Power Bank (10000mAh, 22.5W) row:サイズ"
+ },
+ {
+  "id": "s0437",
+  "ja": "約200g",
+  "ctx": "p:a17 Anker Power Bank (10000mAh, 22.5W) row:重さ"
+ },
+ {
+  "id": "s0438",
+  "ja": "ノートPCも充電できる20000mAh・ケーブル一体",
+  "ctx": "p:a18 Anker Power Bank (20000mAh, 87W, Built-In USB-C ケーブル) short"
+ },
+ {
+  "id": "s0439",
+  "ja": "USB-C最大65W・合計最大87WでノートPCも充電可能",
+  "ctx": "p:a18 Anker Power Bank (20000mAh, 87W, Built-In USB-C ケーブル) pro"
+ },
+ {
+  "id": "s0440",
+  "ja": "USB-Cケーブル一体型",
+  "ctx": "p:a18 Anker Power Bank (20000mAh, 87W, Built-In USB-C ケーブル) pro"
+ },
+ {
+  "id": "s0441",
+  "ja": "20000mAh（iPhone 15を約4回）",
+  "ctx": "p:a18 Anker Power Bank (20000mAh, 87W, Built-In USB-C ケーブル) pro"
+ },
+ {
+  "id": "s0442",
+  "ja": "約430gと重い",
+  "ctx": "p:a18 Anker Power Bank (20000mAh, 87W, Built-In USB-C ケーブル) con"
+ },
+ {
+  "id": "s0443",
+  "ja": "ノートPCも充電可能",
+  "ctx": "p:a18 Anker Power Bank (20000mAh, 87W, Built-In USB-C ケーブル) feat"
+ },
+ {
+  "id": "s0444",
+  "ja": "合計最大87W（USB-C 最大65W、USB-A 最大22.5W）",
+  "ctx": "p:a18 Anker Power Bank (20000mAh, 87W, Built-In USB-C ケーブル) row:出力"
+ },
+ {
+  "id": "s0445",
+  "ja": "内蔵USB-Cケーブル、USB-C、USB-A",
+  "ctx": "p:a18 Anker Power Bank (20000mAh, 87W, Built-In USB-C ケーブル) row:ポート"
+ },
+ {
+  "id": "s0446",
+  "ja": "約158×74×26mm",
+  "ctx": "p:a18 Anker Power Bank (20000mAh, 87W, Built-In USB-C ケーブル) row:サイズ"
+ },
+ {
+  "id": "s0447",
+  "ja": "約430g",
+  "ctx": "p:a18 Anker Power Bank (20000mAh, 87W, Built-In USB-C ケーブル) row:重さ"
+ },
+ {
+  "id": "s0448",
+  "ja": "本体充電も速い20000mAh",
+  "ctx": "p:a19 Anker Power Bank (20000mAh, 30W) short"
+ },
+ {
+  "id": "s0449",
+  "ja": "入力最大30Wで本体への充電も速い",
+  "ctx": "p:a19 Anker Power Bank (20000mAh, 30W) pro"
+ },
+ {
+  "id": "s0450",
+  "ja": "ストラップになるケーブル付属",
+  "ctx": "p:a19 Anker Power Bank (20000mAh, 30W) pro"
+ },
+ {
+  "id": "s0451",
+  "ja": "約462gと重い",
+  "ctx": "p:a19 Anker Power Bank (20000mAh, 30W) con"
+ },
+ {
+  "id": "s0452",
+  "ja": "USB-Aは最大18W",
+  "ctx": "p:a19 Anker Power Bank (20000mAh, 30W) con"
+ },
+ {
+  "id": "s0453",
+  "ja": "本体への充電も速い",
+  "ctx": "p:a19 Anker Power Bank (20000mAh, 30W) feat"
+ },
+ {
+  "id": "s0454",
+  "ja": "USB-C 最大30W、USB-A 最大18W",
+  "ctx": "p:a19 Anker Power Bank (20000mAh, 30W) row:出力"
+ },
+ {
+  "id": "s0455",
+  "ja": "最大30W",
+  "ctx": "p:a19 Anker Power Bank (20000mAh, 30W) row:本体への入力"
+ },
+ {
+  "id": "s0456",
+  "ja": "約153×71×28mm",
+  "ctx": "p:a19 Anker Power Bank (20000mAh, 30W) row:サイズ"
+ },
+ {
+  "id": "s0457",
+  "ja": "約462g",
+  "ctx": "p:a19 Anker Power Bank (20000mAh, 30W) row:重さ"
+ },
+ {
+  "id": "s0458",
+  "ja": "Lightning端子を直接挿す小型5000mAh",
+  "ctx": "p:a20 Anker Nano Power Bank (12W, Built-In Lightning Connector) short"
+ },
+ {
+  "id": "s0459",
+  "ja": "折りたたみ式Lightning端子一体型でケーブル不要",
+  "ctx": "p:a20 Anker Nano Power Bank (12W, Built-In Lightning Connector) pro"
+ },
+ {
+  "id": "s0460",
+  "ja": "約99gと軽い",
+  "ctx": "p:a20 Anker Nano Power Bank (12W, Built-In Lightning Connector) pro"
+ },
+ {
+  "id": "s0461",
+  "ja": "出力は最大12W",
+  "ctx": "p:a20 Anker Nano Power Bank (12W, Built-In Lightning Connector) con"
+ },
+ {
+  "id": "s0462",
+  "ja": "5000mAh（iPhone 14を約1回）",
+  "ctx": "p:a20 Anker Nano Power Bank (12W, Built-In Lightning Connector) con"
+ },
+ {
+  "id": "s0463",
+  "ja": "iPhoneの端子がLightningか（USB-Cのモデルには使えない）",
+  "ctx": "p:a20 Anker Nano Power Bank (12W, Built-In Lightning Connector) check"
+ },
+ {
+  "id": "s0464",
+  "ja": "折りたたみ式Lightning端子一体型",
+  "ctx": "p:a20 Anker Nano Power Bank (12W, Built-In Lightning Connector) feat"
+ },
+ {
+  "id": "s0465",
+  "ja": "ケーブル不要",
+  "ctx": "p:a20 Anker Nano Power Bank (12W, Built-In Lightning Connector) feat"
+ },
+ {
+  "id": "s0466",
+  "ja": "Lightning 最大12W",
+  "ctx": "p:a20 Anker Nano Power Bank (12W, Built-In Lightning Connector) row:出力"
+ },
+ {
+  "id": "s0467",
+  "ja": "USB-C 最大15W",
+  "ctx": "p:a20 Anker Nano Power Bank (12W, Built-In Lightning Connector) row:本体への入力"
+ },
+ {
+  "id": "s0468",
+  "ja": "Lightning端子一体",
+  "ctx": "p:a20 Anker Nano Power Bank (12W, Built-In Lightning Connector) row:ケーブル"
+ },
+ {
+  "id": "s0469",
+  "ja": "約77×37×25mm",
+  "ctx": "p:a20 Anker Nano Power Bank (12W, Built-In Lightning Connector) row:サイズ"
+ },
+ {
+  "id": "s0470",
+  "ja": "約99g",
+  "ctx": "p:a20 Anker Nano Power Bank (12W, Built-In Lightning Connector) row:重さ"
+ },
+ {
+  "id": "s0471",
+  "ja": "巻取りケーブル＋画面付きの10000mAh・45W",
+  "ctx": "p:a21 Anker Nano Power Bank (10000mAh, 45W, 巻取り式 USB-Cケーブル) short"
+ },
+ {
+  "id": "s0472",
+  "ja": "巻取り式USB-Cケーブル（約7〜70cm、8段階）",
+  "ctx": "p:a21 Anker Nano Power Bank (10000mAh, 45W, 巻取り式 USB-Cケーブル) pro"
+ },
+ {
+  "id": "s0473",
+  "ja": "USB-C最大45W",
+  "ctx": "p:a21 Anker Nano Power Bank (10000mAh, 45W, 巻取り式 USB-Cケーブル) pro"
+ },
+ {
+  "id": "s0474",
+  "ja": "残量・出力・温度のディスプレイ、パススルー充電",
+  "ctx": "p:a21 Anker Nano Power Bank (10000mAh, 45W, 巻取り式 USB-Cケーブル) pro"
+ },
+ {
+  "id": "s0475",
+  "ja": "約230gで、同じ10000mAhの薄型より重い",
+  "ctx": "p:a21 Anker Nano Power Bank (10000mAh, 45W, 巻取り式 USB-Cケーブル) con"
+ },
+ {
+  "id": "s0476",
+  "ja": "残量・出力・温度のディスプレイ",
+  "ctx": "p:a21 Anker Nano Power Bank (10000mAh, 45W, 巻取り式 USB-Cケーブル) feat"
+ },
+ {
+  "id": "s0477",
+  "ja": "パススルー充電対応",
+  "ctx": "p:a21 Anker Nano Power Bank (10000mAh, 45W, 巻取り式 USB-Cケーブル) feat"
+ },
+ {
+  "id": "s0478",
+  "ja": "USB-C 最大45W、USB-A 最大22.5W",
+  "ctx": "p:a21 Anker Nano Power Bank (10000mAh, 45W, 巻取り式 USB-Cケーブル) row:出力"
+ },
+ {
+  "id": "s0479",
+  "ja": "巻取り式（一体型）",
+  "ctx": "p:a21 Anker Nano Power Bank (10000mAh, 45W, 巻取り式 USB-Cケーブル) row:ケーブル"
+ },
+ {
+  "id": "s0480",
+  "ja": "巻取り式USB-Cケーブル（約7〜70cm、8段階）、USB-C、USB-A",
+  "ctx": "p:a21 Anker Nano Power Bank (10000mAh, 45W, 巻取り式 USB-Cケーブル) row:ポート"
+ },
+ {
+  "id": "s0481",
+  "ja": "約82×51×36mm",
+  "ctx": "p:a21 Anker Nano Power Bank (10000mAh, 45W, 巻取り式 USB-Cケーブル) row:サイズ"
+ },
+ {
+  "id": "s0482",
+  "ja": "約230g",
+  "ctx": "p:a21 Anker Nano Power Bank (10000mAh, 45W, 巻取り式 USB-Cケーブル) row:重さ"
+ },
+ {
+  "id": "s0483",
+  "ja": "ミントブルー",
+  "ctx": "p:a21 Anker Nano Power Bank (10000mAh, 45W, 巻取り式 USB-Cケーブル) variant"
+ },
+ {
+  "id": "s0484",
+  "ja": "ケーブル一体の薄型10000mAh（Zolo）",
+  "ctx": "p:a22 Anker Zolo Power Bank (10000mAh, 22.5W, Built-In USB-Cケーブル) short"
+ },
+ {
+  "id": "s0485",
+  "ja": "厚さ約15mm",
+  "ctx": "p:a22 Anker Zolo Power Bank (10000mAh, 22.5W, Built-In USB-Cケーブル) pro"
+ },
+ {
+  "id": "s0486",
+  "ja": "パススルー充電",
+  "ctx": "p:a22 Anker Zolo Power Bank (10000mAh, 22.5W, Built-In USB-Cケーブル) pro"
+ },
+ {
+  "id": "s0487",
+  "ja": "複数台を同時に使うと合計15W",
+  "ctx": "p:a22 Anker Zolo Power Bank (10000mAh, 22.5W, Built-In USB-Cケーブル) con"
+ },
+ {
+  "id": "s0488",
+  "ja": "10000mAh（iPhone 16を約2回）",
+  "ctx": "p:a22 Anker Zolo Power Bank (10000mAh, 22.5W, Built-In USB-Cケーブル) row:容量"
+ },
+ {
+  "id": "s0489",
+  "ja": "最大22.5W（複数利用時 合計15W）",
+  "ctx": "p:a22 Anker Zolo Power Bank (10000mAh, 22.5W, Built-In USB-Cケーブル) row:出力"
+ },
+ {
+  "id": "s0490",
+  "ja": "USB-Cケーブル一体、USB-C、USB-A",
+  "ctx": "p:a22 Anker Zolo Power Bank (10000mAh, 22.5W, Built-In USB-Cケーブル) row:ポート"
+ },
+ {
+  "id": "s0491",
+  "ja": "約141×72×15mm",
+  "ctx": "p:a22 Anker Zolo Power Bank (10000mAh, 22.5W, Built-In USB-Cケーブル) row:サイズ"
+ },
+ {
+  "id": "s0492",
+  "ja": "約229g",
+  "ctx": "p:a22 Anker Zolo Power Bank (10000mAh, 22.5W, Built-In USB-Cケーブル) row:重さ"
+ },
+ {
+  "id": "s0493",
+  "ja": "残量ディスプレイ付き10000mAh・2ポート",
+  "ctx": "p:a23 Anker Power Bank (10000mAh, 22.5W, 2 Ports) short"
+ },
+ {
+  "id": "s0494",
+  "ja": "残量ディスプレイ",
+  "ctx": "p:a23 Anker Power Bank (10000mAh, 22.5W, 2 Ports) pro"
+ },
+ {
+  "id": "s0495",
+  "ja": "USB-C×1＋USB-A×1",
+  "ctx": "p:a23 Anker Power Bank (10000mAh, 22.5W, 2 Ports) pro"
+ },
+ {
+  "id": "s0496",
+  "ja": "2ポート同時だと合計15W",
+  "ctx": "p:a23 Anker Power Bank (10000mAh, 22.5W, 2 Ports) con"
+ },
+ {
+  "id": "s0497",
+  "ja": "約260g",
+  "ctx": "p:a23 Anker Power Bank (10000mAh, 22.5W, 2 Ports) con"
+ },
+ {
+  "id": "s0498",
+  "ja": "10000mAh（iPhone 15を約2回）",
+  "ctx": "p:a23 Anker Power Bank (10000mAh, 22.5W, 2 Ports) row:容量"
+ },
+ {
+  "id": "s0499",
+  "ja": "最大22.5W（2ポート時 合計15W）",
+  "ctx": "p:a23 Anker Power Bank (10000mAh, 22.5W, 2 Ports) row:出力"
+ },
+ {
+  "id": "s0500",
+  "ja": "約151×71×16mm",
+  "ctx": "p:a23 Anker Power Bank (10000mAh, 22.5W, 2 Ports) row:サイズ"
+ },
+ {
+  "id": "s0501",
+  "ja": "充電器にもなる5000mAh（Fusion）",
+  "ctx": "p:a24 Anker Power Bank (30W, Fusion, Built-In USB-C ケーブル) short"
+ },
+ {
+  "id": "s0502",
+  "ja": "充電器・モバイルバッテリー・ケーブルの3-in-1",
+  "ctx": "p:a24 Anker Power Bank (30W, Fusion, Built-In USB-C ケーブル) pro"
+ },
+ {
+  "id": "s0503",
+  "ja": "コンセントに挿すだけで本体も充電",
+  "ctx": "p:a24 Anker Power Bank (30W, Fusion, Built-In USB-C ケーブル) pro"
+ },
+ {
+  "id": "s0504",
+  "ja": "充電器としては最大30W",
+  "ctx": "p:a24 Anker Power Bank (30W, Fusion, Built-In USB-C ケーブル) pro"
+ },
+ {
+  "id": "s0505",
+  "ja": "容量は5000mAh",
+  "ctx": "p:a24 Anker Power Bank (30W, Fusion, Built-In USB-C ケーブル) con"
+ },
+ {
+  "id": "s0506",
+  "ja": "バッテリーとしては最大22.5W",
+  "ctx": "p:a24 Anker Power Bank (30W, Fusion, Built-In USB-C ケーブル) con"
+ },
+ {
+  "id": "s0507",
+  "ja": "コンセントに挿すだけで本体充電",
+  "ctx": "p:a24 Anker Power Bank (30W, Fusion, Built-In USB-C ケーブル) feat"
+ },
+ {
+  "id": "s0508",
+  "ja": "充電器として最大30W／バッテリーとして最大22.5W",
+  "ctx": "p:a24 Anker Power Bank (30W, Fusion, Built-In USB-C ケーブル) row:出力"
+ },
+ {
+  "id": "s0509",
+  "ja": "コンセント、USB-C",
+  "ctx": "p:a24 Anker Power Bank (30W, Fusion, Built-In USB-C ケーブル) row:本体への入力"
+ },
+ {
+  "id": "s0510",
+  "ja": "内蔵USB-Cケーブル、USB-C",
+  "ctx": "p:a24 Anker Power Bank (30W, Fusion, Built-In USB-C ケーブル) row:ポート"
+ },
+ {
+  "id": "s0511",
+  "ja": "約83×50×31mm",
+  "ctx": "p:a24 Anker Power Bank (30W, Fusion, Built-In USB-C ケーブル) row:サイズ"
+ },
+ {
+  "id": "s0512",
+  "ja": "充電器にもなる10000mAh（Fusion）",
+  "ctx": "p:a25 Anker Power Bank (10000mAh, Fusion, Built-In USB-C ケーブル) short"
+ },
+ {
+  "id": "s0513",
+  "ja": "充電器としてもバッテリーとしても最大30W",
+  "ctx": "p:a25 Anker Power Bank (10000mAh, Fusion, Built-In USB-C ケーブル) pro"
+ },
+ {
+  "id": "s0514",
+  "ja": "約250g",
+  "ctx": "p:a25 Anker Power Bank (10000mAh, Fusion, Built-In USB-C ケーブル) con"
+ },
+ {
+  "id": "s0515",
+  "ja": "約108×51×31mm",
+  "ctx": "p:a25 Anker Power Bank (10000mAh, Fusion, Built-In USB-C ケーブル) row:サイズ"
+ },
+ {
+  "id": "s0516",
+  "ja": "USB-CとLightningの2本内蔵・20000mAh",
+  "ctx": "p:a26 Anker Zolo Power Bank (20000mAh, 30W, Built-In USB-C / ライトニングケーブル) short"
+ },
+ {
+  "id": "s0517",
+  "ja": "USB-CケーブルとLightningケーブルを両方内蔵",
+  "ctx": "p:a26 Anker Zolo Power Bank (20000mAh, 30W, Built-In USB-C / ライトニングケーブル) pro"
+ },
+ {
+  "id": "s0518",
+  "ja": "最大4台同時",
+  "ctx": "p:a26 Anker Zolo Power Bank (20000mAh, 30W, Built-In USB-C / ライトニングケーブル) pro"
+ },
+ {
+  "id": "s0519",
+  "ja": "20000mAh（iPhone 16を約4回）",
+  "ctx": "p:a26 Anker Zolo Power Bank (20000mAh, 30W, Built-In USB-C / ライトニングケーブル) pro"
+ },
+ {
+  "id": "s0520",
+  "ja": "同時利用時は合計15W",
+  "ctx": "p:a26 Anker Zolo Power Bank (20000mAh, 30W, Built-In USB-C / ライトニングケーブル) con"
+ },
+ {
+  "id": "s0521",
+  "ja": "入力は最大20W",
+  "ctx": "p:a26 Anker Zolo Power Bank (20000mAh, 30W, Built-In USB-C / ライトニングケーブル) con"
+ },
+ {
+  "id": "s0522",
+  "ja": "家族の機器の端子（USB-C／Lightning）",
+  "ctx": "p:a26 Anker Zolo Power Bank (20000mAh, 30W, Built-In USB-C / ライトニングケーブル) check"
+ },
+ {
+  "id": "s0523",
+  "ja": "2種類のケーブル一体型",
+  "ctx": "p:a26 Anker Zolo Power Bank (20000mAh, 30W, Built-In USB-C / ライトニングケーブル) feat"
+ },
+ {
+  "id": "s0524",
+  "ja": "USB-C 最大30W、Lightning 最大27W、USB-A 最大22.5W（同時利用時 合計15W）",
+  "ctx": "p:a26 Anker Zolo Power Bank (20000mAh, 30W, Built-In USB-C / ライトニングケーブル) row:出力"
+ },
+ {
+  "id": "s0525",
+  "ja": "USB-Cケーブル、Lightningケーブル、USB-C、USB-A（4台同時）",
+  "ctx": "p:a26 Anker Zolo Power Bank (20000mAh, 30W, Built-In USB-C / ライトニングケーブル) row:ポート"
+ },
+ {
+  "id": "s0526",
+  "ja": "約120×73×31mm",
+  "ctx": "p:a26 Anker Zolo Power Bank (20000mAh, 30W, Built-In USB-C / ライトニングケーブル) row:サイズ"
+ },
+ {
+  "id": "s0527",
+  "ja": "約360g",
+  "ctx": "p:a26 Anker Zolo Power Bank (20000mAh, 30W, Built-In USB-C / ライトニングケーブル) row:重さ"
+ },
+ {
+  "id": "s0528",
+  "ja": "ノートPC向け大容量25000mAh・合計165W",
+  "ctx": "p:a27 Anker Power Bank (25000mAh, Built-In & 巻取り式USB-Cケーブル) short"
+ },
+ {
+  "id": "s0529",
+  "ja": "合計最大165W（USB-C各最大100W）",
+  "ctx": "p:a27 Anker Power Bank (25000mAh, Built-In & 巻取り式USB-Cケーブル) pro"
+ },
+ {
+  "id": "s0530",
+  "ja": "巻取り式と一体型のUSB-Cケーブル2本",
+  "ctx": "p:a27 Anker Power Bank (25000mAh, Built-In & 巻取り式USB-Cケーブル) pro"
+ },
+ {
+  "id": "s0531",
+  "ja": "MacBook Airを約1回充電・ディスプレイ付き",
+  "ctx": "p:a27 Anker Power Bank (25000mAh, Built-In & 巻取り式USB-Cケーブル) pro"
+ },
+ {
+  "id": "s0532",
+  "ja": "約595gと重い",
+  "ctx": "p:a27 Anker Power Bank (25000mAh, Built-In & 巻取り式USB-Cケーブル) con"
+ },
+ {
+  "id": "s0533",
+  "ja": "17,990円と高め",
+  "ctx": "p:a27 Anker Power Bank (25000mAh, Built-In & 巻取り式USB-Cケーブル) con"
+ },
+ {
+  "id": "s0534",
+  "ja": "飛行機に持ち込む場合は航空会社の規定",
+  "ctx": "p:a27 Anker Power Bank (25000mAh, Built-In & 巻取り式USB-Cケーブル) check"
+ },
+ {
+  "id": "s0535",
+  "ja": "残量・入出力のディスプレイ",
+  "ctx": "p:a27 Anker Power Bank (25000mAh, Built-In & 巻取り式USB-Cケーブル) feat"
+ },
+ {
+  "id": "s0536",
+  "ja": "MacBook Airを約1回充電",
+  "ctx": "p:a27 Anker Power Bank (25000mAh, Built-In & 巻取り式USB-Cケーブル) feat"
+ },
+ {
+  "id": "s0537",
+  "ja": "25000mAh（iPhone 17を約4回）",
+  "ctx": "p:a27 Anker Power Bank (25000mAh, Built-In & 巻取り式USB-Cケーブル) row:容量"
+ },
+ {
+  "id": "s0538",
+  "ja": "合計最大165W（USB-C各 最大100W、USB-A 最大33W）",
+  "ctx": "p:a27 Anker Power Bank (25000mAh, Built-In & 巻取り式USB-Cケーブル) row:出力"
+ },
+ {
+  "id": "s0539",
+  "ja": "巻取り式USB-Cケーブル、一体型USB-Cケーブル、USB-C、USB-A（4台同時）",
+  "ctx": "p:a27 Anker Power Bank (25000mAh, Built-In & 巻取り式USB-Cケーブル) row:ポート"
+ },
+ {
+  "id": "s0540",
+  "ja": "約158×54×49mm",
+  "ctx": "p:a27 Anker Power Bank (25000mAh, Built-In & 巻取り式USB-Cケーブル) row:サイズ"
+ },
+ {
+  "id": "s0541",
+  "ja": "約595g",
+  "ctx": "p:a27 Anker Power Bank (25000mAh, Built-In & 巻取り式USB-Cケーブル) row:重さ"
+ },
+ {
+  "id": "s0542",
+  "ja": "マグネットで付く10000mAh・アプリ対応（Plus）",
+  "ctx": "p:a28 Anker Nano Power Bank (MagGo, Plus) short"
+ },
+ {
+  "id": "s0543",
+  "ja": "マグネットで付けてワイヤレス最大15W（Qi2）",
+  "ctx": "p:a28 Anker Nano Power Bank (MagGo, Plus) pro"
+ },
+ {
+  "id": "s0544",
+  "ja": "ネオリチウムイオンバッテリー、釘刺し試験もクリアする安全設計",
+  "ctx": "p:a28 Anker Nano Power Bank (MagGo, Plus) pro"
+ },
+ {
+  "id": "s0545",
+  "ja": "アプリでバッテリー状態を確認",
+  "ctx": "p:a28 Anker Nano Power Bank (MagGo, Plus) pro"
+ },
+ {
+  "id": "s0546",
+  "ja": "同時利用時は合計17W",
+  "ctx": "p:a28 Anker Nano Power Bank (MagGo, Plus) con"
+ },
+ {
+  "id": "s0547",
+  "ja": "Slim（9,990円）より2,000円高い",
+  "ctx": "p:a28 Anker Nano Power Bank (MagGo, Plus) con"
+ },
+ {
+  "id": "s0548",
+  "ja": "iPhoneがMagSafe／Qi2対応か",
+  "ctx": "p:a28 Anker Nano Power Bank (MagGo, Plus) check"
+ },
+ {
+  "id": "s0549",
+  "ja": "ネオリチウムイオンバッテリー採用",
+  "ctx": "p:a28 Anker Nano Power Bank (MagGo, Plus) feat"
+ },
+ {
+  "id": "s0550",
+  "ja": "釘刺し試験もクリアする安全設計",
+  "ctx": "p:a28 Anker Nano Power Bank (MagGo, Plus) feat"
+ },
+ {
+  "id": "s0551",
+  "ja": "10000mAh（スマホ約2回）",
+  "ctx": "p:a28 Anker Nano Power Bank (MagGo, Plus) row:容量"
+ },
+ {
+  "id": "s0552",
+  "ja": "ワイヤレス最大15W（Qi2）、USB-C 最大30W（同時利用時 合計17W）",
+  "ctx": "p:a28 Anker Nano Power Bank (MagGo, Plus) row:出力"
+ },
+ {
+  "id": "s0553",
+  "ja": "約104×71×15mm",
+  "ctx": "p:a28 Anker Nano Power Bank (MagGo, Plus) row:サイズ"
+ },
+ {
+  "id": "s0554",
+  "ja": "約215g",
+  "ctx": "p:a28 Anker Nano Power Bank (MagGo, Plus) row:重さ"
+ },
+ {
+  "id": "s0555",
+  "ja": "USB-C端子を直接挿す小型5000mAh",
+  "ctx": "p:a29 Anker Nano Power Bank (22.5W, Built-In USB-C Connector) short"
+ },
+ {
+  "id": "s0556",
+  "ja": "USB-C端子一体型でケーブル不要",
+  "ctx": "p:a29 Anker Nano Power Bank (22.5W, Built-In USB-C Connector) pro"
+ },
+ {
+  "id": "s0557",
+  "ja": "5000mAh（スマホ約1回）",
+  "ctx": "p:a29 Anker Nano Power Bank (22.5W, Built-In USB-C Connector) con"
+ },
+ {
+  "id": "s0558",
+  "ja": "スマホの端子がUSB-Cか",
+  "ctx": "p:a29 Anker Nano Power Bank (22.5W, Built-In USB-C Connector) check"
+ },
+ {
+  "id": "s0559",
+  "ja": "USB-C端子一体型",
+  "ctx": "p:a29 Anker Nano Power Bank (22.5W, Built-In USB-C Connector) feat"
+ },
+ {
+  "id": "s0560",
+  "ja": "USB-C 最大18W",
+  "ctx": "p:a29 Anker Nano Power Bank (22.5W, Built-In USB-C Connector) row:本体への入力"
+ },
+ {
+  "id": "s0561",
+  "ja": "USB-C端子一体",
+  "ctx": "p:a29 Anker Nano Power Bank (22.5W, Built-In USB-C Connector) row:ケーブル"
+ },
+ {
+  "id": "s0562",
+  "ja": "約102g",
+  "ctx": "p:a29 Anker Nano Power Bank (22.5W, Built-In USB-C Connector) row:重さ"
+ },
+ {
+  "id": "s0563",
+  "ja": "マグネットで付く薄型10000mAh（Slim）",
+  "ctx": "p:a30 Anker MagGo Power Bank (10000mAh, Slim) short"
+ },
+ {
+  "id": "s0564",
+  "ja": "10000mAhで厚さ約15mm",
+  "ctx": "p:a30 Anker MagGo Power Bank (10000mAh, Slim) pro"
+ },
+ {
+  "id": "s0565",
+  "ja": "USB-Cは最大30W",
+  "ctx": "p:a30 Anker MagGo Power Bank (10000mAh, Slim) pro"
+ },
+ {
+  "id": "s0566",
+  "ja": "マグネットでピタッと充電",
+  "ctx": "p:a30 Anker MagGo Power Bank (10000mAh, Slim) feat"
+ },
+ {
+  "id": "s0567",
+  "ja": "約207g",
+  "ctx": "p:a30 Anker MagGo Power Bank (10000mAh, Slim) row:重さ"
+ },
+ {
+  "id": "s0568",
+  "ja": "厚さ8.6mmの超薄型マグネット5000mAh",
+  "ctx": "p:a31 Anker Nano Power Bank (5000mAh, MagGo, Slim) short"
+ },
+ {
+  "id": "s0569",
+  "ja": "厚さ約8.6mmの超薄型",
+  "ctx": "p:a31 Anker Nano Power Bank (5000mAh, MagGo, Slim) pro"
+ },
+ {
+  "id": "s0570",
+  "ja": "マグネットでワイヤレス最大15W（Qi2）",
+  "ctx": "p:a31 Anker Nano Power Bank (5000mAh, MagGo, Slim) pro"
+ },
+ {
+  "id": "s0571",
+  "ja": "充電中も操作しやすい",
+  "ctx": "p:a31 Anker Nano Power Bank (5000mAh, MagGo, Slim) pro"
+ },
+ {
+  "id": "s0572",
+  "ja": "ワイヤレス最大15W（Qi2）、USB-C 最大20W（同時利用時 合計17W）",
+  "ctx": "p:a31 Anker Nano Power Bank (5000mAh, MagGo, Slim) row:出力"
+ },
+ {
+  "id": "s0573",
+  "ja": "約102×71×8.6mm",
+  "ctx": "p:a31 Anker Nano Power Bank (5000mAh, MagGo, Slim) row:サイズ"
+ },
+ {
+  "id": "s0574",
+  "ja": "約122g",
+  "ctx": "p:a31 Anker Nano Power Bank (5000mAh, MagGo, Slim) row:重さ"
+ },
+ {
+  "id": "s0575",
+  "ja": "ゴールド",
+  "ctx": "p:a31 Anker Nano Power Bank (5000mAh, MagGo, Slim) variant"
+ },
+ {
+  "id": "s0576",
+  "ja": "アップグレード版",
+  "ctx": "p:a32 Anker 622 Magnetic Battery (MagGo) tag"
+ },
+ {
+  "id": "s0577",
+  "ja": "スタンド付きマグネット5000mAh（622）",
+  "ctx": "p:a32 Anker 622 Magnetic Battery (MagGo) short"
+ },
+ {
+  "id": "s0578",
+  "ja": "折りたたみ式スタンドで動画が見やすい",
+  "ctx": "p:a32 Anker 622 Magnetic Battery (MagGo) pro"
+ },
+ {
+  "id": "s0579",
+  "ja": "マグネット式・パススルー充電",
+  "ctx": "p:a32 Anker 622 Magnetic Battery (MagGo) pro"
+ },
+ {
+  "id": "s0580",
+  "ja": "ワイヤレスは最大7.5Wで、Qi2の15Wモデルより遅い",
+  "ctx": "p:a32 Anker 622 Magnetic Battery (MagGo) con"
+ },
+ {
+  "id": "s0581",
+  "ja": "5000mAh（約1回）",
+  "ctx": "p:a32 Anker 622 Magnetic Battery (MagGo) con"
+ },
+ {
+  "id": "s0582",
+  "ja": "iPhoneがMagSafe対応か",
+  "ctx": "p:a32 Anker 622 Magnetic Battery (MagGo) check"
+ },
+ {
+  "id": "s0583",
+  "ja": "折りたたみ式スタンド付き",
+  "ctx": "p:a32 Anker 622 Magnetic Battery (MagGo) feat"
+ },
+ {
+  "id": "s0584",
+  "ja": "マグネット式",
+  "ctx": "p:a32 Anker 622 Magnetic Battery (MagGo) feat"
+ },
+ {
+  "id": "s0585",
+  "ja": "5000mAh（iPhone 14/13/12を約1回）",
+  "ctx": "p:a32 Anker 622 Magnetic Battery (MagGo) row:容量"
+ },
+ {
+  "id": "s0586",
+  "ja": "ワイヤレス最大7.5W、USB-C 最大12W",
+  "ctx": "p:a32 Anker 622 Magnetic Battery (MagGo) row:出力"
+ },
+ {
+  "id": "s0587",
+  "ja": "USB-C 最大12W",
+  "ctx": "p:a32 Anker 622 Magnetic Battery (MagGo) row:本体への入力"
+ },
+ {
+  "id": "s0588",
+  "ja": "約105×67×13mm",
+  "ctx": "p:a32 Anker 622 Magnetic Battery (MagGo) row:サイズ"
+ },
+ {
+  "id": "s0589",
+  "ja": "約140g",
+  "ctx": "p:a32 Anker 622 Magnetic Battery (MagGo) row:重さ"
+ },
+ {
+  "id": "s0590",
+  "ja": "ケーブル一体の20000mAh・22.5W（Zolo）",
+  "ctx": "p:a33 Anker Zolo Power Bank (20000mAh, 22.5W, Built-In USB-Cケーブル） short"
+ },
+ {
+  "id": "s0591",
+  "ja": "20000mAh（iPhone 17を約4回）",
+  "ctx": "p:a33 Anker Zolo Power Bank (20000mAh, 22.5W, Built-In USB-Cケーブル） pro"
+ },
+ {
+  "id": "s0592",
+  "ja": "約391g",
+  "ctx": "p:a33 Anker Zolo Power Bank (20000mAh, 22.5W, Built-In USB-Cケーブル） con"
+ },
+ {
+  "id": "s0593",
+  "ja": "約141×72×28mm",
+  "ctx": "p:a33 Anker Zolo Power Bank (20000mAh, 22.5W, Built-In USB-Cケーブル） row:サイズ"
+ },
+ {
+  "id": "s0594",
+  "ja": "ケーブル一体の20000mAh・30W（Zolo）",
+  "ctx": "p:a34 Anker Zolo Power Bank (20000mAh, 30W, Built-In USB-Cケーブル) short"
+ },
+ {
+  "id": "s0595",
+  "ja": "20000mAhで4,990円",
+  "ctx": "p:a34 Anker Zolo Power Bank (20000mAh, 30W, Built-In USB-Cケーブル) pro"
+ },
+ {
+  "id": "s0596",
+  "ja": "USB-Cケーブル一体型（約15cm）",
+  "ctx": "p:a34 Anker Zolo Power Bank (20000mAh, 30W, Built-In USB-Cケーブル) pro"
+ },
+ {
+  "id": "s0597",
+  "ja": "USB-C最大30W",
+  "ctx": "p:a34 Anker Zolo Power Bank (20000mAh, 30W, Built-In USB-Cケーブル) pro"
+ },
+ {
+  "id": "s0598",
+  "ja": "一体型ケーブルは約15cmと短い",
+  "ctx": "p:a34 Anker Zolo Power Bank (20000mAh, 30W, Built-In USB-Cケーブル) con"
+ },
+ {
+  "id": "s0599",
+  "ja": "USB-C 最大30W、USB-A 最大22.5W（同時利用時 合計15W）",
+  "ctx": "p:a34 Anker Zolo Power Bank (20000mAh, 30W, Built-In USB-Cケーブル) row:出力"
+ },
+ {
+  "id": "s0600",
+  "ja": "USB-Cケーブル一体（約15cm）、USB-C出力、USB-A出力",
+  "ctx": "p:a34 Anker Zolo Power Bank (20000mAh, 30W, Built-In USB-Cケーブル) row:ポート"
+ },
+ {
+  "id": "s0601",
+  "ja": "約120×70×30mm",
+  "ctx": "p:a34 Anker Zolo Power Bank (20000mAh, 30W, Built-In USB-Cケーブル) row:サイズ"
+ },
+ {
+  "id": "s0602",
+  "ja": "折りたためる3-in-1（充電器同梱）",
+  "ctx": "p:a35 Anker MagGo Wireless Charging Station (Foldable 3-in-1) short"
+ },
+ {
+  "id": "s0603",
+  "ja": "iPhone・Apple Watch・イヤホンを3台同時",
+  "ctx": "p:a35 Anker MagGo Wireless Charging Station (Foldable 3-in-1) pro"
+ },
+ {
+  "id": "s0604",
+  "ja": "折りたたみ式で持ち運び向き・角度調整可",
+  "ctx": "p:a35 Anker MagGo Wireless Charging Station (Foldable 3-in-1) pro"
+ },
+ {
+  "id": "s0605",
+  "ja": "USB急速充電器とケーブル同梱",
+  "ctx": "p:a35 Anker MagGo Wireless Charging Station (Foldable 3-in-1) pro"
+ },
+ {
+  "id": "s0606",
+  "ja": "iPhoneは最大15W（Primeの25Wより遅い）",
+  "ctx": "p:a35 Anker MagGo Wireless Charging Station (Foldable 3-in-1) con"
+ },
+ {
+  "id": "s0607",
+  "ja": "3台同時",
+  "ctx": "p:a35 Anker MagGo Wireless Charging Station (Foldable 3-in-1) feat"
+ },
+ {
+  "id": "s0608",
+  "ja": "折りたたみ式で持ち運び向き",
+  "ctx": "p:a35 Anker MagGo Wireless Charging Station (Foldable 3-in-1) feat"
+ },
+ {
+  "id": "s0609",
+  "ja": "角度調整可能",
+  "ctx": "p:a35 Anker MagGo Wireless Charging Station (Foldable 3-in-1) feat"
+ },
+ {
+  "id": "s0610",
+  "ja": "iPhone 最大15W（Qi2）、Apple Watch 最大5W、イヤホン 最大5W（合計25W）",
+  "ctx": "p:a35 Anker MagGo Wireless Charging Station (Foldable 3-in-1) row:出力"
+ },
+ {
+  "id": "s0611",
+  "ja": "3台",
+  "ctx": "p:a35 Anker MagGo Wireless Charging Station (Foldable 3-in-1) row:同時に充電"
+ },
+ {
+  "id": "s0612",
+  "ja": "約89×60×25mm",
+  "ctx": "p:a35 Anker MagGo Wireless Charging Station (Foldable 3-in-1) row:サイズ"
+ },
+ {
+  "id": "s0613",
+  "ja": "約180g",
+  "ctx": "p:a35 Anker MagGo Wireless Charging Station (Foldable 3-in-1) row:重さ"
+ },
+ {
+  "id": "s0614",
+  "ja": "横並び薄型の3-in-1（充電器同梱）",
+  "ctx": "p:a36 Anker MagGo Wireless Charging Station (3-in-1, Foldable Pad) short"
+ },
+ {
+  "id": "s0615",
+  "ja": "3台同時、折りたたむとAirPodsケースほどの大きさ",
+  "ctx": "p:a36 Anker MagGo Wireless Charging Station (3-in-1, Foldable Pad) pro"
+ },
+ {
+  "id": "s0616",
+  "ja": "スマホスタンドにもなる",
+  "ctx": "p:a36 Anker MagGo Wireless Charging Station (3-in-1, Foldable Pad) pro"
+ },
+ {
+  "id": "s0617",
+  "ja": "充電器とケーブル同梱・約115g",
+  "ctx": "p:a36 Anker MagGo Wireless Charging Station (3-in-1, Foldable Pad) pro"
+ },
+ {
+  "id": "s0618",
+  "ja": "折りたたむとAirPodsケースほどの大きさ",
+  "ctx": "p:a36 Anker MagGo Wireless Charging Station (3-in-1, Foldable Pad) feat"
+ },
+ {
+  "id": "s0619",
+  "ja": "充電器とケーブル同梱",
+  "ctx": "p:a36 Anker MagGo Wireless Charging Station (3-in-1, Foldable Pad) feat"
+ },
+ {
+  "id": "s0620",
+  "ja": "約213×60×12mm（折りたたむと約6cm幅）",
+  "ctx": "p:a36 Anker MagGo Wireless Charging Station (3-in-1, Foldable Pad) row:サイズ"
+ },
+ {
+  "id": "s0621",
+  "ja": "約115g",
+  "ctx": "p:a36 Anker MagGo Wireless Charging Station (3-in-1, Foldable Pad) row:重さ"
+ },
+ {
+  "id": "s0622",
+  "ja": "立てて使うマグネットスタンド",
+  "ctx": "p:a37 Anker MagGo Wireless Charger (Stand) short"
+ },
+ {
+  "id": "s0623",
+  "ja": "パッドが360°回転し縦横どちらも可",
+  "ctx": "p:a37 Anker MagGo Wireless Charger (Stand) pro"
+ },
+ {
+  "id": "s0624",
+  "ja": "角度調整70°、水平にすればイヤホンも充電可",
+  "ctx": "p:a37 Anker MagGo Wireless Charger (Stand) pro"
+ },
+ {
+  "id": "s0625",
+  "ja": "Qi2 最大15W",
+  "ctx": "p:a37 Anker MagGo Wireless Charger (Stand) pro"
+ },
+ {
+  "id": "s0626",
+  "ja": "25W以上の充電器が別売りで必要",
+  "ctx": "p:a37 Anker MagGo Wireless Charger (Stand) con"
+ },
+ {
+  "id": "s0627",
+  "ja": "25W以上の充電器を持っているか",
+  "ctx": "p:a37 Anker MagGo Wireless Charger (Stand) check"
+ },
+ {
+  "id": "s0628",
+  "ja": "角度調整70°",
+  "ctx": "p:a37 Anker MagGo Wireless Charger (Stand) feat"
+ },
+ {
+  "id": "s0629",
+  "ja": "水平にすればイヤホンも充電可",
+  "ctx": "p:a37 Anker MagGo Wireless Charger (Stand) feat"
+ },
+ {
+  "id": "s0630",
+  "ja": "最大15W（Qi2）",
+  "ctx": "p:a37 Anker MagGo Wireless Charger (Stand) row:出力"
+ },
+ {
+  "id": "s0631",
+  "ja": "1台",
+  "ctx": "p:a37 Anker MagGo Wireless Charger (Stand) row:同時に充電"
+ },
+ {
+  "id": "s0632",
+  "ja": "別売り（25W以上が必要）",
+  "ctx": "p:a37 Anker MagGo Wireless Charger (Stand) row:充電器"
+ },
+ {
+  "id": "s0633",
+  "ja": "25W以上の充電器が必要（別売り）",
+  "ctx": "p:a37 Anker MagGo Wireless Charger (Stand) row:入力"
+ },
+ {
+  "id": "s0634",
+  "ja": "約152×90×90mm",
+  "ctx": "p:a37 Anker MagGo Wireless Charger (Stand) row:サイズ"
+ },
+ {
+  "id": "s0635",
+  "ja": "薄型のマグネットパッド（Zolo）",
+  "ctx": "p:a38 Anker Zolo Wireless Charger (Magnetic, Pad) short"
+ },
+ {
+  "id": "s0636",
+  "ja": "厚さ約11mm・約69gの薄型",
+  "ctx": "p:a38 Anker Zolo Wireless Charger (Magnetic, Pad) pro"
+ },
+ {
+  "id": "s0637",
+  "ja": "約1.5mのケーブル一体",
+  "ctx": "p:a38 Anker Zolo Wireless Charger (Magnetic, Pad) pro"
+ },
+ {
+  "id": "s0638",
+  "ja": "20W以上のUSB-C充電器が別売りで必要（充電器などとのセットは4,990円）",
+  "ctx": "p:a38 Anker Zolo Wireless Charger (Magnetic, Pad) con"
+ },
+ {
+  "id": "s0639",
+  "ja": "iPhone 16eは非対応",
+  "ctx": "p:a38 Anker Zolo Wireless Charger (Magnetic, Pad) con"
+ },
+ {
+  "id": "s0640",
+  "ja": "iPhoneの機種（16eは非対応）",
+  "ctx": "p:a38 Anker Zolo Wireless Charger (Magnetic, Pad) check"
+ },
+ {
+  "id": "s0641",
+  "ja": "20W以上のUSB-C充電器を持っているか",
+  "ctx": "p:a38 Anker Zolo Wireless Charger (Magnetic, Pad) check"
+ },
+ {
+  "id": "s0642",
+  "ja": "薄型約11mm",
+  "ctx": "p:a38 Anker Zolo Wireless Charger (Magnetic, Pad) feat"
+ },
+ {
+  "id": "s0643",
+  "ja": "約1.5mケーブル一体",
+  "ctx": "p:a38 Anker Zolo Wireless Charger (Magnetic, Pad) feat"
+ },
+ {
+  "id": "s0644",
+  "ja": "別売り（20W以上が必要）",
+  "ctx": "p:a38 Anker Zolo Wireless Charger (Magnetic, Pad) row:充電器"
+ },
+ {
+  "id": "s0645",
+  "ja": "20W以上のUSB-C充電器が必要（別売り）",
+  "ctx": "p:a38 Anker Zolo Wireless Charger (Magnetic, Pad) row:入力"
+ },
+ {
+  "id": "s0646",
+  "ja": "約60×60×11mm",
+  "ctx": "p:a38 Anker Zolo Wireless Charger (Magnetic, Pad) row:サイズ"
+ },
+ {
+  "id": "s0647",
+  "ja": "約69g",
+  "ctx": "p:a38 Anker Zolo Wireless Charger (Magnetic, Pad) row:重さ"
+ },
+ {
+  "id": "s0648",
+  "ja": "単品 / ブラック",
+  "ctx": "p:a38 Anker Zolo Wireless Charger (Magnetic, Pad) variant"
+ },
+ {
+  "id": "s0649",
+  "ja": "単品 / ホワイト",
+  "ctx": "p:a38 Anker Zolo Wireless Charger (Magnetic, Pad) variant"
+ },
+ {
+  "id": "s0650",
+  "ja": "セット / ブラック",
+  "ctx": "p:a38 Anker Zolo Wireless Charger (Magnetic, Pad) variant"
+ },
+ {
+  "id": "s0651",
+  "ja": "セット / ホワイト",
+  "ctx": "p:a38 Anker Zolo Wireless Charger (Magnetic, Pad) variant"
+ },
+ {
+  "id": "s0652",
+  "ja": "置くだけのQiパッド（いちばん安い）",
+  "ctx": "p:a39 Anker PowerWave 10 Pad short"
+ },
+ {
+  "id": "s0653",
+  "ja": "置くだけのQiパッドで1,490円から",
+  "ctx": "p:a39 Anker PowerWave 10 Pad pro"
+ },
+ {
+  "id": "s0654",
+  "ja": "約5mmまでのケースなら付けたまま充電",
+  "ctx": "p:a39 Anker PowerWave 10 Pad pro"
+ },
+ {
+  "id": "s0655",
+  "ja": "iPhoneは最大7.5W",
+  "ctx": "p:a39 Anker PowerWave 10 Pad con"
+ },
+ {
+  "id": "s0656",
+  "ja": "急速充電にはQuick Charge 2.0/3.0対応充電器が必要",
+  "ctx": "p:a39 Anker PowerWave 10 Pad con"
+ },
+ {
+  "id": "s0657",
+  "ja": "色で価格が違う（ブラック1,490円／ほか2,190円）",
+  "ctx": "p:a39 Anker PowerWave 10 Pad con"
+ },
+ {
+  "id": "s0658",
+  "ja": "置くだけのパッド型（Qi）",
+  "ctx": "p:a39 Anker PowerWave 10 Pad feat"
+ },
+ {
+  "id": "s0659",
+  "ja": "約5mmまでのケースなら付けたまま充電可",
+  "ctx": "p:a39 Anker PowerWave 10 Pad feat"
+ },
+ {
+  "id": "s0660",
+  "ja": "最大10W（Galaxy等）、iPhoneは最大7.5W、標準5W",
+  "ctx": "p:a39 Anker PowerWave 10 Pad row:出力"
+ },
+ {
+  "id": "s0661",
+  "ja": "約100×100×11mm",
+  "ctx": "p:a39 Anker PowerWave 10 Pad row:サイズ"
+ },
+ {
+  "id": "s0662",
+  "ja": "約63g",
+  "ctx": "p:a39 Anker PowerWave 10 Pad row:重さ"
+ },
+ {
+  "id": "s0663",
+  "ja": "会議を録って文字起こし・要約（Soundcore Work）",
+  "ctx": "p:a40 Soundcore Work short"
+ },
+ {
+  "id": "s0664",
+  "ja": "AI文字起こし（話者識別）・要約",
+  "ctx": "p:a40 Soundcore Work pro"
+ },
+ {
+  "id": "s0665",
+  "ja": "最大5m先まで収音・マイク本体約10g",
+  "ctx": "p:a40 Soundcore Work pro"
+ },
+ {
+  "id": "s0666",
+  "ja": "ケース込み最大32時間・Appleの「探す」対応",
+  "ctx": "p:a40 Soundcore Work pro"
+ },
+ {
+  "id": "s0667",
+  "ja": "24,990円（8GB）／26,990円（64GB）",
+  "ctx": "p:a40 Soundcore Work con"
+ },
+ {
+  "id": "s0668",
+  "ja": "音声入力モード用ファームウェアの配信を一時停止中（2026年11月17日時点の公式告知）",
+  "ctx": "p:a40 Soundcore Work con"
+ },
+ {
+  "id": "s0669",
+  "ja": "容量（8GB／64GB）",
+  "ctx": "p:a40 Soundcore Work check"
+ },
+ {
+  "id": "s0670",
+  "ja": "最大5m先まで収音",
+  "ctx": "p:a40 Soundcore Work feat"
+ },
+ {
+  "id": "s0671",
+  "ja": "SoundcoreアプリにBluetooth接続",
+  "ctx": "p:a40 Soundcore Work feat"
+ },
+ {
+  "id": "s0672",
+  "ja": "Appleの「探す」対応",
+  "ctx": "p:a40 Soundcore Work feat"
+ },
+ {
+  "id": "s0673",
+  "ja": "本体のみ最大8時間、充電ケース込み最大32時間",
+  "ctx": "p:a40 Soundcore Work row:主な機能"
+ },
+ {
+  "id": "s0674",
+  "ja": "マイク本体 約23×23×13mm",
+  "ctx": "p:a40 Soundcore Work row:サイズ"
+ },
+ {
+  "id": "s0675",
+  "ja": "マイク本体 約10g、ケース込み 約48g",
+  "ctx": "p:a40 Soundcore Work row:重さ"
+ },
+ {
+  "id": "s0676",
+  "ja": "ブラック (64GB)",
+  "ctx": "p:a40 Soundcore Work variant"
+ },
+ {
+  "id": "s0677",
+  "ja": "ホワイト (64GB)",
+  "ctx": "p:a40 Soundcore Work variant"
+ },
+ {
+  "id": "s0678",
+  "ja": "ブラック (8GB)",
+  "ctx": "p:a40 Soundcore Work variant"
+ },
+ {
+  "id": "s0679",
+  "ja": "ホワイト (8GB)",
+  "ctx": "p:a40 Soundcore Work variant"
+ },
+ {
+  "id": "s0680",
+  "ja": "机に挟む10-in-1電源タップ（70W）",
+  "ctx": "p:a41 Anker Nano Power Strip (10-in-1, 70W, クランプ式) short"
+ },
+ {
+  "id": "s0681",
+  "ja": "工具不要でデスクに挟むだけ",
+  "ctx": "p:a41 Anker Nano Power Strip (10-in-1, 70W, クランプ式) pro"
+ },
+ {
+  "id": "s0682",
+  "ja": "最大10台同時（USB-C×2・USB-A×2を含む）",
+  "ctx": "p:a41 Anker Nano Power Strip (10-in-1, 70W, クランプ式) pro"
+ },
+ {
+  "id": "s0683",
+  "ja": "USB-C単ポート最大70W・雷ガード",
+  "ctx": "p:a41 Anker Nano Power Strip (10-in-1, 70W, クランプ式) pro"
+ },
+ {
+  "id": "s0684",
+  "ja": "天板の厚み15〜45mmのみ、ガラス製は不可",
+  "ctx": "p:a41 Anker Nano Power Strip (10-in-1, 70W, クランプ式) con"
+ },
+ {
+  "id": "s0685",
+  "ja": "机の天板の厚みと材質",
+  "ctx": "p:a41 Anker Nano Power Strip (10-in-1, 70W, クランプ式) check"
+ },
+ {
+  "id": "s0686",
+  "ja": "天板の厚み15〜45mmに対応（ガラス製は不可）",
+  "ctx": "p:a41 Anker Nano Power Strip (10-in-1, 70W, クランプ式) feat"
+ },
+ {
+  "id": "s0687",
+  "ja": "雷ガード",
+  "ctx": "p:a41 Anker Nano Power Strip (10-in-1, 70W, クランプ式) feat"
+ },
+ {
+  "id": "s0688",
+  "ja": "USB 合計最大70W（USB-C単ポート最大70W）",
+  "ctx": "p:a41 Anker Nano Power Strip (10-in-1, 70W, クランプ式) row:出力"
+ },
+ {
+  "id": "s0689",
+  "ja": "最大10台同時（USB-C×2、USB-A×2を含む）",
+  "ctx": "p:a41 Anker Nano Power Strip (10-in-1, 70W, クランプ式) row:ポート"
+ },
+ {
+  "id": "s0690",
+  "ja": "約153×101×52mm",
+  "ctx": "p:a41 Anker Nano Power Strip (10-in-1, 70W, クランプ式) row:サイズ"
+ },
+ {
+  "id": "s0691",
+  "ja": "約544g",
+  "ctx": "p:a41 Anker Nano Power Strip (10-in-1, 70W, クランプ式) row:重さ"
+ },
+ {
+  "id": "s0692",
+  "ja": "巻取りUSB-C 2本付き7-in-1タップ（100W）",
+  "ctx": "p:a42 Anker Nano Charging Station (7-in-1, 100W, 巻取り式 USB-Cケーブル) short"
+ },
+ {
+  "id": "s0693",
+  "ja": "巻取り式USB-Cケーブル（約70cm）×2",
+  "ctx": "p:a42 Anker Nano Charging Station (7-in-1, 100W, 巻取り式 USB-Cケーブル) pro"
+ },
+ {
+  "id": "s0694",
+  "ja": "AC差込口×3、最大7台同時",
+  "ctx": "p:a42 Anker Nano Charging Station (7-in-1, 100W, 巻取り式 USB-Cケーブル) pro"
+ },
+ {
+  "id": "s0695",
+  "ja": "各ポートの出力・温度のディスプレイ",
+  "ctx": "p:a42 Anker Nano Charging Station (7-in-1, 100W, 巻取り式 USB-Cケーブル) pro"
+ },
+ {
+  "id": "s0696",
+  "ja": "約570g",
+  "ctx": "p:a42 Anker Nano Charging Station (7-in-1, 100W, 巻取り式 USB-Cケーブル) con"
+ },
+ {
+  "id": "s0697",
+  "ja": "最大7台同時",
+  "ctx": "p:a42 Anker Nano Charging Station (7-in-1, 100W, 巻取り式 USB-Cケーブル) feat"
+ },
+ {
+  "id": "s0698",
+  "ja": "USB 合計最大100W",
+  "ctx": "p:a42 Anker Nano Charging Station (7-in-1, 100W, 巻取り式 USB-Cケーブル) row:出力"
+ },
+ {
+  "id": "s0699",
+  "ja": "AC差込口×3、巻取り式USB-Cケーブル（約70cm）×2、USB-C×1、USB-A×1",
+  "ctx": "p:a42 Anker Nano Charging Station (7-in-1, 100W, 巻取り式 USB-Cケーブル) row:ポート"
+ },
+ {
+  "id": "s0700",
+  "ja": "約121×73×53mm（電源コード約1.5m）",
+  "ctx": "p:a42 Anker Nano Charging Station (7-in-1, 100W, 巻取り式 USB-Cケーブル) row:サイズ"
+ },
+ {
+  "id": "s0701",
+  "ja": "持ち運べる薄型6-in-1タップ",
+  "ctx": "p:a43 Anker Nano Charging Station (6-in-1, 67W) short"
+ },
+ {
+  "id": "s0702",
+  "ja": "厚さ約19mmの薄型の正方形で持ち運び向き",
+  "ctx": "p:a43 Anker Nano Charging Station (6-in-1, 67W) pro"
+ },
+ {
+  "id": "s0703",
+  "ja": "AC×2＋USB-C×2＋USB-A×2で6台同時",
+  "ctx": "p:a43 Anker Nano Charging Station (6-in-1, 67W) pro"
+ },
+ {
+  "id": "s0704",
+  "ja": "商品名は67Wだが、公式仕様欄の合計最大出力は65W（USBポートのみ）",
+  "ctx": "p:a43 Anker Nano Charging Station (6-in-1, 67W) con"
+ },
+ {
+  "id": "s0705",
+  "ja": "薄型の正方形で持ち運び向き",
+  "ctx": "p:a43 Anker Nano Charging Station (6-in-1, 67W) feat"
+ },
+ {
+  "id": "s0706",
+  "ja": "6台同時",
+  "ctx": "p:a43 Anker Nano Charging Station (6-in-1, 67W) feat"
+ },
+ {
+  "id": "s0707",
+  "ja": "AC差込口×2、USB-C×2、USB-A×2",
+  "ctx": "p:a43 Anker Nano Charging Station (6-in-1, 67W) row:ポート"
+ },
+ {
+  "id": "s0708",
+  "ja": "約100×93×19mm",
+  "ctx": "p:a43 Anker Nano Charging Station (6-in-1, 67W) row:サイズ"
+ },
+ {
+  "id": "s0709",
+  "ja": "約298g（ケーブル含む）",
+  "ctx": "p:a43 Anker Nano Charging Station (6-in-1, 67W) row:重さ"
+ },
+ {
+  "id": "s0710",
+  "ja": "AC×3・USB 4ポートの7-in-1タップ（100W）",
+  "ctx": "p:a44 Anker Charging Station (7-in-1, 100W) short"
+ },
+ {
+  "id": "s0711",
+  "ja": "USB-C単ポート最大100W",
+  "ctx": "p:a44 Anker Charging Station (7-in-1, 100W) pro"
+ },
+ {
+  "id": "s0712",
+  "ja": "AC差込口×3＋USB-C×2＋USB-A×2で7台同時",
+  "ctx": "p:a44 Anker Charging Station (7-in-1, 100W) pro"
+ },
+ {
+  "id": "s0713",
+  "ja": "前面USB・背面ACの配置",
+  "ctx": "p:a44 Anker Charging Station (7-in-1, 100W) pro"
+ },
+ {
+  "id": "s0714",
+  "ja": "USB-Aは最大12W",
+  "ctx": "p:a44 Anker Charging Station (7-in-1, 100W) con"
+ },
+ {
+  "id": "s0715",
+  "ja": "約548g",
+  "ctx": "p:a44 Anker Charging Station (7-in-1, 100W) con"
+ },
+ {
+  "id": "s0716",
+  "ja": "7台同時",
+  "ctx": "p:a44 Anker Charging Station (7-in-1, 100W) feat"
+ },
+ {
+  "id": "s0717",
+  "ja": "USB 合計最大100W（USB-C単ポート最大100W、USB-A 最大12W）",
+  "ctx": "p:a44 Anker Charging Station (7-in-1, 100W) row:出力"
+ },
+ {
+  "id": "s0718",
+  "ja": "AC差込口×3、USB-C×2、USB-A×2",
+  "ctx": "p:a44 Anker Charging Station (7-in-1, 100W) row:ポート"
+ },
+ {
+  "id": "s0719",
+  "ja": "約117×64×44mm（電源コード約1.5m）",
+  "ctx": "p:a44 Anker Charging Station (7-in-1, 100W) row:サイズ"
+ },
+ {
+  "id": "s0720",
+  "ja": "iPhoneに付けるSD／microSDカードリーダー",
+  "ctx": "p:a45 Anker MagGo USB-C カードリーダー (3-in-1, 10Gbps) short"
+ },
+ {
+  "id": "s0721",
+  "ja": "SD・microSD対応、マグネットでiPhoneに装着",
+  "ctx": "p:a45 Anker MagGo USB-C カードリーダー (3-in-1, 10Gbps) pro"
+ },
+ {
+  "id": "s0722",
+  "ja": "パススルー充電最大42.5W",
+  "ctx": "p:a45 Anker MagGo USB-C カードリーダー (3-in-1, 10Gbps) pro"
+ },
+ {
+  "id": "s0723",
+  "ja": "USB-C搭載iPhone（15以降）用",
+  "ctx": "p:a45 Anker MagGo USB-C カードリーダー (3-in-1, 10Gbps) con"
+ },
+ {
+  "id": "s0724",
+  "ja": "ワイヤレス充電は非対応",
+  "ctx": "p:a45 Anker MagGo USB-C カードリーダー (3-in-1, 10Gbps) con"
+ },
+ {
+  "id": "s0725",
+  "ja": "iPhoneの機種（15以降のUSB-Cモデルか）",
+  "ctx": "p:a45 Anker MagGo USB-C カードリーダー (3-in-1, 10Gbps) check"
+ },
+ {
+  "id": "s0726",
+  "ja": "マグネットでiPhoneに装着",
+  "ctx": "p:a45 Anker MagGo USB-C カードリーダー (3-in-1, 10Gbps) feat"
+ },
+ {
+  "id": "s0727",
+  "ja": "パススルー充電 最大42.5W",
+  "ctx": "p:a45 Anker MagGo USB-C カードリーダー (3-in-1, 10Gbps) row:出力"
+ },
+ {
+  "id": "s0728",
+  "ja": "SD、microSD、USB PD対応USB-C充電ポート",
+  "ctx": "p:a45 Anker MagGo USB-C カードリーダー (3-in-1, 10Gbps) row:ポート"
+ },
+ {
+  "id": "s0729",
+  "ja": "約60×60×15mm",
+  "ctx": "p:a45 Anker MagGo USB-C カードリーダー (3-in-1, 10Gbps) row:サイズ"
+ },
+ {
+  "id": "s0730",
+  "ja": "約45g",
+  "ctx": "p:a45 Anker MagGo USB-C カードリーダー (3-in-1, 10Gbps) row:重さ"
+ },
+ {
+  "id": "s0731",
+  "ja": "4K 120Hz／8K対応のHDMIケーブル",
+  "ctx": "p:a47 Anker Ultra High Speed HDMI ケーブル short"
+ },
+ {
+  "id": "s0732",
+  "ja": "HDMI 2.1・最大48Gbps、8K（60Hz）／4K（120Hz）",
+  "ctx": "p:a47 Anker Ultra High Speed HDMI ケーブル pro"
+ },
+ {
+  "id": "s0733",
+  "ja": "Ultra High Speed HDMI認証、PS5・Xbox Series X/S対応",
+  "ctx": "p:a47 Anker Ultra High Speed HDMI ケーブル pro"
+ },
+ {
+  "id": "s0734",
+  "ja": "長さは約2.0mの1種類",
+  "ctx": "p:a47 Anker Ultra High Speed HDMI ケーブル con"
+ },
+ {
+  "id": "s0735",
+  "ja": "テレビ・モニター側が4K 120Hz対応か",
+  "ctx": "p:a47 Anker Ultra High Speed HDMI ケーブル check"
+ },
+ {
+  "id": "s0736",
+  "ja": "Ultra High Speed HDMI認証",
+  "ctx": "p:a47 Anker Ultra High Speed HDMI ケーブル feat"
+ },
+ {
+  "id": "s0737",
+  "ja": "PS5やXbox Series X/Sに対応",
+  "ctx": "p:a47 Anker Ultra High Speed HDMI ケーブル feat"
+ },
+ {
+  "id": "s0738",
+  "ja": "8K（60Hz）／4K（120Hz）",
+  "ctx": "p:a47 Anker Ultra High Speed HDMI ケーブル row:映像"
+ },
+ {
+  "id": "s0739",
+  "ja": "約2.0m",
+  "ctx": "p:a47 Anker Ultra High Speed HDMI ケーブル row:長さ"
+ },
+ {
+  "id": "s0740",
+  "ja": "Primeの67W・3ポート",
+  "ctx": "p:a48 Anker Prime Wall Charger (67W, 3 ports, GaN) short"
+ },
+ {
+  "id": "s0741",
+  "ja": "最大67W、USB-C×2＋USB-A×1で3台同時",
+  "ctx": "p:a48 Anker Prime Wall Charger (67W, 3 ports, GaN) pro"
+ },
+ {
+  "id": "s0742",
+  "ja": "同じ3ポート・70W級のNano Charger (70W)より価格が高い",
+  "ctx": "p:a48 Anker Prime Wall Charger (67W, 3 ports, GaN) con"
+ },
+ {
+  "id": "s0743",
+  "ja": "最大67W",
+  "ctx": "p:a48 Anker Prime Wall Charger (67W, 3 ports, GaN) row:出力"
+ },
+ {
+  "id": "s0744",
+  "ja": "約50×40×39mm",
+  "ctx": "p:a48 Anker Prime Wall Charger (67W, 3 ports, GaN) row:サイズ"
+ },
+ {
+  "id": "s0745",
+  "ja": "約144g",
+  "ctx": "p:a48 Anker Prime Wall Charger (67W, 3 ports, GaN) row:重さ"
+ },
+ {
+  "id": "s0746",
+  "ja": "机に置く6ポート・合計200W",
+  "ctx": "p:a49 Anker Prime Charger (200W, 6 Ports, GaN) short"
+ },
+ {
+  "id": "s0747",
+  "ja": "卓上型でUSB-C×4＋USB-A×2の6台同時",
+  "ctx": "p:a49 Anker Prime Charger (200W, 6 Ports, GaN) pro"
+ },
+ {
+  "id": "s0748",
+  "ja": "MacBook Pro 2台を同時に急速充電",
+  "ctx": "p:a49 Anker Prime Charger (200W, 6 Ports, GaN) pro"
+ },
+ {
+  "id": "s0749",
+  "ja": "合計最大200W",
+  "ctx": "p:a49 Anker Prime Charger (200W, 6 Ports, GaN) pro"
+ },
+ {
+  "id": "s0750",
+  "ja": "約567gで持ち歩き向きではない",
+  "ctx": "p:a49 Anker Prime Charger (200W, 6 Ports, GaN) con"
+ },
+ {
+  "id": "s0751",
+  "ja": "1ポートは最大100W",
+  "ctx": "p:a49 Anker Prime Charger (200W, 6 Ports, GaN) con"
+ },
+ {
+  "id": "s0752",
+  "ja": "卓上型で6台同時",
+  "ctx": "p:a49 Anker Prime Charger (200W, 6 Ports, GaN) feat"
+ },
+ {
+  "id": "s0753",
+  "ja": "合計最大200W（1ポート最大100W）",
+  "ctx": "p:a49 Anker Prime Charger (200W, 6 Ports, GaN) row:出力"
+ },
+ {
+  "id": "s0754",
+  "ja": "USB-C×4、USB-A×2",
+  "ctx": "p:a49 Anker Prime Charger (200W, 6 Ports, GaN) row:ポート"
+ },
+ {
+  "id": "s0755",
+  "ja": "約112×76×35mm",
+  "ctx": "p:a49 Anker Prime Charger (200W, 6 Ports, GaN) row:サイズ"
+ },
+ {
+  "id": "s0756",
+  "ja": "約567g",
+  "ctx": "p:a49 Anker Prime Charger (200W, 6 Ports, GaN) row:重さ"
+ },
+ {
+  "id": "s0757",
+  "ja": "薄型18mm・8-in-1の240W（Prime）",
+  "ctx": "p:a50 Anker Prime Charging Station (8-in-1, 240W) short"
+ },
+ {
+  "id": "s0758",
+  "ja": "USB合計最大240W（USB-C単ポート最大140W）",
+  "ctx": "p:a50 Anker Prime Charging Station (8-in-1, 240W) pro"
+ },
+ {
+  "id": "s0759",
+  "ja": "本体は厚さ約18mmの薄型、8台同時",
+  "ctx": "p:a50 Anker Prime Charging Station (8-in-1, 240W) pro"
+ },
+ {
+  "id": "s0760",
+  "ja": "ACアダプタが別体（約606g）",
+  "ctx": "p:a50 Anker Prime Charging Station (8-in-1, 240W) con"
+ },
+ {
+  "id": "s0761",
+  "ja": "19,990円と高め",
+  "ctx": "p:a50 Anker Prime Charging Station (8-in-1, 240W) con"
+ },
+ {
+  "id": "s0762",
+  "ja": "厚さ約18mmの薄型",
+  "ctx": "p:a50 Anker Prime Charging Station (8-in-1, 240W) feat"
+ },
+ {
+  "id": "s0763",
+  "ja": "8台同時",
+  "ctx": "p:a50 Anker Prime Charging Station (8-in-1, 240W) feat"
+ },
+ {
+  "id": "s0764",
+  "ja": "USB 合計最大240W（USB-C単ポート最大140W）",
+  "ctx": "p:a50 Anker Prime Charging Station (8-in-1, 240W) row:出力"
+ },
+ {
+  "id": "s0765",
+  "ja": "AC差込口×2、USB-C×4、USB-A×2",
+  "ctx": "p:a50 Anker Prime Charging Station (8-in-1, 240W) row:ポート"
+ },
+ {
+  "id": "s0766",
+  "ja": "本体 約140×80×18mm（ACアダプタ別体）",
+  "ctx": "p:a50 Anker Prime Charging Station (8-in-1, 240W) row:サイズ"
+ },
+ {
+  "id": "s0767",
+  "ja": "本体 約228g、ACアダプタ 約606g",
+  "ctx": "p:a50 Anker Prime Charging Station (8-in-1, 240W) row:重さ"
+ },
+ {
+  "id": "s0768",
+  "ja": "クレジットカードより小さい160W",
+  "ctx": "p:a51 Anker Prime Charger (160W, 3 Ports) short"
+ },
+ {
+  "id": "s0769",
+  "ja": "単ポート最大140W／合計最大160W",
+  "ctx": "p:a51 Anker Prime Charger (160W, 3 Ports) pro"
+ },
+ {
+  "id": "s0770",
+  "ja": "世界最小クラス（2025年9月時点、Anker調べ）",
+  "ctx": "p:a51 Anker Prime Charger (160W, 3 Ports) pro"
+ },
+ {
+  "id": "s0771",
+  "ja": "PowerIQ 5.0で出力を自動配分",
+  "ctx": "p:a51 Anker Prime Charger (160W, 3 Ports) pro"
+ },
+ {
+  "id": "s0772",
+  "ja": "ポートの種類（USB-C／USB-A）の内訳がスペック欄に無い",
+  "ctx": "p:a51 Anker Prime Charger (160W, 3 Ports) con"
+ },
+ {
+  "id": "s0773",
+  "ja": "ポートの種類（公式ページで確認）",
+  "ctx": "p:a51 Anker Prime Charger (160W, 3 Ports) check"
+ },
+ {
+  "id": "s0774",
+  "ja": "クレジットカードより小さい",
+  "ctx": "p:a51 Anker Prime Charger (160W, 3 Ports) feat"
+ },
+ {
+  "id": "s0775",
+  "ja": "3ポート",
+  "ctx": "p:a51 Anker Prime Charger (160W, 3 Ports) row:ポート"
+ },
+ {
+  "id": "s0776",
+  "ja": "約65×52×35mm",
+  "ctx": "p:a51 Anker Prime Charger (160W, 3 Ports) row:サイズ"
+ },
+ {
+  "id": "s0777",
+  "ja": "充電器にもなる65W（Prime Fusion）",
+  "ctx": "p:a52 Anker Prime Power Bank (9600mAh, 65W, Fusion) short"
+ },
+ {
+  "id": "s0778",
+  "ja": "充電器としてもバッテリーとしても最大65W",
+  "ctx": "p:a52 Anker Prime Power Bank (9600mAh, 65W, Fusion) pro"
+ },
+ {
+  "id": "s0779",
+  "ja": "残量・出力のディスプレイ",
+  "ctx": "p:a52 Anker Prime Power Bank (9600mAh, 65W, Fusion) pro"
+ },
+ {
+  "id": "s0780",
+  "ja": "容量は9600mAh",
+  "ctx": "p:a52 Anker Prime Power Bank (9600mAh, 65W, Fusion) con"
+ },
+ {
+  "id": "s0781",
+  "ja": "16,990円と高め",
+  "ctx": "p:a52 Anker Prime Power Bank (9600mAh, 65W, Fusion) con"
+ },
+ {
+  "id": "s0782",
+  "ja": "充電器とモバイルバッテリーの1台2役",
+  "ctx": "p:a52 Anker Prime Power Bank (9600mAh, 65W, Fusion) feat"
+ },
+ {
+  "id": "s0783",
+  "ja": "最大65W（充電器としてもバッテリーとしても）",
+  "ctx": "p:a52 Anker Prime Power Bank (9600mAh, 65W, Fusion) row:出力"
+ },
+ {
+  "id": "s0784",
+  "ja": "約115×44×42mm",
+  "ctx": "p:a52 Anker Prime Power Bank (9600mAh, 65W, Fusion) row:サイズ"
+ },
+ {
+  "id": "s0785",
+  "ja": "約308g",
+  "ctx": "p:a52 Anker Prime Power Bank (9600mAh, 65W, Fusion) row:重さ"
+ },
+ {
+  "id": "s0786",
+  "ja": "ノートPC 2台同時・合計220W（Prime）",
+  "ctx": "p:a53 Anker Prime Power Bank (20100mAh, 220W) short"
+ },
+ {
+  "id": "s0787",
+  "ja": "合計最大220W（USB-C単ポート最大140W）でノートPC 2台同時",
+  "ctx": "p:a53 Anker Prime Power Bank (20100mAh, 220W) pro"
+ },
+ {
+  "id": "s0788",
+  "ja": "入力最大100W（約25分で50%）",
+  "ctx": "p:a53 Anker Prime Power Bank (20100mAh, 220W) pro"
+ },
+ {
+  "id": "s0789",
+  "ja": "専用の充電ベースに対応",
+  "ctx": "p:a53 Anker Prime Power Bank (20100mAh, 220W) pro"
+ },
+ {
+  "id": "s0790",
+  "ja": "約520gと重い",
+  "ctx": "p:a53 Anker Prime Power Bank (20100mAh, 220W) con"
+ },
+ {
+  "id": "s0791",
+  "ja": "22,990円と高め",
+  "ctx": "p:a53 Anker Prime Power Bank (20100mAh, 220W) con"
+ },
+ {
+  "id": "s0792",
+  "ja": "ノートPC 2台同時充電",
+  "ctx": "p:a53 Anker Prime Power Bank (20100mAh, 220W) feat"
+ },
+ {
+  "id": "s0793",
+  "ja": "機内持ち込み可（航空会社の規定は要確認）",
+  "ctx": "p:a53 Anker Prime Power Bank (20100mAh, 220W) feat"
+ },
+ {
+  "id": "s0794",
+  "ja": "充電ベース対応",
+  "ctx": "p:a53 Anker Prime Power Bank (20100mAh, 220W) feat"
+ },
+ {
+  "id": "s0795",
+  "ja": "20100mAh（スマホ約4回）",
+  "ctx": "p:a53 Anker Prime Power Bank (20100mAh, 220W) row:容量"
+ },
+ {
+  "id": "s0796",
+  "ja": "合計最大220W（USB-C単ポート最大140W、USB-A 最大22.5W）",
+  "ctx": "p:a53 Anker Prime Power Bank (20100mAh, 220W) row:出力"
+ },
+ {
+  "id": "s0797",
+  "ja": "最大100W（約25分で50%）",
+  "ctx": "p:a53 Anker Prime Power Bank (20100mAh, 220W) row:本体への入力"
+ },
+ {
+  "id": "s0798",
+  "ja": "約147×44×51mm",
+  "ctx": "p:a53 Anker Prime Power Bank (20100mAh, 220W) row:サイズ"
+ },
+ {
+  "id": "s0799",
+  "ja": "約520g",
+  "ctx": "p:a53 Anker Prime Power Bank (20100mAh, 220W) row:重さ"
+ },
+ {
+  "id": "s0800",
+  "ja": "Prime Power Bank用の充電ベース",
+  "ctx": "p:a54 Anker Prime Charging Base (150W, 3 Ports) short"
+ },
+ {
+  "id": "s0801",
+  "ja": "Primeバッテリーを置くだけで急速充電",
+  "ctx": "p:a54 Anker Prime Charging Base (150W, 3 Ports) pro"
+ },
+ {
+  "id": "s0802",
+  "ja": "USB-C×2＋USB-A×1でバッテリー含め4台同時（合計最大150W）",
+  "ctx": "p:a54 Anker Prime Charging Base (150W, 3 Ports) pro"
+ },
+ {
+  "id": "s0803",
+  "ja": "Ankerアプリ連携",
+  "ctx": "p:a54 Anker Prime Charging Base (150W, 3 Ports) pro"
+ },
+ {
+  "id": "s0804",
+  "ja": "Prime Power Bank用（対応バッテリーが必要）",
+  "ctx": "p:a54 Anker Prime Charging Base (150W, 3 Ports) con"
+ },
+ {
+  "id": "s0805",
+  "ja": "Prime Power Bank (20100mAh, 220W) を持っているか",
+  "ctx": "p:a54 Anker Prime Charging Base (150W, 3 Ports) check"
+ },
+ {
+  "id": "s0806",
+  "ja": "バッテリー含め4台同時",
+  "ctx": "p:a54 Anker Prime Charging Base (150W, 3 Ports) feat"
+ },
+ {
+  "id": "s0807",
+  "ja": "合計最大150W（USB-C1 最大140W、USB-C2 最大100W）",
+  "ctx": "p:a54 Anker Prime Charging Base (150W, 3 Ports) row:出力"
+ },
+ {
+  "id": "s0808",
+  "ja": "ポゴピン、USB-C×2、USB-A×1",
+  "ctx": "p:a54 Anker Prime Charging Base (150W, 3 Ports) row:ポート"
+ },
+ {
+  "id": "s0809",
+  "ja": "約103×103×23mm",
+  "ctx": "p:a54 Anker Prime Charging Base (150W, 3 Ports) row:サイズ"
+ },
+ {
+  "id": "s0810",
+  "ja": "約350g",
+  "ctx": "p:a54 Anker Prime Charging Base (150W, 3 Ports) row:重さ"
+ },
+ {
+  "id": "s0811",
+  "ja": "画面とダイヤル付き・6ポート合計250W",
+  "ctx": "p:a55 Anker Prime Charger (250W, 6 Ports, GaN) short"
+ },
+ {
+  "id": "s0812",
+  "ja": "合計最大250W、USB-C×4＋USB-A×2の卓上型",
+  "ctx": "p:a55 Anker Prime Charger (250W, 6 Ports, GaN) pro"
+ },
+ {
+  "id": "s0813",
+  "ja": "ディスプレイとダイヤルで4つの充電モード",
+  "ctx": "p:a55 Anker Prime Charger (250W, 6 Ports, GaN) pro"
+ },
+ {
+  "id": "s0814",
+  "ja": "時計表示（Wi-Fiとアプリ連携が必要）",
+  "ctx": "p:a55 Anker Prime Charger (250W, 6 Ports, GaN) pro"
+ },
+ {
+  "id": "s0815",
+  "ja": "約640gで持ち歩き向きではない",
+  "ctx": "p:a55 Anker Prime Charger (250W, 6 Ports, GaN) con"
+ },
+ {
+  "id": "s0816",
+  "ja": "ディスプレイとダイヤル（4つの充電モード）",
+  "ctx": "p:a55 Anker Prime Charger (250W, 6 Ports, GaN) feat"
+ },
+ {
+  "id": "s0817",
+  "ja": "時計表示（Wi-Fiと専用アプリの連携が必要）",
+  "ctx": "p:a55 Anker Prime Charger (250W, 6 Ports, GaN) feat"
+ },
+ {
+  "id": "s0818",
+  "ja": "合計最大250W（1ポート最大140W）",
+  "ctx": "p:a55 Anker Prime Charger (250W, 6 Ports, GaN) row:出力"
+ },
+ {
+  "id": "s0819",
+  "ja": "約106×93×40mm",
+  "ctx": "p:a55 Anker Prime Charger (250W, 6 Ports, GaN) row:サイズ"
+ },
+ {
+  "id": "s0820",
+  "ja": "約640g",
+  "ctx": "p:a55 Anker Prime Charger (250W, 6 Ports, GaN) row:重さ"
+ },
+ {
+  "id": "s0821",
+  "ja": "Thunderbolt 5の14-in-1ドック（Prime）",
+  "ctx": "p:a56 Anker Prime ドッキングステーション (14-in-1, 8K, Thunderbolt 5) short"
+ },
+ {
+  "id": "s0822",
+  "ja": "ノートPCへ最大140W、最大120Gbps転送",
+  "ctx": "p:a56 Anker Prime ドッキングステーション (14-in-1, 8K, Thunderbolt 5) pro"
+ },
+ {
+  "id": "s0823",
+  "ja": "Thunderbolt 5×3・HDMI 2.1・DisplayPort 2.1・2.5Gbps有線LAN・SD",
+  "ctx": "p:a56 Anker Prime ドッキングステーション (14-in-1, 8K, Thunderbolt 5) pro"
+ },
+ {
+  "id": "s0824",
+  "ja": "Windows最大8K／macOS最大6K",
+  "ctx": "p:a56 Anker Prime ドッキングステーション (14-in-1, 8K, Thunderbolt 5) pro"
+ },
+ {
+  "id": "s0825",
+  "ja": "49,990円と高い",
+  "ctx": "p:a56 Anker Prime ドッキングステーション (14-in-1, 8K, Thunderbolt 5) con"
+ },
+ {
+  "id": "s0826",
+  "ja": "HDMIとDisplayPortは同時に使えない",
+  "ctx": "p:a56 Anker Prime ドッキングステーション (14-in-1, 8K, Thunderbolt 5) con"
+ },
+ {
+  "id": "s0827",
+  "ja": "約1086gと重い",
+  "ctx": "p:a56 Anker Prime ドッキングステーション (14-in-1, 8K, Thunderbolt 5) con"
+ },
+ {
+  "id": "s0828",
+  "ja": "ノートPCがThunderbolt対応か",
+  "ctx": "p:a56 Anker Prime ドッキングステーション (14-in-1, 8K, Thunderbolt 5) check"
+ },
+ {
+  "id": "s0829",
+  "ja": "最大120Gbps転送",
+  "ctx": "p:a56 Anker Prime ドッキングステーション (14-in-1, 8K, Thunderbolt 5) feat"
+ },
+ {
+  "id": "s0830",
+  "ja": "ノートPCへ最大140W、前面USB-C 合計最大45W",
+  "ctx": "p:a56 Anker Prime ドッキングステーション (14-in-1, 8K, Thunderbolt 5) row:出力"
+ },
+ {
+  "id": "s0831",
+  "ja": "Thunderbolt 5×3、USB-C×2、USB-A×3、HDMI 2.1、DisplayPort 2.1、有線LAN（2.5Gbps）、SD、microSD、オーディオ",
+  "ctx": "p:a56 Anker Prime ドッキングステーション (14-in-1, 8K, Thunderbolt 5) row:ポート"
+ },
+ {
+  "id": "s0832",
+  "ja": "Windows 最大8K、macOS 最大6K（HDMIとDisplayPortは同時利用不可）",
+  "ctx": "p:a56 Anker Prime ドッキングステーション (14-in-1, 8K, Thunderbolt 5) row:映像"
+ },
+ {
+  "id": "s0833",
+  "ja": "約116×116×75mm",
+  "ctx": "p:a56 Anker Prime ドッキングステーション (14-in-1, 8K, Thunderbolt 5) row:サイズ"
+ },
+ {
+  "id": "s0834",
+  "ja": "約1086g",
+  "ctx": "p:a56 Anker Prime ドッキングステーション (14-in-1, 8K, Thunderbolt 5) row:重さ"
+ },
+ {
+  "id": "s0835",
+  "ja": "グレー",
+  "ctx": "p:a56 Anker Prime ドッキングステーション (14-in-1, 8K, Thunderbolt 5) variant"
+ },
+ {
+  "id": "s0836",
+  "ja": "4Kモニター2枚につなげる14-in-1ドック（Prime）",
+  "ctx": "p:a57 Anker Prime ドッキングステーション (14-in-1, Dual Display, 160W) short"
+ },
+ {
+  "id": "s0837",
+  "ja": "HDMI（4K 60Hz）×2で4Kデュアルディスプレイ",
+  "ctx": "p:a57 Anker Prime ドッキングステーション (14-in-1, Dual Display, 160W) pro"
+ },
+ {
+  "id": "s0838",
+  "ja": "ACアダプタ内蔵でコンセント直結",
+  "ctx": "p:a57 Anker Prime ドッキングステーション (14-in-1, Dual Display, 160W) pro"
+ },
+ {
+  "id": "s0839",
+  "ja": "ノートPCへ最大100W・合計最大160W",
+  "ctx": "p:a57 Anker Prime ドッキングステーション (14-in-1, Dual Display, 160W) pro"
+ },
+ {
+  "id": "s0840",
+  "ja": "29,990円と高め",
+  "ctx": "p:a57 Anker Prime ドッキングステーション (14-in-1, Dual Display, 160W) con"
+ },
+ {
+  "id": "s0841",
+  "ja": "約888g",
+  "ctx": "p:a57 Anker Prime ドッキングステーション (14-in-1, Dual Display, 160W) con"
+ },
+ {
+  "id": "s0842",
+  "ja": "ノートPCが外部モニター2枚に対応しているか",
+  "ctx": "p:a57 Anker Prime ドッキングステーション (14-in-1, Dual Display, 160W) check"
+ },
+ {
+  "id": "s0843",
+  "ja": "4Kデュアルディスプレイ",
+  "ctx": "p:a57 Anker Prime ドッキングステーション (14-in-1, Dual Display, 160W) feat"
+ },
+ {
+  "id": "s0844",
+  "ja": "合計最大160W（ノートPCへ最大100W）",
+  "ctx": "p:a57 Anker Prime ドッキングステーション (14-in-1, Dual Display, 160W) row:出力"
+ },
+ {
+  "id": "s0845",
+  "ja": "充電用USB-C×2・USB-A×1、データ用USB-C×2・USB-A×4、PC接続用USB-C、HDMI（4K 60Hz）×2、有線LAN、オーディオ",
+  "ctx": "p:a57 Anker Prime ドッキングステーション (14-in-1, Dual Display, 160W) row:ポート"
+ },
+ {
+  "id": "s0846",
+  "ja": "約140×97×47mm",
+  "ctx": "p:a57 Anker Prime ドッキングステーション (14-in-1, Dual Display, 160W) row:サイズ"
+ },
+ {
+  "id": "s0847",
+  "ja": "冷却ファン付き25W・画面付き3-in-1スタンド（Prime）",
+  "ctx": "p:a58 Anker Prime Wireless Charging Station (3-in-1, MagGo, AirCool, Dock Stand) short"
+ },
+ {
+  "id": "s0848",
+  "ja": "スマホ最大25W（Qi2 25W）でiPhone 17 Proを約22分で50%以上",
+  "ctx": "p:a58 Anker Prime Wireless Charging Station (3-in-1, MagGo, AirCool, Dock Stand) pro"
+ },
+ {
+  "id": "s0849",
+  "ja": "冷却ファン＋ペルチェ素子の自動冷却",
+  "ctx": "p:a58 Anker Prime Wireless Charging Station (3-in-1, MagGo, AirCool, Dock Stand) pro"
+ },
+ {
+  "id": "s0850",
+  "ja": "タッチ式ディスプレイ（時計表示可）",
+  "ctx": "p:a58 Anker Prime Wireless Charging Station (3-in-1, MagGo, AirCool, Dock Stand) pro"
+ },
+ {
+  "id": "s0851",
+  "ja": "24,990円と高い",
+  "ctx": "p:a58 Anker Prime Wireless Charging Station (3-in-1, MagGo, AirCool, Dock Stand) con"
+ },
+ {
+  "id": "s0852",
+  "ja": "iPhoneがQi2 25Wに対応か",
+  "ctx": "p:a58 Anker Prime Wireless Charging Station (3-in-1, MagGo, AirCool, Dock Stand) check"
+ },
+ {
+  "id": "s0853",
+  "ja": "3つの充電モード",
+  "ctx": "p:a58 Anker Prime Wireless Charging Station (3-in-1, MagGo, AirCool, Dock Stand) feat"
+ },
+ {
+  "id": "s0854",
+  "ja": "iPhone 17 Proを約22分で50%以上",
+  "ctx": "p:a58 Anker Prime Wireless Charging Station (3-in-1, MagGo, AirCool, Dock Stand) feat"
+ },
+ {
+  "id": "s0855",
+  "ja": "スマホ 最大25W（Qi2 25W）、Apple Watch 最大5W、イヤホン 最大5W",
+  "ctx": "p:a58 Anker Prime Wireless Charging Station (3-in-1, MagGo, AirCool, Dock Stand) row:出力"
+ },
+ {
+  "id": "s0856",
+  "ja": "約169×138×125mm",
+  "ctx": "p:a58 Anker Prime Wireless Charging Station (3-in-1, MagGo, AirCool, Dock Stand) row:サイズ"
+ },
+ {
+  "id": "s0857",
+  "ja": "冷却ファン付き25W・折りたたみ3-in-1（Prime）",
+  "ctx": "p:a59 Anker Prime Wireless Charging Station (3-in-1, MagGo, AirCool, Foldable) short"
+ },
+ {
+  "id": "s0858",
+  "ja": "スマホ最大25W（Qi2 25W）",
+  "ctx": "p:a59 Anker Prime Wireless Charging Station (3-in-1, MagGo, AirCool, Foldable) pro"
+ },
+ {
+  "id": "s0859",
+  "ja": "冷却ファン内蔵",
+  "ctx": "p:a59 Anker Prime Wireless Charging Station (3-in-1, MagGo, AirCool, Foldable) pro"
+ },
+ {
+  "id": "s0860",
+  "ja": "折りたたみ式で旅行・出張向き",
+  "ctx": "p:a59 Anker Prime Wireless Charging Station (3-in-1, MagGo, AirCool, Foldable) pro"
+ },
+ {
+  "id": "s0861",
+  "ja": "iPhone 17 Proを約26分で50%以上",
+  "ctx": "p:a59 Anker Prime Wireless Charging Station (3-in-1, MagGo, AirCool, Foldable) feat"
+ },
+ {
+  "id": "s0862",
+  "ja": "約95×61×31mm",
+  "ctx": "p:a59 Anker Prime Wireless Charging Station (3-in-1, MagGo, AirCool, Foldable) row:サイズ"
+ },
+ {
+  "id": "s0863",
+  "ja": "240W対応の高耐久USB-Cケーブル（Prime）",
+  "ctx": "p:a60 Anker Prime 高耐久ナイロン USB-C & USB-C ケーブル 240W short"
+ },
+ {
+  "id": "s0864",
+  "ja": "最大240Wで高出力のノートPCにも",
+  "ctx": "p:a60 Anker Prime 高耐久ナイロン USB-C & USB-C ケーブル 240W pro"
+ },
+ {
+  "id": "s0865",
+  "ja": "300,000回の折り曲げに耐える",
+  "ctx": "p:a60 Anker Prime 高耐久ナイロン USB-C & USB-C ケーブル 240W pro"
+ },
+ {
+  "id": "s0866",
+  "ja": "0.9m／1.8mを選べる",
+  "ctx": "p:a60 Anker Prime 高耐久ナイロン USB-C & USB-C ケーブル 240W pro"
+ },
+ {
+  "id": "s0867",
+  "ja": "映像出力は非対応",
+  "ctx": "p:a60 Anker Prime 高耐久ナイロン USB-C & USB-C ケーブル 240W con"
+ },
+ {
+  "id": "s0868",
+  "ja": "データ転送は最大480Mbps",
+  "ctx": "p:a60 Anker Prime 高耐久ナイロン USB-C & USB-C ケーブル 240W con"
+ },
+ {
+  "id": "s0869",
+  "ja": "映像（モニター）用ではないこと",
+  "ctx": "p:a60 Anker Prime 高耐久ナイロン USB-C & USB-C ケーブル 240W check"
+ },
+ {
+  "id": "s0870",
+  "ja": "eMarkerチップ内蔵",
+  "ctx": "p:a60 Anker Prime 高耐久ナイロン USB-C & USB-C ケーブル 240W feat"
+ },
+ {
+  "id": "s0871",
+  "ja": "最大240W",
+  "ctx": "p:a60 Anker Prime 高耐久ナイロン USB-C & USB-C ケーブル 240W row:出力"
+ },
+ {
+  "id": "s0872",
+  "ja": "約0.9m / 約1.8m",
+  "ctx": "p:a60 Anker Prime 高耐久ナイロン USB-C & USB-C ケーブル 240W row:長さ"
+ },
+ {
+  "id": "s0873",
+  "ja": "バッテリーとパスポートが入る旅行ポーチ",
+  "ctx": "p:a61 Anker Style Pouch short"
+ },
+ {
+  "id": "s0874",
+  "ja": "25000mAhのモバイルバッテリーも入る",
+  "ctx": "p:a61 Anker Style Pouch pro"
+ },
+ {
+  "id": "s0875",
+  "ja": "背面ポケットにパスポート",
+  "ctx": "p:a61 Anker Style Pouch pro"
+ },
+ {
+  "id": "s0876",
+  "ja": "燃えにくい素材",
+  "ctx": "p:a61 Anker Style Pouch pro"
+ },
+ {
+  "id": "s0877",
+  "ja": "燃えにくい素材だが、発火を完全に防ぐものではない",
+  "ctx": "p:a61 Anker Style Pouch con"
+ },
+ {
+  "id": "s0878",
+  "ja": "背面ポケットにパスポートが入る",
+  "ctx": "p:a61 Anker Style Pouch feat"
+ },
+ {
+  "id": "s0879",
+  "ja": "燃えにくい素材（発火を完全に防ぐものではない）",
+  "ctx": "p:a61 Anker Style Pouch feat"
+ },
+ {
+  "id": "s0880",
+  "ja": "約180×100×60mm",
+  "ctx": "p:a61 Anker Style Pouch row:サイズ"
+ },
+ {
+  "id": "s0881",
+  "ja": "約130g",
+  "ctx": "p:a61 Anker Style Pouch row:重さ"
+ },
+ {
+  "id": "s0882",
+  "ja": "開いて自立するコクヨ共同開発ポーチ",
+  "ctx": "p:a62 Anker Smart Pouch short"
+ },
+ {
+  "id": "s0883",
+  "ja": "コクヨと共同開発",
+  "ctx": "p:a62 Anker Smart Pouch pro"
+ },
+ {
+  "id": "s0884",
+  "ja": "開いた状態で自立",
+  "ctx": "p:a62 Anker Smart Pouch pro"
+ },
+ {
+  "id": "s0885",
+  "ja": "背面ポケットにB5ハーフサイズのノート",
+  "ctx": "p:a62 Anker Smart Pouch pro"
+ },
+ {
+  "id": "s0886",
+  "ja": "約165g",
+  "ctx": "p:a62 Anker Smart Pouch con"
+ },
+ {
+  "id": "s0887",
+  "ja": "背面ポケットにB5ハーフサイズのノートが入る",
+  "ctx": "p:a62 Anker Smart Pouch feat"
+ },
+ {
+  "id": "s0888",
+  "ja": "約23×16×5cm",
+  "ctx": "p:a62 Anker Smart Pouch row:サイズ"
+ },
+ {
+  "id": "s0889",
+  "ja": "ネイビー",
+  "ctx": "p:a62 Anker Smart Pouch variant"
+ },
+ {
+  "id": "s0890",
+  "ja": "ケーブルをまとめるマグネットホルダー",
+  "ctx": "p:a63 Anker Magnetic Cable Holder short"
+ },
+ {
+  "id": "s0891",
+  "ja": "マグネット式で直径3.5mm以下のケーブルを固定",
+  "ctx": "p:a63 Anker Magnetic Cable Holder pro"
+ },
+ {
+  "id": "s0892",
+  "ja": "水洗いで繰り返し接着できる",
+  "ctx": "p:a63 Anker Magnetic Cable Holder pro"
+ },
+ {
+  "id": "s0893",
+  "ja": "木・金属・ガラスなどの平らな面に対応",
+  "ctx": "p:a63 Anker Magnetic Cable Holder pro"
+ },
+ {
+  "id": "s0894",
+  "ja": "サイズと重さの記載が公式ページにない",
+  "ctx": "p:a63 Anker Magnetic Cable Holder con"
+ },
+ {
+  "id": "s0895",
+  "ja": "ケーブルの太さ（3.5mm以下か）",
+  "ctx": "p:a63 Anker Magnetic Cable Holder check"
+ },
+ {
+  "id": "s0896",
+  "ja": "水洗いで繰り返し接着可能",
+  "ctx": "p:a63 Anker Magnetic Cable Holder feat"
+ },
+ {
+  "id": "s0897",
+  "ja": "直径3.5mm以下のケーブル（Lightning・MagSafeケーブルはクリップなしで使える）",
+  "ctx": "p:a63 Anker Magnetic Cable Holder row:主な機能"
+ },
+ {
+  "id": "s0898",
+  "ja": "財布に入るカード型・iPhone用（電池3年）",
+  "ctx": "p:a64 Eufy Security SmartTrack Card (iPhone用) short"
+ },
+ {
+  "id": "s0899",
+  "ja": "財布に入るカード型（約2.4mm）",
+  "ctx": "p:a64 Eufy Security SmartTrack Card (iPhone用) pro"
+ },
+ {
+  "id": "s0900",
+  "ja": "電池最大3年・IPX4",
+  "ctx": "p:a64 Eufy Security SmartTrack Card (iPhone用) pro"
+ },
+ {
+  "id": "s0901",
+  "ja": "電池は交換できない",
+  "ctx": "p:a64 Eufy Security SmartTrack Card (iPhone用) con"
+ },
+ {
+  "id": "s0902",
+  "ja": "スマホがiPhoneか",
+  "ctx": "p:a64 Eufy Security SmartTrack Card (iPhone用) check"
+ },
+ {
+  "id": "s0903",
+  "ja": "Appleの「探す」対応（iPhone用）",
+  "ctx": "p:a64 Eufy Security SmartTrack Card (iPhone用) feat"
+ },
+ {
+  "id": "s0904",
+  "ja": "財布に入るカード型",
+  "ctx": "p:a64 Eufy Security SmartTrack Card (iPhone用) feat"
+ },
+ {
+  "id": "s0905",
+  "ja": "音で探せる・置き忘れ通知",
+  "ctx": "p:a64 Eufy Security SmartTrack Card (iPhone用) feat"
+ },
+ {
+  "id": "s0906",
+  "ja": "iPhone（Appleの「探す」）",
+  "ctx": "p:a64 Eufy Security SmartTrack Card (iPhone用) row:対応"
+ },
+ {
+  "id": "s0907",
+  "ja": "カード型（財布）",
+  "ctx": "p:a64 Eufy Security SmartTrack Card (iPhone用) row:形"
+ },
+ {
+  "id": "s0908",
+  "ja": "最大3年（交換不可）",
+  "ctx": "p:a64 Eufy Security SmartTrack Card (iPhone用) row:電池"
+ },
+ {
+  "id": "s0909",
+  "ja": "約85×54×2.4mm",
+  "ctx": "p:a64 Eufy Security SmartTrack Card (iPhone用) row:サイズ"
+ },
+ {
+  "id": "s0910",
+  "ja": "約12.4g",
+  "ctx": "p:a64 Eufy Security SmartTrack Card (iPhone用) row:重さ"
+ },
+ {
+  "id": "s0911",
+  "ja": "財布に入るカード型・Android用（電池3年）",
+  "ctx": "p:a65 Eufy SmartTrack Card (Android用) short"
+ },
+ {
+  "id": "s0912",
+  "ja": "Googleの「Find Hub」対応",
+  "ctx": "p:a65 Eufy SmartTrack Card (Android用) pro"
+ },
+ {
+  "id": "s0913",
+  "ja": "裏面のQRコードで拾った人から連絡できる",
+  "ctx": "p:a65 Eufy SmartTrack Card (Android用) pro"
+ },
+ {
+  "id": "s0914",
+  "ja": "スマホがAndroidか",
+  "ctx": "p:a65 Eufy SmartTrack Card (Android用) check"
+ },
+ {
+  "id": "s0915",
+  "ja": "Googleの「Find Hub」対応（Android用）",
+  "ctx": "p:a65 Eufy SmartTrack Card (Android用) feat"
+ },
+ {
+  "id": "s0916",
+  "ja": "裏面QRコードで拾った人から連絡可",
+  "ctx": "p:a65 Eufy SmartTrack Card (Android用) feat"
+ },
+ {
+  "id": "s0917",
+  "ja": "Android（Googleの「Find Hub」）",
+  "ctx": "p:a65 Eufy SmartTrack Card (Android用) row:対応"
+ },
+ {
+  "id": "s0918",
+  "ja": "充電して繰り返し使えるカード型・iPhone用（E30）",
+  "ctx": "p:a66 Eufy SmartTrack Card E30 (iPhone用) short"
+ },
+ {
+  "id": "s0919",
+  "ja": "充電式（1回の充電で最長1年）",
+  "ctx": "p:a66 Eufy SmartTrack Card E30 (iPhone用) pro"
+ },
+ {
+  "id": "s0920",
+  "ja": "Appleの「探す」対応・カード型",
+  "ctx": "p:a66 Eufy SmartTrack Card E30 (iPhone用) pro"
+ },
+ {
+  "id": "s0921",
+  "ja": "4,990円で通常版より1,000円高い",
+  "ctx": "p:a66 Eufy SmartTrack Card E30 (iPhone用) con"
+ },
+ {
+  "id": "s0922",
+  "ja": "約2.6mmで通常版より少し厚い",
+  "ctx": "p:a66 Eufy SmartTrack Card E30 (iPhone用) con"
+ },
+ {
+  "id": "s0923",
+  "ja": "カード型",
+  "ctx": "p:a66 Eufy SmartTrack Card E30 (iPhone用) feat"
+ },
+ {
+  "id": "s0924",
+  "ja": "置き忘れ通知",
+  "ctx": "p:a66 Eufy SmartTrack Card E30 (iPhone用) feat"
+ },
+ {
+  "id": "s0925",
+  "ja": "約85×54×2.6mm",
+  "ctx": "p:a66 Eufy SmartTrack Card E30 (iPhone用) row:サイズ"
+ },
+ {
+  "id": "s0926",
+  "ja": "約15.4g",
+  "ctx": "p:a66 Eufy SmartTrack Card E30 (iPhone用) row:重さ"
+ },
+ {
+  "id": "s0927",
+  "ja": "鍵に付けるタグ型・iPhone用（電池交換可）",
+  "ctx": "p:a67 Eufy Security SmartTrack Link (iPhone用) short"
+ },
+ {
+  "id": "s0928",
+  "ja": "穴あきタグ型でキーチェーンに付けられる",
+  "ctx": "p:a67 Eufy Security SmartTrack Link (iPhone用) pro"
+ },
+ {
+  "id": "s0929",
+  "ja": "電池（CR2032）を交換して長く使える",
+  "ctx": "p:a67 Eufy Security SmartTrack Link (iPhone用) pro"
+ },
+ {
+  "id": "s0930",
+  "ja": "Appleの「探す」対応・IPX4",
+  "ctx": "p:a67 Eufy Security SmartTrack Link (iPhone用) pro"
+ },
+ {
+  "id": "s0931",
+  "ja": "電池は最大1年ごとに交換",
+  "ctx": "p:a67 Eufy Security SmartTrack Link (iPhone用) con"
+ },
+ {
+  "id": "s0932",
+  "ja": "タグ型（鍵・バッグ）",
+  "ctx": "p:a67 Eufy Security SmartTrack Link (iPhone用) row:形"
+ },
+ {
+  "id": "s0933",
+  "ja": "最大1年（CR2032、交換可能）",
+  "ctx": "p:a67 Eufy Security SmartTrack Link (iPhone用) row:電池"
+ },
+ {
+  "id": "s0934",
+  "ja": "約37×37×6.5mm",
+  "ctx": "p:a67 Eufy Security SmartTrack Link (iPhone用) row:サイズ"
+ },
+ {
+  "id": "s0935",
+  "ja": "約10g",
+  "ctx": "p:a67 Eufy Security SmartTrack Link (iPhone用) row:重さ"
+ },
+ {
+  "id": "s0936",
+  "ja": "鍵に付けるタグ型・Android用（電池交換可）",
+  "ctx": "p:a68 Eufy SmartTrack Link (Android用) short"
+ },
+ {
+  "id": "s0937",
+  "ja": "リングは付属しない",
+  "ctx": "p:a68 Eufy SmartTrack Link (Android用) con"
+ },
+ {
+  "id": "s0938",
+  "ja": "穴あきタグ型（リングは付属なし）",
+  "ctx": "p:a68 Eufy SmartTrack Link (Android用) feat"
+ },
+ {
+  "id": "s0939",
+  "ja": "車のエアコン吹き出し口に付ける25W・冷却付き",
+  "ctx": "p:a69 Anker Prime Wireless Car Charger (MagGo, AirCool, Pad) short"
+ },
+ {
+  "id": "s0940",
+  "ja": "ワイヤレス最大25W（Qi2 25W）",
+  "ctx": "p:a69 Anker Prime Wireless Car Charger (MagGo, AirCool, Pad) pro"
+ },
+ {
+  "id": "s0941",
+  "ja": "360°回転・角度調整、カーチャージャー合計最大60W",
+  "ctx": "p:a69 Anker Prime Wireless Car Charger (MagGo, AirCool, Pad) pro"
+ },
+ {
+  "id": "s0942",
+  "ja": "エアコン吹き出し口に取り付ける形（車の形状の確認が必要）",
+  "ctx": "p:a69 Anker Prime Wireless Car Charger (MagGo, AirCool, Pad) con"
+ },
+ {
+  "id": "s0943",
+  "ja": "車のエアコン吹き出し口の形",
+  "ctx": "p:a69 Anker Prime Wireless Car Charger (MagGo, AirCool, Pad) check"
+ },
+ {
+  "id": "s0944",
+  "ja": "エアコン吹き出し口に取付",
+  "ctx": "p:a69 Anker Prime Wireless Car Charger (MagGo, AirCool, Pad) feat"
+ },
+ {
+  "id": "s0945",
+  "ja": "360°回転・角度調整",
+  "ctx": "p:a69 Anker Prime Wireless Car Charger (MagGo, AirCool, Pad) feat"
+ },
+ {
+  "id": "s0946",
+  "ja": "ワイヤレス最大25W（Qi2 25W）、カーチャージャー合計最大60W",
+  "ctx": "p:a69 Anker Prime Wireless Car Charger (MagGo, AirCool, Pad) row:出力"
+ },
+ {
+  "id": "s0947",
+  "ja": "約93×93×60mm",
+  "ctx": "p:a69 Anker Prime Wireless Car Charger (MagGo, AirCool, Pad) row:サイズ"
+ },
+ {
+  "id": "s0948",
+  "ja": "約160g",
+  "ctx": "p:a69 Anker Prime Wireless Car Charger (MagGo, AirCool, Pad) row:重さ"
+ },
+ {
+  "id": "s0949",
+  "ja": "折りたためるNC 3.5（Space One Pro）",
+  "ctx": "p:b00 Soundcore Space One Pro short"
+ },
+ {
+  "id": "s0950",
+  "ja": "折りたたみ可能（FlexiCurve構造）",
+  "ctx": "p:b00 Soundcore Space One Pro pro"
+ },
+ {
+  "id": "s0951",
+  "ja": "ウルトラNC 3.5・LDAC・マルチポイント",
+  "ctx": "p:b00 Soundcore Space One Pro pro"
+ },
+ {
+  "id": "s0952",
+  "ja": "約5分の充電で約8時間",
+  "ctx": "p:b00 Soundcore Space One Pro pro"
+ },
+ {
+  "id": "s0953",
+  "ja": "約287gで6機種の中でいちばん重い",
+  "ctx": "p:b00 Soundcore Space One Pro con"
+ },
+ {
+  "id": "s0954",
+  "ja": "26,990円と高め",
+  "ctx": "p:b00 Soundcore Space One Pro con"
+ },
+ {
+  "id": "s0955",
+  "ja": "ウルトラノイズキャンセリング 3.5",
+  "ctx": "p:b00 Soundcore Space One Pro row:ノイズキャンセリング"
+ },
+ {
+  "id": "s0956",
+  "ja": "最大60時間／NC ON 最大40時間",
+  "ctx": "p:b00 Soundcore Space One Pro row:再生時間"
+ },
+ {
+  "id": "s0957",
+  "ja": "約5分で約8時間",
+  "ctx": "p:b00 Soundcore Space One Pro row:短時間充電"
+ },
+ {
+  "id": "s0958",
+  "ja": "可能（FlexiCurve構造）",
+  "ctx": "p:b00 Soundcore Space One Pro row:折りたたみ"
+ },
+ {
+  "id": "s0959",
+  "ja": "約287g",
+  "ctx": "p:b00 Soundcore Space One Pro row:重さ"
+ },
+ {
+  "id": "s0960",
+  "ja": "ミッドナイトブラック",
+  "ctx": "p:b00 Soundcore Space One Pro variant"
+ },
+ {
+  "id": "s0961",
+  "ja": "シャンパンゴールド",
+  "ctx": "p:b00 Soundcore Space One Pro variant"
+ },
+ {
+  "id": "s0962",
+  "ja": "1万円台前半のNC・LDAC（Space One）",
+  "ctx": "p:b01 Soundcore Space One short"
+ },
+ {
+  "id": "s0963",
+  "ja": "NC・LDAC・マルチポイントで10,990円",
+  "ctx": "p:b01 Soundcore Space One pro"
+ },
+ {
+  "id": "s0964",
+  "ja": "外音取り込み5段階",
+  "ctx": "p:b01 Soundcore Space One pro"
+ },
+ {
+  "id": "s0965",
+  "ja": "NC ONで最大40時間",
+  "ctx": "p:b01 Soundcore Space One pro"
+ },
+ {
+  "id": "s0966",
+  "ja": "マルチポイントとLDACは同時に使えない",
+  "ctx": "p:b01 Soundcore Space One con"
+ },
+ {
+  "id": "s0967",
+  "ja": "NCの世代の記載がない",
+  "ctx": "p:b01 Soundcore Space One con"
+ },
+ {
+  "id": "s0968",
+  "ja": "最大55時間／NC ON 最大40時間",
+  "ctx": "p:b01 Soundcore Space One row:再生時間"
+ },
+ {
+  "id": "s0969",
+  "ja": "対応（LDACとの併用不可）",
+  "ctx": "p:b01 Soundcore Space One row:マルチポイント"
+ },
+ {
+  "id": "s0970",
+  "ja": "約265g",
+  "ctx": "p:b01 Soundcore Space One row:重さ"
+ },
+ {
+  "id": "s0971",
+  "ja": "NC ONで50時間・NC 3.5（Space 2）",
+  "ctx": "p:b02 Soundcore Space 2 short"
+ },
+ {
+  "id": "s0972",
+  "ja": "NC ONで最大50時間（Space系でいちばん長い）",
+  "ctx": "p:b02 Soundcore Space 2 pro"
+ },
+ {
+  "id": "s0973",
+  "ja": "ウルトラNC 3.5・LDAC",
+  "ctx": "p:b02 Soundcore Space 2 pro"
+ },
+ {
+  "id": "s0974",
+  "ja": "約260gと軽め",
+  "ctx": "p:b02 Soundcore Space 2 pro"
+ },
+ {
+  "id": "s0975",
+  "ja": "マルチポイントの記載がスペック欄にない",
+  "ctx": "p:b02 Soundcore Space 2 con"
+ },
+ {
+  "id": "s0976",
+  "ja": "最大70時間／NC ON 最大50時間",
+  "ctx": "p:b02 Soundcore Space 2 row:再生時間"
+ },
+ {
+  "id": "s0977",
+  "ja": "オフホワイト",
+  "ctx": "p:b02 Soundcore Space 2 variant"
+ },
+ {
+  "id": "s0978",
+  "ja": "最新NC 4.0・装着検出（Space 2 Pro）",
+  "ctx": "p:b03 Anker Space 2 Pro short"
+ },
+ {
+  "id": "s0979",
+  "ja": "ウルトラNC 4.0（AIチップ搭載）",
+  "ctx": "p:b03 Anker Space 2 Pro pro"
+ },
+ {
+  "id": "s0980",
+  "ja": "6マイク・装着検出",
+  "ctx": "p:b03 Anker Space 2 Pro pro"
+ },
+ {
+  "id": "s0981",
+  "ja": "マルチポイント2台・LDAC",
+  "ctx": "p:b03 Anker Space 2 Pro pro"
+ },
+ {
+  "id": "s0982",
+  "ja": "NC ONは最大30時間で、ほかより短い",
+  "ctx": "p:b03 Anker Space 2 Pro con"
+ },
+ {
+  "id": "s0983",
+  "ja": "32,990円と最も高い",
+  "ctx": "p:b03 Anker Space 2 Pro con"
+ },
+ {
+  "id": "s0984",
+  "ja": "ウルトラノイズキャンセリング 4.0（AIチップ「Thus」）",
+  "ctx": "p:b03 Anker Space 2 Pro row:ノイズキャンセリング"
+ },
+ {
+  "id": "s0985",
+  "ja": "最大60時間／NC ON 最大30時間",
+  "ctx": "p:b03 Anker Space 2 Pro row:再生時間"
+ },
+ {
+  "id": "s0986",
+  "ja": "約5分で最大8時間",
+  "ctx": "p:b03 Anker Space 2 Pro row:短時間充電"
+ },
+ {
+  "id": "s0987",
+  "ja": "対応（2台）",
+  "ctx": "p:b03 Anker Space 2 Pro row:マルチポイント"
+ },
+ {
+  "id": "s0988",
+  "ja": "チャコールグレー",
+  "ctx": "p:b03 Anker Space 2 Pro variant"
+ },
+ {
+  "id": "s0989",
+  "ja": "最大80時間・いちばん手頃（Q30i）",
+  "ctx": "p:b04 Soundcore Q30i short"
+ },
+ {
+  "id": "s0990",
+  "ja": "最大80時間（NC ONで50時間）",
+  "ctx": "p:b04 Soundcore Q30i pro"
+ },
+ {
+  "id": "s0991",
+  "ja": "ウルトラNC付きで8,990円",
+  "ctx": "p:b04 Soundcore Q30i pro"
+ },
+ {
+  "id": "s0992",
+  "ja": "LDAC非対応（SBC／AAC）",
+  "ctx": "p:b04 Soundcore Q30i con"
+ },
+ {
+  "id": "s0993",
+  "ja": "ハイレゾはAUX接続時のみ",
+  "ctx": "p:b04 Soundcore Q30i con"
+ },
+ {
+  "id": "s0994",
+  "ja": "ウルトラノイズキャンセリング",
+  "ctx": "p:b04 Soundcore Q30i row:ノイズキャンセリング"
+ },
+ {
+  "id": "s0995",
+  "ja": "最大80時間／NC ON 最大50時間",
+  "ctx": "p:b04 Soundcore Q30i row:再生時間"
+ },
+ {
+  "id": "s0996",
+  "ja": "約263g",
+  "ctx": "p:b04 Soundcore Q30i row:重さ"
+ },
+ {
+  "id": "s0997",
+  "ja": "最大80時間＋LDAC（Q31i）",
+  "ctx": "p:b05 Anker Soundcore Q31i short"
+ },
+ {
+  "id": "s0998",
+  "ja": "LDAC対応",
+  "ctx": "p:b05 Anker Soundcore Q31i pro"
+ },
+ {
+  "id": "s0999",
+  "ja": "10分の充電で最大10時間",
+  "ctx": "p:b05 Anker Soundcore Q31i pro"
+ },
+ {
+  "id": "s1000",
+  "ja": "NCは3.0（Space系の3.5／4.0より前の世代）",
+  "ctx": "p:b05 Anker Soundcore Q31i con"
+ },
+ {
+  "id": "s1001",
+  "ja": "ウルトラノイズキャンセリング 3.0",
+  "ctx": "p:b05 Anker Soundcore Q31i row:ノイズキャンセリング"
+ },
+ {
+  "id": "s1002",
+  "ja": "10分で最大10時間",
+  "ctx": "p:b05 Anker Soundcore Q31i row:短時間充電"
+ },
+ {
+  "id": "s1003",
+  "ja": "約267g",
+  "ctx": "p:b05 Anker Soundcore Q31i row:重さ"
+ },
+ {
+  "id": "s1004",
+  "ja": "耳に挟むイヤーカフ型（タッチ操作）",
+  "ctx": "p:b06 Soundcore AeroClip short"
+ },
+ {
+  "id": "s1005",
+  "ja": "耳をふさがないイヤーカフ型",
+  "ctx": "p:b06 Soundcore AeroClip pro"
+ },
+ {
+  "id": "s1006",
+  "ja": "ケース込み最大32時間・IP55",
+  "ctx": "p:b06 Soundcore AeroClip pro"
+ },
+ {
+  "id": "s1007",
+  "ja": "充電ケースのワイヤレス充電は非対応",
+  "ctx": "p:b06 Soundcore AeroClip con"
+ },
+ {
+  "id": "s1008",
+  "ja": "ノイズキャンセリングはない（オープンイヤー）",
+  "ctx": "p:b06 Soundcore AeroClip con"
+ },
+ {
+  "id": "s1009",
+  "ja": "耳に挟んだ付け心地（試着）",
+  "ctx": "p:b06 Soundcore AeroClip check"
+ },
+ {
+  "id": "s1010",
+  "ja": "オープンイヤー（イヤーカフ型）",
+  "ctx": "p:b06 Soundcore AeroClip row:タイプ"
+ },
+ {
+  "id": "s1011",
+  "ja": "本体最大8時間／ケース込み最大32時間",
+  "ctx": "p:b06 Soundcore AeroClip row:再生時間"
+ },
+ {
+  "id": "s1012",
+  "ja": "非対応",
+  "ctx": "p:b06 Soundcore AeroClip row:ケースのワイヤレス充電"
+ },
+ {
+  "id": "s1013",
+  "ja": "4マイク+AI",
+  "ctx": "p:b06 Soundcore AeroClip row:マイク"
+ },
+ {
+  "id": "s1014",
+  "ja": "ホワイト & ゴールド",
+  "ctx": "p:b06 Soundcore AeroClip variant"
+ },
+ {
+  "id": "s1015",
+  "ja": "ピンク & ブラウン",
+  "ctx": "p:b06 Soundcore AeroClip variant"
+ },
+ {
+  "id": "s1016",
+  "ja": "スカイブルー",
+  "ctx": "p:b06 Soundcore AeroClip variant"
+ },
+ {
+  "id": "s1017",
+  "ja": "一部の項目は店頭の比較表が出典（公式ページのスペック欄に記載なし）",
+  "ctx": "p:b06 Soundcore AeroClip note"
+ },
+ {
+  "id": "s1018",
+  "ja": "イヤーカフ型の上位・防塵防水IP57",
+  "ctx": "p:b07 Anker AeroClip 2 short"
+ },
+ {
+  "id": "s1019",
+  "ja": "イヤーカフ型で防塵防水IP57（本体のみ）",
+  "ctx": "p:b07 Anker AeroClip 2 pro"
+ },
+ {
+  "id": "s1020",
+  "ja": "4マイク＋骨伝導センサー2基で通話向き",
+  "ctx": "p:b07 Anker AeroClip 2 pro"
+ },
+ {
+  "id": "s1021",
+  "ja": "LDAC対応・ケース込み最大32時間",
+  "ctx": "p:b07 Anker AeroClip 2 pro"
+ },
+ {
+  "id": "s1022",
+  "ja": "22,990円で、AeroClip（17,990円）より5,000円高い",
+  "ctx": "p:b07 Anker AeroClip 2 con"
+ },
+ {
+  "id": "s1023",
+  "ja": "別商品の「AeroClip 2 Pro」と混同しない",
+  "ctx": "p:b07 Anker AeroClip 2 check"
+ },
+ {
+  "id": "s1024",
+  "ja": "IP57（本体のみ）",
+  "ctx": "p:b07 Anker AeroClip 2 row:防塵防水"
+ },
+ {
+  "id": "s1025",
+  "ja": "4マイク+骨伝導センサー2基（Thus搭載）",
+  "ctx": "p:b07 Anker AeroClip 2 row:マイク"
+ },
+ {
+  "id": "s1026",
+  "ja": "ホワイト & シルバー",
+  "ctx": "p:b07 Anker AeroClip 2 variant"
+ },
+ {
+  "id": "s1027",
+  "ja": "バーガンディ",
+  "ctx": "p:b07 Anker AeroClip 2 variant"
+ },
+ {
+  "id": "s1028",
+  "ja": "耳に掛けるイヤーフック型・角度調整",
+  "ctx": "p:b08 Soundcore AeroFit 2 short"
+ },
+ {
+  "id": "s1029",
+  "ja": "耳に掛けるイヤーフック型で角度調整4段階",
+  "ctx": "p:b08 Soundcore AeroFit 2 pro"
+ },
+ {
+  "id": "s1030",
+  "ja": "ケース込み最大42時間・10分で約4時間",
+  "ctx": "p:b08 Soundcore AeroFit 2 pro"
+ },
+ {
+  "id": "s1031",
+  "ja": "ケースのワイヤレス充電・マルチポイント対応",
+  "ctx": "p:b08 Soundcore AeroFit 2 pro"
+ },
+ {
+  "id": "s1032",
+  "ja": "眼鏡・マスクとの干渉（試着）",
+  "ctx": "p:b08 Soundcore AeroFit 2 check"
+ },
+ {
+  "id": "s1033",
+  "ja": "オープンイヤー（イヤーフック型）",
+  "ctx": "p:b08 Soundcore AeroFit 2 row:タイプ"
+ },
+ {
+  "id": "s1034",
+  "ja": "本体最大10時間／ケース込み最大42時間",
+  "ctx": "p:b08 Soundcore AeroFit 2 row:再生時間"
+ },
+ {
+  "id": "s1035",
+  "ja": "10分で約4時間",
+  "ctx": "p:b08 Soundcore AeroFit 2 row:短時間充電"
+ },
+ {
+  "id": "s1036",
+  "ja": "パールホワイト",
+  "ctx": "p:b08 Soundcore AeroFit 2 variant"
+ },
+ {
+  "id": "s1037",
+  "ja": "ディープブルー",
+  "ctx": "p:b08 Soundcore AeroFit 2 variant"
+ },
+ {
+  "id": "s1038",
+  "ja": "シルバーグリーン",
+  "ctx": "p:b08 Soundcore AeroFit 2 variant"
+ },
+ {
+  "id": "s1039",
+  "ja": "ブロンズゴールド",
+  "ctx": "p:b08 Soundcore AeroFit 2 variant"
+ },
+ {
+  "id": "s1040",
+  "ja": "インナーイヤー型でNC付き（Liberty Buds）",
+  "ctx": "p:b09 Soundcore Liberty Buds short"
+ },
+ {
+  "id": "s1041",
+  "ja": "インナーイヤー型でアクティブノイズキャンセリング",
+  "ctx": "p:b09 Soundcore Liberty Buds pro"
+ },
+ {
+  "id": "s1042",
+  "ja": "LDAC・マルチポイント対応",
+  "ctx": "p:b09 Soundcore Liberty Buds pro"
+ },
+ {
+  "id": "s1043",
+  "ja": "片耳約4.9gと軽い",
+  "ctx": "p:b09 Soundcore Liberty Buds pro"
+ },
+ {
+  "id": "s1044",
+  "ja": "ケース込み最大26時間（NC ON）",
+  "ctx": "p:b09 Soundcore Liberty Buds con"
+ },
+ {
+  "id": "s1045",
+  "ja": "ケースのワイヤレス充電は非対応",
+  "ctx": "p:b09 Soundcore Liberty Buds con"
+ },
+ {
+  "id": "s1046",
+  "ja": "インナーイヤー型",
+  "ctx": "p:b09 Soundcore Liberty Buds row:タイプ"
+ },
+ {
+  "id": "s1047",
+  "ja": "アクティブノイズキャンセリング",
+  "ctx": "p:b09 Soundcore Liberty Buds row:ノイズキャンセリング"
+ },
+ {
+  "id": "s1048",
+  "ja": "NC ON 本体最大6時間／ケース込み最大26時間",
+  "ctx": "p:b09 Soundcore Liberty Buds row:再生時間"
+ },
+ {
+  "id": "s1049",
+  "ja": "約10分で最大4時間",
+  "ctx": "p:b09 Soundcore Liberty Buds row:短時間充電"
+ },
+ {
+  "id": "s1050",
+  "ja": "IP55（本体のみ）",
+  "ctx": "p:b09 Soundcore Liberty Buds row:防塵防水"
+ },
+ {
+  "id": "s1051",
+  "ja": "ウルトラNC 4.0の軽量モデル（Liberty Buds 2）",
+  "ctx": "p:b10 Anker Liberty Buds 2 short"
+ },
+ {
+  "id": "s1052",
+  "ja": "ウルトラノイズキャンセリング4.0",
+  "ctx": "p:b10 Anker Liberty Buds 2 pro"
+ },
+ {
+  "id": "s1053",
+  "ja": "6マイク＋骨伝導センサー",
+  "ctx": "p:b10 Anker Liberty Buds 2 pro"
+ },
+ {
+  "id": "s1054",
+  "ja": "ケースのワイヤレス充電対応・片耳約4.7g",
+  "ctx": "p:b10 Anker Liberty Buds 2 pro"
+ },
+ {
+  "id": "s1055",
+  "ja": "ケース込み最大27時間（NC ON）",
+  "ctx": "p:b10 Anker Liberty Buds 2 con"
+ },
+ {
+  "id": "s1056",
+  "ja": "ウルトラノイズキャンセリング 4.0（Thus搭載）",
+  "ctx": "p:b10 Anker Liberty Buds 2 row:ノイズキャンセリング"
+ },
+ {
+  "id": "s1057",
+  "ja": "NC ON 本体最大7時間／ケース込み最大27時間",
+  "ctx": "p:b10 Anker Liberty Buds 2 row:再生時間"
+ },
+ {
+  "id": "s1058",
+  "ja": "6マイク+骨伝導センサー",
+  "ctx": "p:b10 Anker Liberty Buds 2 row:マイク"
+ },
+ {
+  "id": "s1059",
+  "ja": "グレイッシュパープル",
+  "ctx": "p:b10 Anker Liberty Buds 2 variant"
+ },
+ {
+  "id": "s1060",
+  "ja": "最上位：NC 4.0＋AIボイスレコーダー（Liberty 5 Pro Max）",
+  "ctx": "p:b11 Soundcore Liberty 5 Pro Max short"
+ },
+ {
+  "id": "s1061",
+  "ja": "充電ケースで対面の会話を録音できるAIボイスレコーダー",
+  "ctx": "p:b11 Soundcore Liberty 5 Pro Max pro"
+ },
+ {
+  "id": "s1062",
+  "ja": "ウルトラNC 4.0・8マイク＋骨伝導センサー",
+  "ctx": "p:b11 Soundcore Liberty 5 Pro Max pro"
+ },
+ {
+  "id": "s1063",
+  "ja": "マルチポイント3台・マグネット式ワイヤレス充電",
+  "ctx": "p:b11 Soundcore Liberty 5 Pro Max pro"
+ },
+ {
+  "id": "s1064",
+  "ja": "36,990円と最も高い",
+  "ctx": "p:b11 Soundcore Liberty 5 Pro Max con"
+ },
+ {
+  "id": "s1065",
+  "ja": "ケース込み最大28時間（NC ON）",
+  "ctx": "p:b11 Soundcore Liberty 5 Pro Max con"
+ },
+ {
+  "id": "s1066",
+  "ja": "録音機能が必要か（不要なら5 Proで10,000円安い）",
+  "ctx": "p:b11 Soundcore Liberty 5 Pro Max check"
+ },
+ {
+  "id": "s1067",
+  "ja": "NC ON 本体最大6.5時間／ケース込み最大28時間",
+  "ctx": "p:b11 Soundcore Liberty 5 Pro Max row:再生時間"
+ },
+ {
+  "id": "s1068",
+  "ja": "約5分で最大4時間",
+  "ctx": "p:b11 Soundcore Liberty 5 Pro Max row:短時間充電"
+ },
+ {
+  "id": "s1069",
+  "ja": "対応（マグネット可）",
+  "ctx": "p:b11 Soundcore Liberty 5 Pro Max row:ケースのワイヤレス充電"
+ },
+ {
+  "id": "s1070",
+  "ja": "8マイク+骨伝導センサー",
+  "ctx": "p:b11 Soundcore Liberty 5 Pro Max row:マイク"
+ },
+ {
+  "id": "s1071",
+  "ja": "NC 4.0・8マイクの上位（Liberty 5 Pro）",
+  "ctx": "p:b12 Soundcore Liberty 5 Pro short"
+ },
+ {
+  "id": "s1072",
+  "ja": "マルチポイント3台",
+  "ctx": "p:b12 Soundcore Liberty 5 Pro pro"
+ },
+ {
+  "id": "s1073",
+  "ja": "タッチ操作できるケースのディスプレイ",
+  "ctx": "p:b12 Soundcore Liberty 5 Pro pro"
+ },
+ {
+  "id": "s1074",
+  "ja": "AIボイスレコーダーは非搭載（Pro Maxとの違い）",
+  "ctx": "p:b12 Soundcore Liberty 5 Pro con"
+ },
+ {
+  "id": "s1075",
+  "ja": "ケースのワイヤレス充電はマグネット非対応",
+  "ctx": "p:b12 Soundcore Liberty 5 Pro con"
+ },
+ {
+  "id": "s1076",
+  "ja": "対応（マグネット不可）",
+  "ctx": "p:b12 Soundcore Liberty 5 Pro row:ケースのワイヤレス充電"
+ },
+ {
+  "id": "s1077",
+  "ja": "シルバーピンク",
+  "ctx": "p:b12 Soundcore Liberty 5 Pro variant"
+ },
+ {
+  "id": "s1078",
+  "ja": "ケースに画面付き・NC 3.5（Liberty 4 Pro）",
+  "ctx": "p:b13 Soundcore Liberty 4 Pro short"
+ },
+ {
+  "id": "s1079",
+  "ja": "ウルトラNC 3.5",
+  "ctx": "p:b13 Soundcore Liberty 4 Pro pro"
+ },
+ {
+  "id": "s1080",
+  "ja": "タッチバー付きのケースのディスプレイ",
+  "ctx": "p:b13 Soundcore Liberty 4 Pro pro"
+ },
+ {
+  "id": "s1081",
+  "ja": "ケース込み最大30時間・ワイヤレス充電",
+  "ctx": "p:b13 Soundcore Liberty 4 Pro pro"
+ },
+ {
+  "id": "s1082",
+  "ja": "ケースの画面はタッチ操作ではない（5 Pro系はタッチ可）",
+  "ctx": "p:b13 Soundcore Liberty 4 Pro con"
+ },
+ {
+  "id": "s1083",
+  "ja": "NC ON 本体最大7.5時間／ケース込み最大30時間",
+  "ctx": "p:b13 Soundcore Liberty 4 Pro row:再生時間"
+ },
+ {
+  "id": "s1084",
+  "ja": "5分で4時間（NC OFF）",
+  "ctx": "p:b13 Soundcore Liberty 4 Pro row:短時間充電"
+ },
+ {
+  "id": "s1085",
+  "ja": "6マイクAI",
+  "ctx": "p:b13 Soundcore Liberty 4 Pro row:マイク"
+ },
+ {
+  "id": "s1086",
+  "ja": "ディープグリーン",
+  "ctx": "p:b13 Soundcore Liberty 4 Pro variant"
+ },
+ {
+  "id": "s1087",
+  "ja": "NC 3.5で電池長め・Dolby Audio（Liberty 5）",
+  "ctx": "p:b14 Soundcore Liberty 5 short"
+ },
+ {
+  "id": "s1088",
+  "ja": "ウルトラNC 3.5・ケース込み最大32時間（NC ON）",
+  "ctx": "p:b14 Soundcore Liberty 5 pro"
+ },
+ {
+  "id": "s1089",
+  "ja": "マルチポイントとLDAC・Dolby Audioを併用できる",
+  "ctx": "p:b14 Soundcore Liberty 5 pro"
+ },
+ {
+  "id": "s1090",
+  "ja": "ケースのワイヤレス充電対応",
+  "ctx": "p:b14 Soundcore Liberty 5 pro"
+ },
+ {
+  "id": "s1091",
+  "ja": "NCは4.0（Liberty 5 Pro系）より1世代前",
+  "ctx": "p:b14 Soundcore Liberty 5 con"
+ },
+ {
+  "id": "s1092",
+  "ja": "NC ON 本体最大8時間／ケース込み最大32時間",
+  "ctx": "p:b14 Soundcore Liberty 5 row:再生時間"
+ },
+ {
+  "id": "s1093",
+  "ja": "約10分で最大5時間",
+  "ctx": "p:b14 Soundcore Liberty 5 row:短時間充電"
+ },
+ {
+  "id": "s1094",
+  "ja": "対応（LDAC・Dolby Audio併用可）",
+  "ctx": "p:b14 Soundcore Liberty 5 row:マルチポイント"
+ },
+ {
+  "id": "s1095",
+  "ja": "アプリコットピンク",
+  "ctx": "p:b14 Soundcore Liberty 5 variant"
+ },
+ {
+  "id": "s1096",
+  "ja": "ケースがスマホスタンドになるNC入門（P30i）",
+  "ctx": "p:b16 Soundcore P30i short"
+ },
+ {
+  "id": "s1097",
+  "ja": "充電ケースがスマホスタンドになる",
+  "ctx": "p:b16 Soundcore P30i pro"
+ },
+ {
+  "id": "s1098",
+  "ja": "アクティブNC・マルチポイントで5,990円",
+  "ctx": "p:b16 Soundcore P30i pro"
+ },
+ {
+  "id": "s1099",
+  "ja": "ケース込み最大30時間",
+  "ctx": "p:b16 Soundcore P30i pro"
+ },
+ {
+  "id": "s1100",
+  "ja": "NC ON 本体最大7時間／ケース込み最大30時間",
+  "ctx": "p:b16 Soundcore P30i row:再生時間"
+ },
+ {
+  "id": "s1101",
+  "ja": "10分で約2時間",
+  "ctx": "p:b16 Soundcore P30i row:短時間充電"
+ },
+ {
+  "id": "s1102",
+  "ja": "IP54（本体のみ）",
+  "ctx": "p:b16 Soundcore P30i row:防塵防水"
+ },
+ {
+  "id": "s1103",
+  "ja": "NC 3.5で電池最長クラス（P42i）",
+  "ctx": "p:b17 Soundcore P42i short"
+ },
+ {
+  "id": "s1104",
+  "ja": "ウルトラNC 3.5で9,990円",
+  "ctx": "p:b17 Soundcore P42i pro"
+ },
+ {
+  "id": "s1105",
+  "ja": "ケース込み最大40時間（NC ON）",
+  "ctx": "p:b17 Soundcore P42i pro"
+ },
+ {
+  "id": "s1106",
+  "ja": "LDAC・マルチポイント・ワイヤレス充電対応",
+  "ctx": "p:b17 Soundcore P42i pro"
+ },
+ {
+  "id": "s1107",
+  "ja": "ケースのディスプレイはない",
+  "ctx": "p:b17 Soundcore P42i con"
+ },
+ {
+  "id": "s1108",
+  "ja": "NC ON 本体最大8.5時間／ケース込み最大40時間",
+  "ctx": "p:b17 Soundcore P42i row:再生時間"
+ },
+ {
+  "id": "s1109",
+  "ja": "10分で最大3.5時間",
+  "ctx": "p:b17 Soundcore P42i row:短時間充電"
+ },
+ {
+  "id": "s1110",
+  "ja": "運動向け・IP68のイヤーフック付き（Sport X20）",
+  "ctx": "p:b18 Soundcore Sport X20 short"
+ },
+ {
+  "id": "s1111",
+  "ja": "伸縮・角度調整できるイヤーフックで外れにくい",
+  "ctx": "p:b18 Soundcore Sport X20 pro"
+ },
+ {
+  "id": "s1112",
+  "ja": "防塵防水IP68",
+  "ctx": "p:b18 Soundcore Sport X20 pro"
+ },
+ {
+  "id": "s1113",
+  "ja": "ケース込み最大48時間（NC ON 28時間）",
+  "ctx": "p:b18 Soundcore Sport X20 pro"
+ },
+ {
+  "id": "s1114",
+  "ja": "対応コーデックの記載がスペック欄にない",
+  "ctx": "p:b18 Soundcore Sport X20 con"
+ },
+ {
+  "id": "s1115",
+  "ja": "本体最大12時間／ケース込み最大48時間（NC ON 7／28時間）",
+  "ctx": "p:b18 Soundcore Sport X20 row:再生時間"
+ },
+ {
+  "id": "s1116",
+  "ja": "約5分で最大2時間",
+  "ctx": "p:b18 Soundcore Sport X20 row:短時間充電"
+ },
+ {
+  "id": "s1117",
+  "ja": "ミントグリーン",
+  "ctx": "p:b18 Soundcore Sport X20 variant"
+ },
+ {
+  "id": "s1118",
+  "ja": "いちばん手頃なインナーイヤー型（K20i）",
+  "ctx": "p:b19 Soundcore K20i short"
+ },
+ {
+  "id": "s1119",
+  "ja": "4,990円",
+  "ctx": "p:b19 Soundcore K20i pro"
+ },
+ {
+  "id": "s1120",
+  "ja": "ケース込み最大36時間",
+  "ctx": "p:b19 Soundcore K20i pro"
+ },
+ {
+  "id": "s1121",
+  "ja": "片耳約3.3gと軽い",
+  "ctx": "p:b19 Soundcore K20i pro"
+ },
+ {
+  "id": "s1122",
+  "ja": "ノイズキャンセリングの記載がない",
+  "ctx": "p:b19 Soundcore K20i con"
+ },
+ {
+  "id": "s1123",
+  "ja": "本体最大6時間／ケース込み最大36時間",
+  "ctx": "p:b19 Soundcore K20i row:再生時間"
+ },
+ {
+  "id": "s1124",
+  "ja": "IPX5（本体のみ）",
+  "ctx": "p:b19 Soundcore K20i row:防塵防水"
+ },
+ {
+  "id": "s1125",
+  "ja": "ボタン操作のイヤーカフ型（C50i）",
+  "ctx": "p:b20 Soundcore C50i short"
+ },
+ {
+  "id": "s1126",
+  "ja": "耳をふさがないイヤーカフ型で12,990円",
+  "ctx": "p:b20 Soundcore C50i pro"
+ },
+ {
+  "id": "s1127",
+  "ja": "ボタン操作（誤操作しにくい）",
+  "ctx": "p:b20 Soundcore C50i pro"
+ },
+ {
+  "id": "s1128",
+  "ja": "LDAC対応・IP55",
+  "ctx": "p:b20 Soundcore C50i pro"
+ },
+ {
+  "id": "s1129",
+  "ja": "ケース込み最大28時間",
+  "ctx": "p:b20 Soundcore C50i con"
+ },
+ {
+  "id": "s1130",
+  "ja": "本体最大7時間／ケース込み最大28時間",
+  "ctx": "p:b20 Soundcore C50i row:再生時間"
+ },
+ {
+  "id": "s1131",
+  "ja": "ライトパープル",
+  "ctx": "p:b20 Soundcore C50i variant"
+ },
+ {
+  "id": "s1132",
+  "ja": "24時間・IPX7の定番（SoundCore 2）",
+  "ctx": "p:b21 Anker SoundCore 2【USB Type-C充電】 short"
+ },
+ {
+  "id": "s1133",
+  "ja": "最大24時間・IPX7",
+  "ctx": "p:b21 Anker SoundCore 2【USB Type-C充電】 pro"
+ },
+ {
+  "id": "s1134",
+  "ja": "2台でステレオペアリング可（USB Type-C版同士）",
+  "ctx": "p:b21 Anker SoundCore 2【USB Type-C充電】 pro"
+ },
+ {
+  "id": "s1135",
+  "ja": "5,990円",
+  "ctx": "p:b21 Anker SoundCore 2【USB Type-C充電】 pro"
+ },
+ {
+  "id": "s1136",
+  "ja": "出力12W（Boom 3iの50Wより小さい）",
+  "ctx": "p:b21 Anker SoundCore 2【USB Type-C充電】 con"
+ },
+ {
+  "id": "s1137",
+  "ja": "ペアリングする場合は相手もType-C版か",
+  "ctx": "p:b21 Anker SoundCore 2【USB Type-C充電】 check"
+ },
+ {
+  "id": "s1138",
+  "ja": "最大24時間",
+  "ctx": "p:b21 Anker SoundCore 2【USB Type-C充電】 row:再生時間"
+ },
+ {
+  "id": "s1139",
+  "ja": "2台で可（USB Type-C版同士のみ）",
+  "ctx": "p:b21 Anker SoundCore 2【USB Type-C充電】 row:2台以上で鳴らす"
+ },
+ {
+  "id": "s1140",
+  "ja": "約400g",
+  "ctx": "p:b21 Anker SoundCore 2【USB Type-C充電】 row:重さ"
+ },
+ {
+  "id": "s1141",
+  "ja": "ライトブラウン",
+  "ctx": "p:b21 Anker SoundCore 2【USB Type-C充電】 variant"
+ },
+ {
+  "id": "s1142",
+  "ja": "アイスブルー",
+  "ctx": "p:b21 Anker SoundCore 2【USB Type-C充電】 variant"
+ },
+ {
+  "id": "s1143",
+  "ja": "ライトピンク",
+  "ctx": "p:b21 Anker SoundCore 2【USB Type-C充電】 variant"
+ },
+ {
+  "id": "s1144",
+  "ja": "レッド",
+  "ctx": "p:b21 Anker SoundCore 2【USB Type-C充電】 variant"
+ },
+ {
+  "id": "s1145",
+  "ja": "50Wの大音量・水に浮くIP68（Boom 3i）",
+  "ctx": "p:b22 Soundcore Boom 3i short"
+ },
+ {
+  "id": "s1146",
+  "ja": "50Wでいちばんパワフル",
+  "ctx": "p:b22 Soundcore Boom 3i pro"
+ },
+ {
+  "id": "s1147",
+  "ja": "IP68・耐海水・水に浮く",
+  "ctx": "p:b22 Soundcore Boom 3i pro"
+ },
+ {
+  "id": "s1148",
+  "ja": "再生は最大16時間でいちばん短い",
+  "ctx": "p:b22 Soundcore Boom 3i con"
+ },
+ {
+  "id": "s1149",
+  "ja": "約825g（ストラップ含む）と重い",
+  "ctx": "p:b22 Soundcore Boom 3i con"
+ },
+ {
+  "id": "s1150",
+  "ja": "最大16時間",
+  "ctx": "p:b22 Soundcore Boom 3i row:再生時間"
+ },
+ {
+  "id": "s1151",
+  "ja": "IP68（耐海水・水に浮く）",
+  "ctx": "p:b22 Soundcore Boom 3i row:防水"
+ },
+ {
+  "id": "s1152",
+  "ja": "約825g（ストラップ含む）",
+  "ctx": "p:b22 Soundcore Boom 3i row:重さ"
+ },
+ {
+  "id": "s1153",
+  "ja": "16W・24時間・アプリ対応（Soundcore 3）",
+  "ctx": "p:b23 Soundcore 3 short"
+ },
+ {
+  "id": "s1154",
+  "ja": "PartyCastで複数台接続・アプリ対応",
+  "ctx": "p:b23 Soundcore 3 pro"
+ },
+ {
+  "id": "s1155",
+  "ja": "16W（8W×2）",
+  "ctx": "p:b23 Soundcore 3 pro"
+ },
+ {
+  "id": "s1156",
+  "ja": "約500g",
+  "ctx": "p:b23 Soundcore 3 con"
+ },
+ {
+  "id": "s1157",
+  "ja": "PartyCast対応",
+  "ctx": "p:b23 Soundcore 3 row:2台以上で鳴らす"
+ },
+ {
+  "id": "s1158",
+  "ja": "いちばん軽い265g・IP67（Select 4 Go）",
+  "ctx": "p:b24 Soundcore Select 4 Go short"
+ },
+ {
+  "id": "s1159",
+  "ja": "約265gでいちばん軽い",
+  "ctx": "p:b24 Soundcore Select 4 Go pro"
+ },
+ {
+  "id": "s1160",
+  "ja": "IP67で雨やほこりにも強い",
+  "ctx": "p:b24 Soundcore Select 4 Go pro"
+ },
+ {
+  "id": "s1161",
+  "ja": "3,990円・2台でステレオ",
+  "ctx": "p:b24 Soundcore Select 4 Go pro"
+ },
+ {
+  "id": "s1162",
+  "ja": "出力5Wで大音量向きではない",
+  "ctx": "p:b24 Soundcore Select 4 Go con"
+ },
+ {
+  "id": "s1163",
+  "ja": "旧ロットは現行品と2台ペアリングできない場合がある",
+  "ctx": "p:b24 Soundcore Select 4 Go con"
+ },
+ {
+  "id": "s1164",
+  "ja": "最大20時間",
+  "ctx": "p:b24 Soundcore Select 4 Go row:再生時間"
+ },
+ {
+  "id": "s1165",
+  "ja": "2台で可",
+  "ctx": "p:b24 Soundcore Select 4 Go row:2台以上で鳴らす"
+ },
+ {
+  "id": "s1166",
+  "ja": "ブルー & グリーン",
+  "ctx": "p:b24 Soundcore Select 4 Go variant"
+ },
+ {
+  "id": "s1167",
+  "ja": "ライトグリーン",
+  "ctx": "p:b24 Soundcore Select 4 Go variant"
+ },
+ {
+  "id": "s1168",
+  "ja": "ホワイト＆レッド",
+  "ctx": "p:b24 Soundcore Select 4 Go variant"
+ },
+ {
+  "id": "s1169",
+  "ja": "パープル＆イエロー",
+  "ctx": "p:b24 Soundcore Select 4 Go variant"
+ },
+ {
+  "id": "s1170",
+  "ja": "ベージュ",
+  "ctx": "p:b24 Soundcore Select 4 Go variant"
+ },
+ {
+  "id": "s1171",
+  "ja": "4K・3500ルーメンの最上位（Nebula X1）",
+  "ctx": "p:b25 Nebula X1 short"
+ },
+ {
+  "id": "s1172",
+  "ja": "4K・3500ANSIルーメンで明るいリビングでも大画面",
+  "ctx": "p:b25 Nebula X1 pro"
+ },
+ {
+  "id": "s1173",
+  "ja": "3色レーザー、最大300インチ（約2.0mで100インチ）",
+  "ctx": "p:b25 Nebula X1 pro"
+ },
+ {
+  "id": "s1174",
+  "ja": "電動ジンバル内蔵・Google TV",
+  "ctx": "p:b25 Nebula X1 pro"
+ },
+ {
+  "id": "s1175",
+  "ja": "399,900円（スピーカーセットは449,900円）と高い",
+  "ctx": "p:b25 Nebula X1 con"
+ },
+ {
+  "id": "s1176",
+  "ja": "約6.2kgで持ち出し向きではない",
+  "ctx": "p:b25 Nebula X1 con"
+ },
+ {
+  "id": "s1177",
+  "ja": "4.1.2ch・合計200Wはサテライトスピーカーとのセット時",
+  "ctx": "p:b25 Nebula X1 con"
+ },
+ {
+  "id": "s1178",
+  "ja": "単品かスピーカーセットか",
+  "ctx": "p:b25 Nebula X1 check"
+ },
+ {
+  "id": "s1179",
+  "ja": "設置場所からスクリーンまでの距離",
+  "ctx": "p:b25 Nebula X1 check"
+ },
+ {
+  "id": "s1180",
+  "ja": "3500ANSIルーメン",
+  "ctx": "p:b25 Nebula X1 row:明るさ"
+ },
+ {
+  "id": "s1181",
+  "ja": "3色レーザー（RGB）",
+  "ctx": "p:b25 Nebula X1 row:光源"
+ },
+ {
+  "id": "s1182",
+  "ja": "40〜300インチ（約2.0mで100インチ）",
+  "ctx": "p:b25 Nebula X1 row:画面サイズ"
+ },
+ {
+  "id": "s1183",
+  "ja": "サテライトスピーカー併用で4.1.2ch・合計最大200W",
+  "ctx": "p:b25 Nebula X1 row:音"
+ },
+ {
+  "id": "s1184",
+  "ja": "約6.2kg",
+  "ctx": "p:b25 Nebula X1 row:重さ"
+ },
+ {
+  "id": "s1185",
+  "ja": "電動ジンバル内蔵",
+  "ctx": "p:b25 Nebula X1 row:角度調節"
+ },
+ {
+  "id": "s1186",
+  "ja": "プロジェクター + スピーカーセット",
+  "ctx": "p:b25 Nebula X1 variant"
+ },
+ {
+  "id": "s1187",
+  "ja": "プロジェクター単品",
+  "ctx": "p:b25 Nebula X1 variant"
+ },
+ {
+  "id": "s1188",
+  "ja": "X1／Cosmos 4K SE用ジンバルスタンド",
+  "ctx": "p:b26 Nebula 公式プロジェクタージンバルスタンド (X1 / Cosmos Laser 4K / Cosmos 4K SE用) short"
+ },
+ {
+  "id": "s1189",
+  "ja": "垂直90°・水平360°で天井投影も可",
+  "ctx": "p:b26 Nebula 公式プロジェクタージンバルスタンド (X1 / Cosmos Laser 4K / Cosmos 4K SE用) pro"
+ },
+ {
+  "id": "s1190",
+  "ja": "耐荷重最大7kg",
+  "ctx": "p:b26 Nebula 公式プロジェクタージンバルスタンド (X1 / Cosmos Laser 4K / Cosmos 4K SE用) pro"
+ },
+ {
+  "id": "s1191",
+  "ja": "対応機種はX1／Cosmos Laser 4K／Cosmos 4K SEのみ",
+  "ctx": "p:b26 Nebula 公式プロジェクタージンバルスタンド (X1 / Cosmos Laser 4K / Cosmos 4K SE用) con"
+ },
+ {
+  "id": "s1192",
+  "ja": "お持ちのプロジェクターの機種",
+  "ctx": "p:b26 Nebula 公式プロジェクタージンバルスタンド (X1 / Cosmos Laser 4K / Cosmos 4K SE用) check"
+ },
+ {
+  "id": "s1193",
+  "ja": "垂直90°・水平360°（天井投影可）",
+  "ctx": "p:b26 Nebula 公式プロジェクタージンバルスタンド (X1 / Cosmos Laser 4K / Cosmos 4K SE用) row:角度調節"
+ },
+ {
+  "id": "s1194",
+  "ja": "ジンバル内蔵・着脱スピーカーのフルHD（P1）",
+  "ctx": "p:b27 Soundcore Nebula P1 short"
+ },
+ {
+  "id": "s1195",
+  "ja": "650ANSIルーメンのフルHD",
+  "ctx": "p:b27 Soundcore Nebula P1 pro"
+ },
+ {
+  "id": "s1196",
+  "ja": "内蔵ジンバル（最大130°）で角度調整",
+  "ctx": "p:b27 Soundcore Nebula P1 pro"
+ },
+ {
+  "id": "s1197",
+  "ja": "着脱式デュアルスピーカー（合計20W、最大20時間再生）",
+  "ctx": "p:b27 Soundcore Nebula P1 pro"
+ },
+ {
+  "id": "s1198",
+  "ja": "プロジェクター本体にバッテリーはない（電源が必要）",
+  "ctx": "p:b27 Soundcore Nebula P1 con"
+ },
+ {
+  "id": "s1199",
+  "ja": "使う場所に電源があるか",
+  "ctx": "p:b27 Soundcore Nebula P1 check"
+ },
+ {
+  "id": "s1200",
+  "ja": "フルHD",
+  "ctx": "p:b27 Soundcore Nebula P1 row:解像度"
+ },
+ {
+  "id": "s1201",
+  "ja": "650ANSIルーメン",
+  "ctx": "p:b27 Soundcore Nebula P1 row:明るさ"
+ },
+ {
+  "id": "s1202",
+  "ja": "20〜180インチ",
+  "ctx": "p:b27 Soundcore Nebula P1 row:画面サイズ"
+ },
+ {
+  "id": "s1203",
+  "ja": "プロジェクター本体は非搭載（要電源）",
+  "ctx": "p:b27 Soundcore Nebula P1 row:バッテリー"
+ },
+ {
+  "id": "s1204",
+  "ja": "着脱式デュアルスピーカー 合計20W（最大20時間再生）",
+  "ctx": "p:b27 Soundcore Nebula P1 row:音"
+ },
+ {
+  "id": "s1205",
+  "ja": "約2.4kg",
+  "ctx": "p:b27 Soundcore Nebula P1 row:重さ"
+ },
+ {
+  "id": "s1206",
+  "ja": "内蔵ジンバル 最大130°",
+  "ctx": "p:b27 Soundcore Nebula P1 row:角度調節"
+ },
+ {
+  "id": "s1207",
+  "ja": "4K・Dolby Vision対応（Cosmos 4K SE）",
+  "ctx": "p:b28 Nebula Cosmos 4K SE short"
+ },
+ {
+  "id": "s1208",
+  "ja": "4K（Dolby Vision対応）",
+  "ctx": "p:b28 Nebula Cosmos 4K SE pro"
+ },
+ {
+  "id": "s1209",
+  "ja": "1800ANSIルーメン・レーザー＋LED",
+  "ctx": "p:b28 Nebula Cosmos 4K SE pro"
+ },
+ {
+  "id": "s1210",
+  "ja": "15W×2のスピーカー・Google TV",
+  "ctx": "p:b28 Nebula Cosmos 4K SE pro"
+ },
+ {
+  "id": "s1211",
+  "ja": "明るさはX1（3500）の約半分",
+  "ctx": "p:b28 Nebula Cosmos 4K SE con"
+ },
+ {
+  "id": "s1212",
+  "ja": "約4.5kg",
+  "ctx": "p:b28 Nebula Cosmos 4K SE con"
+ },
+ {
+  "id": "s1213",
+  "ja": "部屋をどれくらい暗くできるか",
+  "ctx": "p:b28 Nebula Cosmos 4K SE check"
+ },
+ {
+  "id": "s1214",
+  "ja": "1800ANSIルーメン",
+  "ctx": "p:b28 Nebula Cosmos 4K SE row:明るさ"
+ },
+ {
+  "id": "s1215",
+  "ja": "レーザー＋LED",
+  "ctx": "p:b28 Nebula Cosmos 4K SE row:光源"
+ },
+ {
+  "id": "s1216",
+  "ja": "20〜200インチ",
+  "ctx": "p:b28 Nebula Cosmos 4K SE row:画面サイズ"
+ },
+ {
+  "id": "s1217",
+  "ja": "スペースグレー",
+  "ctx": "p:b28 Nebula Cosmos 4K SE variant"
+ },
+ {
+  "id": "s1218",
+  "ja": "バッテリー内蔵の缶サイズ・レーザー（Capsule 3 Laser）",
+  "ctx": "p:b29 Nebula Capsule 3 Laser short"
+ },
+ {
+  "id": "s1219",
+  "ja": "バッテリー内蔵で約2.5時間",
+  "ctx": "p:b29 Nebula Capsule 3 Laser pro"
+ },
+ {
+  "id": "s1220",
+  "ja": "約950gで持ち出しやすい",
+  "ctx": "p:b29 Nebula Capsule 3 Laser pro"
+ },
+ {
+  "id": "s1221",
+  "ja": "レーザー光源で300ANSIルーメン（Capsule 3より明るい）",
+  "ctx": "p:b29 Nebula Capsule 3 Laser pro"
+ },
+ {
+  "id": "s1222",
+  "ja": "300ANSIルーメンなので暗い部屋向き",
+  "ctx": "p:b29 Nebula Capsule 3 Laser con"
+ },
+ {
+  "id": "s1223",
+  "ja": "最大120インチ",
+  "ctx": "p:b29 Nebula Capsule 3 Laser con"
+ },
+ {
+  "id": "s1224",
+  "ja": "暗くできる場所で使うか",
+  "ctx": "p:b29 Nebula Capsule 3 Laser check"
+ },
+ {
+  "id": "s1225",
+  "ja": "300ANSIルーメン",
+  "ctx": "p:b29 Nebula Capsule 3 Laser row:明るさ"
+ },
+ {
+  "id": "s1226",
+  "ja": "レーザー",
+  "ctx": "p:b29 Nebula Capsule 3 Laser row:光源"
+ },
+ {
+  "id": "s1227",
+  "ja": "40〜120インチ",
+  "ctx": "p:b29 Nebula Capsule 3 Laser row:画面サイズ"
+ },
+ {
+  "id": "s1228",
+  "ja": "約2.5時間再生",
+  "ctx": "p:b29 Nebula Capsule 3 Laser row:バッテリー"
+ },
+ {
+  "id": "s1229",
+  "ja": "約950g",
+  "ctx": "p:b29 Nebula Capsule 3 Laser row:重さ"
+ },
+ {
+  "id": "s1230",
+  "ja": "Capsule 3 Laser & 公式プロジェクタージンバルスタンド",
+  "ctx": "p:b29 Nebula Capsule 3 Laser variant"
+ },
+ {
+  "id": "s1231",
+  "ja": "バッテリー内蔵でいちばん手頃（Capsule 3）",
+  "ctx": "p:b30 Nebula Capsule 3 short"
+ },
+ {
+  "id": "s1232",
+  "ja": "89,990円でいちばん手頃",
+  "ctx": "p:b30 Nebula Capsule 3 pro"
+ },
+ {
+  "id": "s1233",
+  "ja": "バッテリー内蔵（エコモードで約2.5時間）",
+  "ctx": "p:b30 Nebula Capsule 3 pro"
+ },
+ {
+  "id": "s1234",
+  "ja": "約850gでいちばん軽い",
+  "ctx": "p:b30 Nebula Capsule 3 pro"
+ },
+ {
+  "id": "s1235",
+  "ja": "200ANSIルーメンで6機種の中でいちばん暗い",
+  "ctx": "p:b30 Nebula Capsule 3 con"
+ },
+ {
+  "id": "s1236",
+  "ja": "200ANSIルーメン",
+  "ctx": "p:b30 Nebula Capsule 3 row:明るさ"
+ },
+ {
+  "id": "s1237",
+  "ja": "約2.5時間再生（エコモード）",
+  "ctx": "p:b30 Nebula Capsule 3 row:バッテリー"
+ },
+ {
+  "id": "s1238",
+  "ja": "約850g",
+  "ctx": "p:b30 Nebula Capsule 3 row:重さ"
+ },
+ {
+  "id": "s1239",
+  "ja": "Capsule 3 & 公式プロジェクタージンバルスタンド",
+  "ctx": "p:b30 Nebula Capsule 3 variant"
+ },
+ {
+  "id": "s1240",
+  "ja": "Capsuleシリーズ用ジンバルスタンド",
+  "ctx": "p:b31 Nebula 公式プロジェクタージンバルスタンド (Capsuleシリーズ用) short"
+ },
+ {
+  "id": "s1241",
+  "ja": "水平360°・天井投影も可",
+  "ctx": "p:b31 Nebula 公式プロジェクタージンバルスタンド (Capsuleシリーズ用) pro"
+ },
+ {
+  "id": "s1242",
+  "ja": "Capsule 3 Laser／Capsule 3ほかCapsuleシリーズに対応",
+  "ctx": "p:b31 Nebula 公式プロジェクタージンバルスタンド (Capsuleシリーズ用) pro"
+ },
+ {
+  "id": "s1243",
+  "ja": "対応はCapsuleシリーズのみ",
+  "ctx": "p:b31 Nebula 公式プロジェクタージンバルスタンド (Capsuleシリーズ用) con"
+ },
+ {
+  "id": "s1244",
+  "ja": "水平360°・天井投影可",
+  "ctx": "p:b31 Nebula 公式プロジェクタージンバルスタンド (Capsuleシリーズ用) row:角度調節"
+ },
+ {
+  "id": "s1245",
+  "ja": "キャンプ向け大容量バッテリー・40W（Mars 3）",
+  "ctx": "p:b32 Nebula Mars 3 short"
+ },
+ {
+  "id": "s1246",
+  "ja": "バッテリーで最大5時間（エコモード）",
+  "ctx": "p:b32 Nebula Mars 3 pro"
+ },
+ {
+  "id": "s1247",
+  "ja": "1000ANSIルーメン・最大200インチ",
+  "ctx": "p:b32 Nebula Mars 3 pro"
+ },
+ {
+  "id": "s1248",
+  "ja": "40Wスピーカー・IPX3",
+  "ctx": "p:b32 Nebula Mars 3 pro"
+ },
+ {
+  "id": "s1249",
+  "ja": "OSはAndroid TV 11.0（ほかはGoogle TV）",
+  "ctx": "p:b32 Nebula Mars 3 con"
+ },
+ {
+  "id": "s1250",
+  "ja": "1000ANSIルーメン",
+  "ctx": "p:b32 Nebula Mars 3 row:明るさ"
+ },
+ {
+  "id": "s1251",
+  "ja": "最大200インチ",
+  "ctx": "p:b32 Nebula Mars 3 row:画面サイズ"
+ },
+ {
+  "id": "s1252",
+  "ja": "最大5時間（エコモード）",
+  "ctx": "p:b32 Nebula Mars 3 row:バッテリー"
+ },
+ {
+  "id": "s1253",
+  "ja": "予約販売",
+  "ctx": "p:b33 Anker Solix C2000 Gen 2 Portable Power Station tag"
+ },
+ {
+  "id": "s1254",
+  "ja": "2048Wh・拡張できる大容量（Solix C2000 Gen 2）",
+  "ctx": "p:b33 Anker Solix C2000 Gen 2 Portable Power Station short"
+ },
+ {
+  "id": "s1255",
+  "ja": "2048Wh・定格2000W",
+  "ctx": "p:b33 Anker Solix C2000 Gen 2 Portable Power Station pro"
+ },
+ {
+  "id": "s1256",
+  "ja": "拡張バッテリーで最大5120Whまで増やせる",
+  "ctx": "p:b33 Anker Solix C2000 Gen 2 Portable Power Station pro"
+ },
+ {
+  "id": "s1257",
+  "ja": "停電時の自動切替・リン酸鉄（4000回以上・10年以上）",
+  "ctx": "p:b33 Anker Solix C2000 Gen 2 Portable Power Station pro"
+ },
+ {
+  "id": "s1258",
+  "ja": "約18.9kgと重い",
+  "ctx": "p:b33 Anker Solix C2000 Gen 2 Portable Power Station con"
+ },
+ {
+  "id": "s1259",
+  "ja": "229,900円",
+  "ctx": "p:b33 Anker Solix C2000 Gen 2 Portable Power Station con"
+ },
+ {
+  "id": "s1260",
+  "ja": "使いたい家電の消費電力（W）",
+  "ctx": "p:b33 Anker Solix C2000 Gen 2 Portable Power Station check"
+ },
+ {
+  "id": "s1261",
+  "ja": "定格2000W／瞬間最大3300W",
+  "ctx": "p:b33 Anker Solix C2000 Gen 2 Portable Power Station row:AC出力"
+ },
+ {
+  "id": "s1262",
+  "ja": "99分（ACコンセント）",
+  "ctx": "p:b33 Anker Solix C2000 Gen 2 Portable Power Station row:最短充電時間"
+ },
+ {
+  "id": "s1263",
+  "ja": "9ポート（AC4・USB-C3・USB-A1・シガー1）",
+  "ctx": "p:b33 Anker Solix C2000 Gen 2 Portable Power Station row:出力ポート"
+ },
+ {
+  "id": "s1264",
+  "ja": "対応（最大5120Wh）",
+  "ctx": "p:b33 Anker Solix C2000 Gen 2 Portable Power Station row:拡張バッテリー"
+ },
+ {
+  "id": "s1265",
+  "ja": "リン酸鉄リチウムイオン（4000回以上・10年以上）",
+  "ctx": "p:b33 Anker Solix C2000 Gen 2 Portable Power Station row:電池"
+ },
+ {
+  "id": "s1266",
+  "ja": "約18.9kg",
+  "ctx": "p:b33 Anker Solix C2000 Gen 2 Portable Power Station row:重さ"
+ },
+ {
+  "id": "s1267",
+  "ja": "1024Wh・11.3kgの持ち運び向き（Solix C1000 Gen 2）",
+  "ctx": "p:b34 Anker Solix C1000 Gen 2 Portable Power Station short"
+ },
+ {
+  "id": "s1268",
+  "ja": "約11.3kgでC2000 Gen 2より7.6kg軽い",
+  "ctx": "p:b34 Anker Solix C1000 Gen 2 Portable Power Station pro"
+ },
+ {
+  "id": "s1269",
+  "ja": "定格1550W・10ポート",
+  "ctx": "p:b34 Anker Solix C1000 Gen 2 Portable Power Station pro"
+ },
+ {
+  "id": "s1270",
+  "ja": "最短54分で充電（アプリの超急速充電モード時。通常約60分）",
+  "ctx": "p:b34 Anker Solix C1000 Gen 2 Portable Power Station pro"
+ },
+ {
+  "id": "s1271",
+  "ja": "拡張バッテリーには非対応",
+  "ctx": "p:b34 Anker Solix C1000 Gen 2 Portable Power Station con"
+ },
+ {
+  "id": "s1272",
+  "ja": "容量1024WhはC2000 Gen 2の半分",
+  "ctx": "p:b34 Anker Solix C1000 Gen 2 Portable Power Station con"
+ },
+ {
+  "id": "s1273",
+  "ja": "定格1550W／瞬間最大2300W",
+  "ctx": "p:b34 Anker Solix C1000 Gen 2 Portable Power Station row:AC出力"
+ },
+ {
+  "id": "s1274",
+  "ja": "54分（アプリで超急速充電モード時。通常約60分）",
+  "ctx": "p:b34 Anker Solix C1000 Gen 2 Portable Power Station row:最短充電時間"
+ },
+ {
+  "id": "s1275",
+  "ja": "10ポート（AC5・USB-C3・USB-A1・シガー1）",
+  "ctx": "p:b34 Anker Solix C1000 Gen 2 Portable Power Station row:出力ポート"
+ },
+ {
+  "id": "s1276",
+  "ja": "対応（約0.01秒）",
+  "ctx": "p:b34 Anker Solix C1000 Gen 2 Portable Power Station row:停電時自動切替"
+ },
+ {
+  "id": "s1277",
+  "ja": "リン酸鉄リチウムイオン（4000回以上・10年）",
+  "ctx": "p:b34 Anker Solix C1000 Gen 2 Portable Power Station row:電池"
+ },
+ {
+  "id": "s1278",
+  "ja": "約11.3kg",
+  "ctx": "p:b34 Anker Solix C1000 Gen 2 Portable Power Station row:重さ"
+ },
+ {
+  "id": "s1279",
+  "ja": "段差42mm・モップ28mm持ち上げの最上位（Omni S2）",
+  "ctx": "p:b35 Eufy Robot Vacuum Omni S2 short"
+ },
+ {
+  "id": "s1280",
+  "ja": "段差乗り越え約42mm、モップリフト約28mmでラグにも強い",
+  "ctx": "p:b35 Eufy Robot Vacuum Omni S2 pro"
+ },
+ {
+  "id": "s1281",
+  "ja": "温水洗浄・温風乾燥・洗剤自動投入・オゾン水除菌",
+  "ctx": "p:b35 Eufy Robot Vacuum Omni S2 pro"
+ },
+ {
+  "id": "s1282",
+  "ja": "3D MatrixEye 2.0で障害物回避",
+  "ctx": "p:b35 Eufy Robot Vacuum Omni S2 pro"
+ },
+ {
+  "id": "s1283",
+  "ja": "249,900円と最も高い",
+  "ctx": "p:b35 Eufy Robot Vacuum Omni S2 con"
+ },
+ {
+  "id": "s1284",
+  "ja": "吸引力30000PaはE35／C30 Edge（35000Pa）より低い",
+  "ctx": "p:b35 Eufy Robot Vacuum Omni S2 con"
+ },
+ {
+  "id": "s1285",
+  "ja": "段差・ラグの高さ",
+  "ctx": "p:b35 Eufy Robot Vacuum Omni S2 check"
+ },
+ {
+  "id": "s1286",
+  "ja": "30000Pa（サイクロン）",
+  "ctx": "p:b35 Eufy Robot Vacuum Omni S2 row:吸引力"
+ },
+ {
+  "id": "s1287",
+  "ja": "伸縮加圧式ローラーモップ（約1.5kg）",
+  "ctx": "p:b35 Eufy Robot Vacuum Omni S2 row:水拭き"
+ },
+ {
+  "id": "s1288",
+  "ja": "約28mm",
+  "ctx": "p:b35 Eufy Robot Vacuum Omni S2 row:モップリフト"
+ },
+ {
+  "id": "s1289",
+  "ja": "約42mm",
+  "ctx": "p:b35 Eufy Robot Vacuum Omni S2 row:段差乗り越え"
+ },
+ {
+  "id": "s1290",
+  "ja": "温水洗浄・温風乾燥",
+  "ctx": "p:b35 Eufy Robot Vacuum Omni S2 row:モップ洗浄・乾燥"
+ },
+ {
+  "id": "s1291",
+  "ja": "自動投入",
+  "ctx": "p:b35 Eufy Robot Vacuum Omni S2 row:洗剤"
+ },
+ {
+  "id": "s1292",
+  "ja": "オゾン水",
+  "ctx": "p:b35 Eufy Robot Vacuum Omni S2 row:除菌"
+ },
+ {
+  "id": "s1293",
+  "ja": "最大260分",
+  "ctx": "p:b35 Eufy Robot Vacuum Omni S2 row:掃除時間"
+ },
+ {
+  "id": "s1294",
+  "ja": "床の除菌もできる35000Pa（Omni E35）",
+  "ctx": "p:b36 Anker Eufy Robot Vacuum Omni E35 short"
+ },
+ {
+  "id": "s1295",
+  "ja": "床面除菌率99%以上・アレルゲン90%以上除去（試験条件あり）",
+  "ctx": "p:b36 Anker Eufy Robot Vacuum Omni E35 pro"
+ },
+ {
+  "id": "s1296",
+  "ja": "吸引力35000Pa",
+  "ctx": "p:b36 Anker Eufy Robot Vacuum Omni E35 pro"
+ },
+ {
+  "id": "s1297",
+  "ja": "温水洗浄・温風乾燥・洗剤自動投入",
+  "ctx": "p:b36 Anker Eufy Robot Vacuum Omni E35 pro"
+ },
+ {
+  "id": "s1298",
+  "ja": "モップリフトは約11mm（S2は約28mm）",
+  "ctx": "p:b36 Anker Eufy Robot Vacuum Omni E35 con"
+ },
+ {
+  "id": "s1299",
+  "ja": "掃除時間は最大180分",
+  "ctx": "p:b36 Anker Eufy Robot Vacuum Omni E35 con"
+ },
+ {
+  "id": "s1300",
+  "ja": "ラグの有無",
+  "ctx": "p:b36 Anker Eufy Robot Vacuum Omni E35 check"
+ },
+ {
+  "id": "s1301",
+  "ja": "35000Pa（サイクロン）",
+  "ctx": "p:b36 Anker Eufy Robot Vacuum Omni E35 row:吸引力"
+ },
+ {
+  "id": "s1302",
+  "ja": "伸縮加圧式ローラーモップ（約1.6kg）",
+  "ctx": "p:b36 Anker Eufy Robot Vacuum Omni E35 row:水拭き"
+ },
+ {
+  "id": "s1303",
+  "ja": "約11mm",
+  "ctx": "p:b36 Anker Eufy Robot Vacuum Omni E35 row:モップリフト"
+ },
+ {
+  "id": "s1304",
+  "ja": "約30mm",
+  "ctx": "p:b36 Anker Eufy Robot Vacuum Omni E35 row:段差乗り越え"
+ },
+ {
+  "id": "s1305",
+  "ja": "最大180分",
+  "ctx": "p:b36 Anker Eufy Robot Vacuum Omni E35 row:掃除時間"
+ },
+ {
+  "id": "s1306",
+  "ja": "35000Pa・回転モップの中位（Omni C30 Edge）",
+  "ctx": "p:b37 Anker Eufy Robot Vacuum Omni C30 Edge short"
+ },
+ {
+  "id": "s1307",
+  "ja": "伸縮加圧式デュアル回転モップ・温風乾燥",
+  "ctx": "p:b37 Anker Eufy Robot Vacuum Omni C30 Edge pro"
+ },
+ {
+  "id": "s1308",
+  "ja": "最大240分",
+  "ctx": "p:b37 Anker Eufy Robot Vacuum Omni C30 Edge pro"
+ },
+ {
+  "id": "s1309",
+  "ja": "洗剤は手動、温水洗浄はない",
+  "ctx": "p:b37 Anker Eufy Robot Vacuum Omni C30 Edge con"
+ },
+ {
+  "id": "s1310",
+  "ja": "段差は約20mmまで",
+  "ctx": "p:b37 Anker Eufy Robot Vacuum Omni C30 Edge con"
+ },
+ {
+  "id": "s1311",
+  "ja": "段差の高さ",
+  "ctx": "p:b37 Anker Eufy Robot Vacuum Omni C30 Edge check"
+ },
+ {
+  "id": "s1312",
+  "ja": "伸縮加圧式デュアル回転モップ（約1.0kg）",
+  "ctx": "p:b37 Anker Eufy Robot Vacuum Omni C30 Edge row:水拭き"
+ },
+ {
+  "id": "s1313",
+  "ja": "約12mm",
+  "ctx": "p:b37 Anker Eufy Robot Vacuum Omni C30 Edge row:モップリフト"
+ },
+ {
+  "id": "s1314",
+  "ja": "約20mm",
+  "ctx": "p:b37 Anker Eufy Robot Vacuum Omni C30 Edge row:段差乗り越え"
+ },
+ {
+  "id": "s1315",
+  "ja": "温風乾燥",
+  "ctx": "p:b37 Anker Eufy Robot Vacuum Omni C30 Edge row:モップ洗浄・乾燥"
+ },
+ {
+  "id": "s1316",
+  "ja": "手動",
+  "ctx": "p:b37 Anker Eufy Robot Vacuum Omni C30 Edge row:洗剤"
+ },
+ {
+  "id": "s1317",
+  "ja": "10万円以下で水拭きまで（Omni C28）",
+  "ctx": "p:b38 Eufy Robot Vacuum Omni C28 short"
+ },
+ {
+  "id": "s1318",
+  "ja": "99,990円で水拭き（走行中にモップ洗浄）",
+  "ctx": "p:b38 Eufy Robot Vacuum Omni C28 pro"
+ },
+ {
+  "id": "s1319",
+  "ja": "温風乾燥（約50℃）",
+  "ctx": "p:b38 Eufy Robot Vacuum Omni C28 pro"
+ },
+ {
+  "id": "s1320",
+  "ja": "約250分",
+  "ctx": "p:b38 Eufy Robot Vacuum Omni C28 pro"
+ },
+ {
+  "id": "s1321",
+  "ja": "吸引力15000PaはC30 Edge（35000Pa）の半分以下",
+  "ctx": "p:b38 Eufy Robot Vacuum Omni C28 con"
+ },
+ {
+  "id": "s1322",
+  "ja": "洗剤は手動・段差は約20mmまで",
+  "ctx": "p:b38 Eufy Robot Vacuum Omni C28 con"
+ },
+ {
+  "id": "s1323",
+  "ja": "加圧式ローラーモップ（約1.0kg、走行中にモップ洗浄）",
+  "ctx": "p:b38 Eufy Robot Vacuum Omni C28 row:水拭き"
+ },
+ {
+  "id": "s1324",
+  "ja": "約10.8mm",
+  "ctx": "p:b38 Eufy Robot Vacuum Omni C28 row:モップリフト"
+ },
+ {
+  "id": "s1325",
+  "ja": "水拭きなし・自動ゴミ収集の小型（Auto-Empty C10）",
+  "ctx": "p:b39 Eufy Robot Vacuum Auto-Empty C10 short"
+ },
+ {
+  "id": "s1326",
+  "ja": "自動ゴミ収集で29,990円",
+  "ctx": "p:b39 Eufy Robot Vacuum Auto-Empty C10 pro"
+ },
+ {
+  "id": "s1327",
+  "ja": "本体の高さ約7.2cm",
+  "ctx": "p:b39 Eufy Robot Vacuum Auto-Empty C10 pro"
+ },
+ {
+  "id": "s1328",
+  "ja": "水拭きはない",
+  "ctx": "p:b39 Eufy Robot Vacuum Auto-Empty C10 con"
+ },
+ {
+  "id": "s1329",
+  "ja": "吸引力4000Pa・段差約17mmまで",
+  "ctx": "p:b39 Eufy Robot Vacuum Auto-Empty C10 con"
+ },
+ {
+  "id": "s1330",
+  "ja": "水拭きが必要になりそうか",
+  "ctx": "p:b39 Eufy Robot Vacuum Auto-Empty C10 check"
+ },
+ {
+  "id": "s1331",
+  "ja": "なし",
+  "ctx": "p:b39 Eufy Robot Vacuum Auto-Empty C10 row:水拭き"
+ },
+ {
+  "id": "s1332",
+  "ja": "約17mm",
+  "ctx": "p:b39 Eufy Robot Vacuum Auto-Empty C10 row:段差乗り越え"
+ },
+ {
+  "id": "s1333",
+  "ja": "最大120分",
+  "ctx": "p:b39 Eufy Robot Vacuum Auto-Empty C10 row:掃除時間"
+ },
+ {
+  "id": "s1334",
+  "ja": "心拍数も測れる16項目の体重計（Smart Scale P3）",
+  "ctx": "p:b40 Eufy Smart Scale P3 short"
+ },
+ {
+  "id": "s1335",
+  "ja": "心拍数を含む16項目を測定",
+  "ctx": "p:b40 Eufy Smart Scale P3 pro"
+ },
+ {
+  "id": "s1336",
+  "ja": "3.5インチのカラーディスプレイ",
+  "ctx": "p:b40 Eufy Smart Scale P3 pro"
+ },
+ {
+  "id": "s1337",
+  "ja": "登録人数の制限なし・Wi-Fi／Bluetooth",
+  "ctx": "p:b40 Eufy Smart Scale P3 pro"
+ },
+ {
+  "id": "s1338",
+  "ja": "電源は単4形乾電池×4",
+  "ctx": "p:b40 Eufy Smart Scale P3 con"
+ },
+ {
+  "id": "s1339",
+  "ja": "16項目（心拍数含む）",
+  "ctx": "p:b40 Eufy Smart Scale P3 row:主な機能"
+ },
+ {
+  "id": "s1340",
+  "ja": "単4形乾電池×4",
+  "ctx": "p:b40 Eufy Smart Scale P3 row:電源・保存"
+ },
+ {
+  "id": "s1341",
+  "ja": "本体＋インク＋クリーニングのベーシックセット（E1）",
+  "ctx": "p:b41 EufyMake UV Printer E1 ベーシックセット short"
+ },
+ {
+  "id": "s1342",
+  "ja": "プラスチック・紙・皮革・木材・アクリル・金属などに印刷",
+  "ctx": "p:b41 EufyMake UV Printer E1 ベーシックセット pro"
+ },
+ {
+  "id": "s1343",
+  "ja": "最大約420×330mm・最大1440dpi・最大5mmの3Dテクスチャ",
+  "ctx": "p:b41 EufyMake UV Printer E1 ベーシックセット pro"
+ },
+ {
+  "id": "s1344",
+  "ja": "本体＋UVインクセット＋クリーニングカートリッジ",
+  "ctx": "p:b41 EufyMake UV Printer E1 ベーシックセット pro"
+ },
+ {
+  "id": "s1345",
+  "ja": "379,800円",
+  "ctx": "p:b41 EufyMake UV Printer E1 ベーシックセット con"
+ },
+ {
+  "id": "s1346",
+  "ja": "約20kg・専用インクのみ",
+  "ctx": "p:b41 EufyMake UV Printer E1 ベーシックセット con"
+ },
+ {
+  "id": "s1347",
+  "ja": "プリントヘッドの保証は3ヶ月",
+  "ctx": "p:b41 EufyMake UV Printer E1 ベーシックセット con"
+ },
+ {
+  "id": "s1348",
+  "ja": "置き場所（約20kg）",
+  "ctx": "p:b41 EufyMake UV Printer E1 ベーシックセット check"
+ },
+ {
+  "id": "s1349",
+  "ja": "印刷したい素材",
+  "ctx": "p:b41 EufyMake UV Printer E1 ベーシックセット check"
+ },
+ {
+  "id": "s1350",
+  "ja": "プラスチック・紙・皮革・木材・アクリル・金属など",
+  "ctx": "p:b41 EufyMake UV Printer E1 ベーシックセット row:用途・内容"
+ },
+ {
+  "id": "s1351",
+  "ja": "約420×330mm",
+  "ctx": "p:b41 EufyMake UV Printer E1 ベーシックセット row:最大プリントサイズ"
+ },
+ {
+  "id": "s1352",
+  "ja": "CMYK＋ホワイト＋グロス（専用インクのみ）",
+  "ctx": "p:b41 EufyMake UV Printer E1 ベーシックセット row:インク"
+ },
+ {
+  "id": "s1353",
+  "ja": "12ヶ月（プリントヘッドは3ヶ月）",
+  "ctx": "p:b41 EufyMake UV Printer E1 ベーシックセット row:保証"
+ },
+ {
+  "id": "s1354",
+  "ja": "約20kg",
+  "ctx": "p:b41 EufyMake UV Printer E1 ベーシックセット row:重さ"
+ },
+ {
+  "id": "s1355",
+  "ja": "UVインク6色＋クリーニングのセット",
+  "ctx": "p:b42 EufyMake UVインク・クリーニングカートリッジセット (CMYKWG各色1本) short"
+ },
+ {
+  "id": "s1356",
+  "ja": "C/M/Y/K/ホワイト/グロス各1本＋クリーニングカートリッジ1本",
+  "ctx": "p:b42 EufyMake UVインク・クリーニングカートリッジセット (CMYKWG各色1本) pro"
+ },
+ {
+  "id": "s1357",
+  "ja": "E1専用（専用インクのみ使える）",
+  "ctx": "p:b42 EufyMake UVインク・クリーニングカートリッジセット (CMYKWG各色1本) con"
+ },
+ {
+  "id": "s1358",
+  "ja": "UVインク6色（C/M/Y/K/ホワイト/グロス）各1本＋クリーニングカートリッジ1本",
+  "ctx": "p:b42 EufyMake UVインク・クリーニングカートリッジセット (CMYKWG各色1本) row:用途・内容"
+ },
+ {
+  "id": "s1359",
+  "ja": "UVインク・クリーニングカートリッジセット (CMYKWG各色1本)",
+  "ctx": "p:b42 EufyMake UVインク・クリーニングカートリッジセット (CMYKWG各色1本) variant"
+ },
+ {
+  "id": "s1360",
+  "ja": "シール加工用ラミネーター",
+  "ctx": "p:b43 EufyMake ラミネーター short"
+ },
+ {
+  "id": "s1361",
+  "ja": "A3サイズまでのシール加工",
+  "ctx": "p:b43 EufyMake ラミネーター pro"
+ },
+ {
+  "id": "s1362",
+  "ja": "49,990円",
+  "ctx": "p:b43 EufyMake ラミネーター con"
+ },
+ {
+  "id": "s1363",
+  "ja": "シール加工用のアクセサリー（単体で印刷する機械ではない）",
+  "ctx": "p:b43 EufyMake ラミネーター con"
+ },
+ {
+  "id": "s1364",
+  "ja": "A3サイズまでのシール加工用アクセサリー",
+  "ctx": "p:b43 EufyMake ラミネーター row:用途・内容"
+ },
+ {
+  "id": "s1365",
+  "ja": "12ヶ月",
+  "ctx": "p:b43 EufyMake ラミネーター row:保証"
+ },
+ {
+  "id": "s1366",
+  "ja": "EufyMake ラミネートマシン",
+  "ctx": "p:b43 EufyMake ラミネーター variant"
+ },
+ {
+  "id": "s1367",
+  "ja": "マグカップなど曲面用ロータリーアタッチメント",
+  "ctx": "p:b44 EufyMake ロータリーアタッチメント short"
+ },
+ {
+  "id": "s1368",
+  "ja": "マグカップ等の曲面にプリント",
+  "ctx": "p:b44 EufyMake ロータリーアタッチメント pro"
+ },
+ {
+  "id": "s1369",
+  "ja": "マグカップ等の曲面プリント用",
+  "ctx": "p:b44 EufyMake ロータリーアタッチメント row:用途・内容"
+ },
+ {
+  "id": "s1370",
+  "ja": "EufyMake ロータリーアタッチメント",
+  "ctx": "p:b44 EufyMake ロータリーアタッチメント variant"
+ },
+ {
+  "id": "s1371",
+  "ja": "A3を超える大型シール用フィルムアタッチメント",
+  "ctx": "p:b45 EufyMake フィルムアタッチメント short"
+ },
+ {
+  "id": "s1372",
+  "ja": "A3サイズを超える大型シールのプリント",
+  "ctx": "p:b45 EufyMake フィルムアタッチメント pro"
+ },
+ {
+  "id": "s1373",
+  "ja": "69,990円",
+  "ctx": "p:b45 EufyMake フィルムアタッチメント con"
+ },
+ {
+  "id": "s1374",
+  "ja": "A3サイズを超える大型シールのプリント用",
+  "ctx": "p:b45 EufyMake フィルムアタッチメント row:用途・内容"
+ },
+ {
+  "id": "s1375",
+  "ja": "EufyMake フィルムアタッチメント",
+  "ctx": "p:b45 EufyMake フィルムアタッチメント variant"
+ },
+ {
+  "id": "s1376",
+  "ja": "屋外4K・電池約365日の2台セット（HomeBase付）",
+  "ctx": "p:b46 Eufy eufyCam S330 2-Cam Kit short"
+ },
+ {
+  "id": "s1377",
+  "ja": "カメラ2台＋HomeBase S380のセット（月額不要で保存）",
+  "ctx": "p:b46 Eufy eufyCam S330 2-Cam Kit pro"
+ },
+ {
+  "id": "s1378",
+  "ja": "最大4K・カラーナイトビジョン・ソーラー搭載",
+  "ctx": "p:b46 Eufy eufyCam S330 2-Cam Kit pro"
+ },
+ {
+  "id": "s1379",
+  "ja": "バッテリー約365日・IP67",
+  "ctx": "p:b46 Eufy eufyCam S330 2-Cam Kit pro"
+ },
+ {
+  "id": "s1380",
+  "ja": "固定式（首振りなし）",
+  "ctx": "p:b46 Eufy eufyCam S330 2-Cam Kit con"
+ },
+ {
+  "id": "s1381",
+  "ja": "設置場所（屋外の壁・軒下）",
+  "ctx": "p:b46 Eufy eufyCam S330 2-Cam Kit check"
+ },
+ {
+  "id": "s1382",
+  "ja": "屋外（固定式）",
+  "ctx": "p:b46 Eufy eufyCam S330 2-Cam Kit row:設置"
+ },
+ {
+  "id": "s1383",
+  "ja": "最大4K",
+  "ctx": "p:b46 Eufy eufyCam S330 2-Cam Kit row:解像度"
+ },
+ {
+  "id": "s1384",
+  "ja": "カラー",
+  "ctx": "p:b46 Eufy eufyCam S330 2-Cam Kit row:ナイトビジョン"
+ },
+ {
+  "id": "s1385",
+  "ja": "約365日",
+  "ctx": "p:b46 Eufy eufyCam S330 2-Cam Kit row:電源・電池"
+ },
+ {
+  "id": "s1386",
+  "ja": "搭載",
+  "ctx": "p:b46 Eufy eufyCam S330 2-Cam Kit row:ソーラー"
+ },
+ {
+  "id": "s1387",
+  "ja": "付属HomeBase S380の内蔵16GB（HDD追加で最大16TB）",
+  "ctx": "p:b46 Eufy eufyCam S330 2-Cam Kit row:記録"
+ },
+ {
+  "id": "s1388",
+  "ja": "屋外・首振り＋自動追尾のデュアルレンズ（S340）",
+  "ctx": "p:b47 Eufy SoloCam S340 short"
+ },
+ {
+  "id": "s1389",
+  "ja": "広角3K＋望遠2Kのデュアルレンズ",
+  "ctx": "p:b47 Eufy SoloCam S340 pro"
+ },
+ {
+  "id": "s1390",
+  "ja": "水平360°の首振り・自動追尾",
+  "ctx": "p:b47 Eufy SoloCam S340 pro"
+ },
+ {
+  "id": "s1391",
+  "ja": "ソーラー搭載（分離設置可）・カラーナイトビジョン",
+  "ctx": "p:b47 Eufy SoloCam S340 pro"
+ },
+ {
+  "id": "s1392",
+  "ja": "本体の防塵防水はIP55（S330・C210のIP67より低い）",
+  "ctx": "p:b47 Eufy SoloCam S340 con"
+ },
+ {
+  "id": "s1393",
+  "ja": "バッテリー約90日",
+  "ctx": "p:b47 Eufy SoloCam S340 con"
+ },
+ {
+  "id": "s1394",
+  "ja": "屋外",
+  "ctx": "p:b47 Eufy SoloCam S340 row:設置"
+ },
+ {
+  "id": "s1395",
+  "ja": "広角3K＋望遠2K（デュアルレンズ）",
+  "ctx": "p:b47 Eufy SoloCam S340 row:解像度"
+ },
+ {
+  "id": "s1396",
+  "ja": "水平360°／垂直70°・自動追尾",
+  "ctx": "p:b47 Eufy SoloCam S340 row:首振り"
+ },
+ {
+  "id": "s1397",
+  "ja": "約90日",
+  "ctx": "p:b47 Eufy SoloCam S340 row:電源・電池"
+ },
+ {
+  "id": "s1398",
+  "ja": "搭載（分離設置可）",
+  "ctx": "p:b47 Eufy SoloCam S340 row:ソーラー"
+ },
+ {
+  "id": "s1399",
+  "ja": "IP55（ソーラーパネル・レンズ部の一部のみIP65相当）",
+  "ctx": "p:b47 Eufy SoloCam S340 row:防水"
+ },
+ {
+  "id": "s1400",
+  "ja": "本体内蔵8GB",
+  "ctx": "p:b47 Eufy SoloCam S340 row:記録"
+ },
+ {
+  "id": "s1401",
+  "ja": "屋外のライト一体型・ソーラー2K（S120）",
+  "ctx": "p:b48 Eufy Solar Wall Light Cam S120 short"
+ },
+ {
+  "id": "s1402",
+  "ja": "センサーライト一体型（最大300ルーメン）",
+  "ctx": "p:b48 Eufy Solar Wall Light Cam S120 pro"
+ },
+ {
+  "id": "s1403",
+  "ja": "ソーラー搭載・カラーナイトビジョン",
+  "ctx": "p:b48 Eufy Solar Wall Light Cam S120 pro"
+ },
+ {
+  "id": "s1404",
+  "ja": "14,990円",
+  "ctx": "p:b48 Eufy Solar Wall Light Cam S120 pro"
+ },
+ {
+  "id": "s1405",
+  "ja": "最大2K（S4は4K）",
+  "ctx": "p:b48 Eufy Solar Wall Light Cam S120 con"
+ },
+ {
+  "id": "s1406",
+  "ja": "固定式・バッテリー約60日",
+  "ctx": "p:b48 Eufy Solar Wall Light Cam S120 con"
+ },
+ {
+  "id": "s1407",
+  "ja": "屋外（固定式・センサーライト一体型）",
+  "ctx": "p:b48 Eufy Solar Wall Light Cam S120 row:設置"
+ },
+ {
+  "id": "s1408",
+  "ja": "最大2K",
+  "ctx": "p:b48 Eufy Solar Wall Light Cam S120 row:解像度"
+ },
+ {
+  "id": "s1409",
+  "ja": "約60日",
+  "ctx": "p:b48 Eufy Solar Wall Light Cam S120 row:電源・電池"
+ },
+ {
+  "id": "s1410",
+  "ja": "屋外用でいちばん手頃な2K（C210）",
+  "ctx": "p:b49 Eufy Security SoloCam C210 short"
+ },
+ {
+  "id": "s1411",
+  "ja": "屋外用で9,990円",
+  "ctx": "p:b49 Eufy Security SoloCam C210 pro"
+ },
+ {
+  "id": "s1412",
+  "ja": "IP67・本体8GB内蔵",
+  "ctx": "p:b49 Eufy Security SoloCam C210 pro"
+ },
+ {
+  "id": "s1413",
+  "ja": "画角135°",
+  "ctx": "p:b49 Eufy Security SoloCam C210 pro"
+ },
+ {
+  "id": "s1414",
+  "ja": "ナイトビジョンはモノクロ",
+  "ctx": "p:b49 Eufy Security SoloCam C210 con"
+ },
+ {
+  "id": "s1415",
+  "ja": "ソーラーなし・microSD非対応",
+  "ctx": "p:b49 Eufy Security SoloCam C210 con"
+ },
+ {
+  "id": "s1416",
+  "ja": "モノクロ",
+  "ctx": "p:b49 Eufy Security SoloCam C210 row:ナイトビジョン"
+ },
+ {
+  "id": "s1417",
+  "ja": "約90日（最大3ヶ月）",
+  "ctx": "p:b49 Eufy Security SoloCam C210 row:電源・電池"
+ },
+ {
+  "id": "s1418",
+  "ja": "本体内蔵8GB（microSD非対応）",
+  "ctx": "p:b49 Eufy Security SoloCam C210 row:記録"
+ },
+ {
+  "id": "s1419",
+  "ja": "屋内・4K＋望遠2Kで自動追尾（S350）",
+  "ctx": "p:b50 Eufy Security Indoor Cam S350 short"
+ },
+ {
+  "id": "s1420",
+  "ja": "広角4K＋望遠2K（最大8倍ズーム）",
+  "ctx": "p:b50 Eufy Security Indoor Cam S350 pro"
+ },
+ {
+  "id": "s1421",
+  "ja": "NASにも保存できる",
+  "ctx": "p:b50 Eufy Security Indoor Cam S350 pro"
+ },
+ {
+  "id": "s1422",
+  "ja": "microSDは別売り",
+  "ctx": "p:b50 Eufy Security Indoor Cam S350 con"
+ },
+ {
+  "id": "s1423",
+  "ja": "microSDカードの用意",
+  "ctx": "p:b50 Eufy Security Indoor Cam S350 check"
+ },
+ {
+  "id": "s1424",
+  "ja": "屋内",
+  "ctx": "p:b50 Eufy Security Indoor Cam S350 row:設置"
+ },
+ {
+  "id": "s1425",
+  "ja": "水平360°／垂直75°・自動追尾",
+  "ctx": "p:b50 Eufy Security Indoor Cam S350 row:首振り"
+ },
+ {
+  "id": "s1426",
+  "ja": "電源ケーブル",
+  "ctx": "p:b50 Eufy Security Indoor Cam S350 row:電源・電池"
+ },
+ {
+  "id": "s1427",
+  "ja": "microSD最大128GB（別売り）／NAS",
+  "ctx": "p:b50 Eufy Security Indoor Cam S350 row:記録"
+ },
+ {
+  "id": "s1428",
+  "ja": "屋内・首振り2Kでいちばん手頃（C220）",
+  "ctx": "p:b51 Eufy Indoor Cam C220 short"
+ },
+ {
+  "id": "s1429",
+  "ja": "4,490円で首振り・自動追尾",
+  "ctx": "p:b51 Eufy Indoor Cam C220 pro"
+ },
+ {
+  "id": "s1430",
+  "ja": "水平360°／垂直75°",
+  "ctx": "p:b51 Eufy Indoor Cam C220 pro"
+ },
+ {
+  "id": "s1431",
+  "ja": "望遠レンズはない・microSDは別売り",
+  "ctx": "p:b51 Eufy Indoor Cam C220 con"
+ },
+ {
+  "id": "s1432",
+  "ja": "屋外のライト一体型・4K（Wall Light Cam S4）",
+  "ctx": "p:b52 Eufy Wall Light Cam S4 short"
+ },
+ {
+  "id": "s1433",
+  "ja": "センサーライト一体型で最大4K",
+  "ctx": "p:b52 Eufy Wall Light Cam S4 pro"
+ },
+ {
+  "id": "s1434",
+  "ja": "ソーラー搭載（延長ケーブルで分離設置可）",
+  "ctx": "p:b52 Eufy Wall Light Cam S4 pro"
+ },
+ {
+  "id": "s1435",
+  "ja": "本体32GB内蔵",
+  "ctx": "p:b52 Eufy Wall Light Cam S4 pro"
+ },
+ {
+  "id": "s1436",
+  "ja": "29,990円",
+  "ctx": "p:b52 Eufy Wall Light Cam S4 con"
+ },
+ {
+  "id": "s1437",
+  "ja": "バッテリー約60日",
+  "ctx": "p:b52 Eufy Wall Light Cam S4 con"
+ },
+ {
+  "id": "s1438",
+  "ja": "屋外（センサーライト一体型）",
+  "ctx": "p:b52 Eufy Wall Light Cam S4 row:設置"
+ },
+ {
+  "id": "s1439",
+  "ja": "搭載（延長ケーブルで分離設置可）",
+  "ctx": "p:b52 Eufy Wall Light Cam S4 row:ソーラー"
+ },
+ {
+  "id": "s1440",
+  "ja": "本体内蔵32GB",
+  "ctx": "p:b52 Eufy Wall Light Cam S4 row:記録"
+ },
+ {
+  "id": "s1441",
+  "ja": "カメラ映像を月額なしで保存（HomeBase S380）",
+  "ctx": "p:b53 Eufy HomeBase S380 short"
+ },
+ {
+  "id": "s1442",
+  "ja": "カメラ映像をローカル保存（月額不要）",
+  "ctx": "p:b53 Eufy HomeBase S380 pro"
+ },
+ {
+  "id": "s1443",
+  "ja": "HDD／SSD追加で最大16TB",
+  "ctx": "p:b53 Eufy HomeBase S380 pro"
+ },
+ {
+  "id": "s1444",
+  "ja": "顔認識・複数カメラ連携",
+  "ctx": "p:b53 Eufy HomeBase S380 pro"
+ },
+ {
+  "id": "s1445",
+  "ja": "単体では撮影できない（対応カメラが必要）",
+  "ctx": "p:b53 Eufy HomeBase S380 con"
+ },
+ {
+  "id": "s1446",
+  "ja": "容量で価格が違う（16GB 29,990円／64GB 34,990円）",
+  "ctx": "p:b53 Eufy HomeBase S380 con"
+ },
+ {
+  "id": "s1447",
+  "ja": "お持ちのカメラが対応しているか",
+  "ctx": "p:b53 Eufy HomeBase S380 check"
+ },
+ {
+  "id": "s1448",
+  "ja": "カメラ映像のローカル保存（月額不要）",
+  "ctx": "p:b53 Eufy HomeBase S380 row:設置"
+ },
+ {
+  "id": "s1449",
+  "ja": "16GB（HDD/SSD追加で最大16TB）",
+  "ctx": "p:b53 Eufy HomeBase S380 row:記録"
+ },
+ {
+  "id": "s1450",
+  "ja": "カメラ映像を見る8インチ画面（Smart Display E10）",
+  "ctx": "p:b54 Eufy Smart Display E10 short"
+ },
+ {
+  "id": "s1451",
+  "ja": "8インチでカメラ映像を最大4つ表示",
+  "ctx": "p:b54 Eufy Smart Display E10 pro"
+ },
+ {
+  "id": "s1452",
+  "ja": "バッテリー最大24時間・持ち運び／壁掛け",
+  "ctx": "p:b54 Eufy Smart Display E10 pro"
+ },
+ {
+  "id": "s1453",
+  "ja": "容量で価格が違う（8GB 34,990円／64GB 37,990円）",
+  "ctx": "p:b54 Eufy Smart Display E10 con"
+ },
+ {
+  "id": "s1454",
+  "ja": "持ち運び／壁掛け",
+  "ctx": "p:b54 Eufy Smart Display E10 row:設置"
+ },
+ {
+  "id": "s1455",
+  "ja": "内蔵64GB（microSDで512GBまで拡張可）",
+  "ctx": "p:b54 Eufy Smart Display E10 row:記録"
+ },
+ {
+  "id": "s1456",
+  "ja": "屋内外OK・マグネット取付のフルHD（C35）",
+  "ctx": "p:b55 Eufy eufyCam C35 short"
+ },
+ {
+  "id": "s1457",
+  "ja": "屋外・屋内どちらにも、マグネットで取り付け",
+  "ctx": "p:b55 Eufy eufyCam C35 pro"
+ },
+ {
+  "id": "s1458",
+  "ja": "カラーナイトビジョン・IP67",
+  "ctx": "p:b55 Eufy eufyCam C35 pro"
+ },
+ {
+  "id": "s1459",
+  "ja": "9,990円",
+  "ctx": "p:b55 Eufy eufyCam C35 pro"
+ },
+ {
+  "id": "s1460",
+  "ja": "ソーラーなし・固定式",
+  "ctx": "p:b55 Eufy eufyCam C35 con"
+ },
+ {
+  "id": "s1461",
+  "ja": "屋外・屋内（固定式・マグネット取り付け）",
+  "ctx": "p:b55 Eufy eufyCam C35 row:設置"
+ },
+ {
+  "id": "s1462",
+  "ja": "microSD最大256GB",
+  "ctx": "p:b55 Eufy eufyCam C35 row:記録"
+ },
+ {
+  "id": "s1463",
+  "ja": "有線で充電不要・屋内外・自動追尾（C31）",
+  "ctx": "p:b56 Eufy Wired Cam C31 short"
+ },
+ {
+  "id": "s1464",
+  "ja": "有線（ACアダプタ）で充電の手間がない",
+  "ctx": "p:b56 Eufy Wired Cam C31 pro"
+ },
+ {
+  "id": "s1465",
+  "ja": "屋外・屋内どちらでも、首振り・自動追尾",
+  "ctx": "p:b56 Eufy Wired Cam C31 pro"
+ },
+ {
+  "id": "s1466",
+  "ja": "カラーナイトビジョン・HomeBase S380対応",
+  "ctx": "p:b56 Eufy Wired Cam C31 pro"
+ },
+ {
+  "id": "s1467",
+  "ja": "設置場所に電源が必要・microSDは別売り",
+  "ctx": "p:b56 Eufy Wired Cam C31 con"
+ },
+ {
+  "id": "s1468",
+  "ja": "設置場所に電源（コンセント）があるか",
+  "ctx": "p:b56 Eufy Wired Cam C31 check"
+ },
+ {
+  "id": "s1469",
+  "ja": "屋外・屋内",
+  "ctx": "p:b56 Eufy Wired Cam C31 row:設置"
+ },
+ {
+  "id": "s1470",
+  "ja": "有線（ACアダプタ）",
+  "ctx": "p:b56 Eufy Wired Cam C31 row:電源・電池"
+ },
+ {
+  "id": "s1471",
+  "ja": "microSD最大256GB（別売り）",
+  "ctx": "p:b56 Eufy Wired Cam C31 row:記録"
+ },
+ {
+  "id": "s1472",
+  "ja": "屋外・首振り＋ソーラー付属の2K（C37）",
+  "ctx": "p:b57 Eufy eufyCam C37 short"
+ },
+ {
+  "id": "s1473",
+  "ja": "水平360°／垂直90°の首振り・自動追尾",
+  "ctx": "p:b57 Eufy eufyCam C37 pro"
+ },
+ {
+  "id": "s1474",
+  "ja": "ソーラー付属（分離設置可）",
+  "ctx": "p:b57 Eufy eufyCam C37 pro"
+ },
+ {
+  "id": "s1475",
+  "ja": "別商品の「eufyCam C37 4K」と混同しない",
+  "ctx": "p:b57 Eufy eufyCam C37 con"
+ },
+ {
+  "id": "s1476",
+  "ja": "4K版（別商品）との違い",
+  "ctx": "p:b57 Eufy eufyCam C37 check"
+ },
+ {
+  "id": "s1477",
+  "ja": "水平360°／垂直90°・自動追尾",
+  "ctx": "p:b57 Eufy eufyCam C37 row:首振り"
+ },
+ {
+  "id": "s1478",
+  "ja": "付属（分離設置可）",
+  "ctx": "p:b57 Eufy eufyCam C37 row:ソーラー"
+ },
+ {
+  "id": "s1479",
+  "ja": "屋内・4Kで夜もカラー（Indoor Cam E30）",
+  "ctx": "p:b59 Eufy Indoor Cam E30 short"
+ },
+ {
+  "id": "s1480",
+  "ja": "屋内用で4K・夜もカラー",
+  "ctx": "p:b59 Eufy Indoor Cam E30 pro"
+ },
+ {
+  "id": "s1481",
+  "ja": "HomeBase S380対応",
+  "ctx": "p:b59 Eufy Indoor Cam E30 pro"
+ },
+ {
+  "id": "s1482",
+  "ja": "スマホ1台にちょうどいい最大33W",
+  "ctx": "why:charger.what.phone (a00)"
+ },
+ {
+  "id": "s1483",
+  "ja": "スマホ1台にちょうどいい最大45W",
+  "ctx": "why:charger.what.phone (a01)"
+ },
+ {
+  "id": "s1484",
+  "ja": "スマホ1台にちょうどいい最大20W",
+  "ctx": "why:charger.what.phone (a02)"
+ },
+ {
+  "id": "s1485",
+  "ja": "スマホ1台にちょうどいい最大30W",
+  "ctx": "why:charger.what.phone (a07)"
+ },
+ {
+  "id": "s1486",
+  "ja": "スマホ1台にちょうどいい最大35W",
+  "ctx": "why:charger.what.phone (a10)"
+ },
+ {
+  "id": "s1487",
+  "ja": "2ポートで同時に充電できる",
+  "ctx": "why:charger.what.multi (a00)"
+ },
+ {
+  "id": "s1488",
+  "ja": "5ポートで同時に充電できる",
+  "ctx": "why:charger.what.multi (a02)"
+ },
+ {
+  "id": "s1489",
+  "ja": "4ポートで同時に充電できる",
+  "ctx": "why:charger.what.multi (a05)"
+ },
+ {
+  "id": "s1490",
+  "ja": "3ポートで同時に充電できる",
+  "ctx": "why:charger.what.multi (a11)"
+ },
+ {
+  "id": "s1491",
+  "ja": "6ポートで同時に充電できる",
+  "ctx": "why:charger.what.multi (a49)"
+ },
+ {
+  "id": "s1492",
+  "ja": "単ポート最大45WでノートPCにも",
+  "ctx": "why:charger.what.laptop (a01)"
+ },
+ {
+  "id": "s1493",
+  "ja": "単ポート最大65WでノートPCにも",
+  "ctx": "why:charger.what.laptop (a04)"
+ },
+ {
+  "id": "s1494",
+  "ja": "単ポート最大140WでノートPCにも",
+  "ctx": "why:charger.what.laptop (a13)"
+ },
+ {
+  "id": "s1495",
+  "ja": "単ポート最大67WでノートPCにも",
+  "ctx": "why:charger.what.laptop (a48)"
+ },
+ {
+  "id": "s1496",
+  "ja": "単ポート最大100Wで高出力のノートPCにも",
+  "ctx": "why:charger.what.bigpc (a05)"
+ },
+ {
+  "id": "s1497",
+  "ja": "単ポート最大140Wで高出力のノートPCにも",
+  "ctx": "why:charger.what.bigpc (a13)"
+ },
+ {
+  "id": "s1498",
+  "ja": "4台同時・合計最大100W",
+  "ctx": "why:charger.what.many (a05)"
+ },
+ {
+  "id": "s1499",
+  "ja": "4台同時・合計最大140W",
+  "ctx": "why:charger.what.many (a13)"
+ },
+ {
+  "id": "s1500",
+  "ja": "4台同時・合計最大70W",
+  "ctx": "why:charger.what.many (a16)"
+ },
+ {
+  "id": "s1501",
+  "ja": "6台同時・合計最大200W",
+  "ctx": "why:charger.what.many (a49)"
+ },
+ {
+  "id": "s1502",
+  "ja": "6台同時・合計最大250W",
+  "ctx": "why:charger.what.many (a55)"
+ },
+ {
+  "id": "s1503",
+  "ja": "折りたたみ式プラグで持ち歩きやすい",
+  "ctx": "why:charger.where.carry (a00)"
+ },
+ {
+  "id": "s1504",
+  "ja": "200以上の国と地域（A・C・Gタイプ）のコンセントに対応",
+  "ctx": "why:charger.where.abroad (a02)"
+ },
+ {
+  "id": "s1505",
+  "ja": "USB-Aポートがあり、手持ちのUSB-Aケーブルも使える",
+  "ctx": "why:charger.cable.a (a00)"
+ },
+ {
+  "id": "s1506",
+  "ja": "USB-Cケーブルが同梱で、買ってすぐ使える",
+  "ctx": "why:charger.cable.want (a03)"
+ },
+ {
+  "id": "s1507",
+  "ja": "USB-Cケーブルが一体で、ケーブルを持ち歩かなくていい",
+  "ctx": "why:charger.cable.want (a10)"
+ },
+ {
+  "id": "s1508",
+  "ja": "Lightning端子に直接挿せてケーブル不要",
+  "ctx": "why:battery.what.lightning (a20)"
+ },
+ {
+  "id": "s1509",
+  "ja": "Lightningケーブルを内蔵",
+  "ctx": "why:battery.what.lightning (a26)"
+ },
+ {
+  "id": "s1510",
+  "ja": "USB-C最大65WでノートPCにも",
+  "ctx": "why:battery.what.laptop (a18)"
+ },
+ {
+  "id": "s1511",
+  "ja": "USB-C最大45WでノートPCにも",
+  "ctx": "why:battery.what.laptop (a21)"
+ },
+ {
+  "id": "s1512",
+  "ja": "USB-C最大100WでノートPCにも",
+  "ctx": "why:battery.what.laptop (a27)"
+ },
+ {
+  "id": "s1513",
+  "ja": "USB-C最大140WでノートPCにも",
+  "ctx": "why:battery.what.laptop (a53)"
+ },
+ {
+  "id": "s1514",
+  "ja": "約102gと軽い",
+  "ctx": "why:battery.cap.1 (a29)"
+ },
+ {
+  "id": "s1515",
+  "ja": "約122gと軽い",
+  "ctx": "why:battery.cap.1 (a31)"
+ },
+ {
+  "id": "s1516",
+  "ja": "約140gと軽い",
+  "ctx": "why:battery.cap.1 (a32)"
+ },
+ {
+  "id": "s1517",
+  "ja": "20,000mAhの大容量",
+  "ctx": "why:battery.cap.4 (a18)"
+ },
+ {
+  "id": "s1518",
+  "ja": "25,000mAhの大容量",
+  "ctx": "why:battery.cap.4 (a27)"
+ },
+ {
+  "id": "s1519",
+  "ja": "20,100mAhの大容量",
+  "ctx": "why:battery.cap.4 (a53)"
+ },
+ {
+  "id": "s1520",
+  "ja": "Lightning端子が一体で、ケーブル不要",
+  "ctx": "why:battery.style.nocable (a20)"
+ },
+ {
+  "id": "s1521",
+  "ja": "巻取り式USB-Cケーブルが一体で、使う時だけ引き出せる",
+  "ctx": "why:battery.style.nocable (a21)"
+ },
+ {
+  "id": "s1522",
+  "ja": "USB-C端子が一体で、ケーブル不要",
+  "ctx": "why:battery.style.nocable (a29)"
+ },
+ {
+  "id": "s1523",
+  "ja": "マグネットで付けてワイヤレス最大15W",
+  "ctx": "why:battery.style.magnet (a28)"
+ },
+ {
+  "id": "s1524",
+  "ja": "マグネットで付けてワイヤレス最大7.5W",
+  "ctx": "why:battery.style.magnet (a32)"
+ },
+ {
+  "id": "s1525",
+  "ja": "コンセントに挿せば充電器になり、本体も充電される",
+  "ctx": "why:battery.style.fusion (a24)"
+ },
+ {
+  "id": "s1526",
+  "ja": "厚さ約16mm",
+  "ctx": "why:battery.style.thin (a17)"
+ },
+ {
+  "id": "s1527",
+  "ja": "厚さ約8.6mm",
+  "ctx": "why:battery.style.thin (a31)"
+ },
+ {
+  "id": "s1528",
+  "ja": "厚さ約13mm",
+  "ctx": "why:battery.style.thin (a32)"
+ },
+ {
+  "id": "s1529",
+  "ja": "ディスプレイで残量などが見える",
+  "ctx": "why:battery.style.display (a21)"
+ },
+ {
+  "id": "s1530",
+  "ja": "iPhone・Apple Watch・イヤホンを3台同時に",
+  "ctx": "why:wireless.n.3 (a35)"
+ },
+ {
+  "id": "s1531",
+  "ja": "折りたたんで持ち運べる",
+  "ctx": "why:wireless.where.travel (a35)"
+ },
+ {
+  "id": "s1532",
+  "ja": "車のエアコン吹き出し口に取り付ける",
+  "ctx": "why:wireless.where.car (a69)"
+ },
+ {
+  "id": "s1533",
+  "ja": "スマホ最大25W（Qi2 25W）で速い・冷却付き",
+  "ctx": "why:wireless.prio.fast (a58)"
+ },
+ {
+  "id": "s1534",
+  "ja": "立てたまま使える（スタンドになる）",
+  "ctx": "why:wireless.prio.stand (a36)"
+ },
+ {
+  "id": "s1535",
+  "ja": "充電器とケーブルが同梱",
+  "ctx": "why:wireless.prio.set (a35)"
+ },
+ {
+  "id": "s1536",
+  "ja": "SD・microSDの写真をiPhoneに取り込める",
+  "ctx": "why:desk.goal.sd (a45)"
+ },
+ {
+  "id": "s1537",
+  "ja": "HDMI 2.1で4K（120Hz）／8K（60Hz）",
+  "ctx": "why:desk.goal.hdmi (a47)"
+ },
+ {
+  "id": "s1538",
+  "ja": "Prime Power Bankを置くだけで充電",
+  "ctx": "why:desk.goal.base (a54)"
+ },
+ {
+  "id": "s1539",
+  "ja": "工具不要で机の天板に挟んで固定",
+  "ctx": "why:desk.place.clamp (a41)"
+ },
+ {
+  "id": "s1540",
+  "ja": "薄型で持ち運び向き",
+  "ctx": "why:desk.place.travel (a43)"
+ },
+ {
+  "id": "s1541",
+  "ja": "USB合計最大70W",
+  "ctx": "why:desk.usb.laptop (a41)"
+ },
+ {
+  "id": "s1542",
+  "ja": "USB合計最大100W",
+  "ctx": "why:desk.usb.laptop (a42)"
+ },
+ {
+  "id": "s1543",
+  "ja": "USB合計最大240W",
+  "ctx": "why:desk.usb.laptop (a50)"
+ },
+ {
+  "id": "s1544",
+  "ja": "巻取り式USB-Cケーブルを内蔵",
+  "ctx": "why:desk.usb.cable (a42)"
+ },
+ {
+  "id": "s1545",
+  "ja": "HDMI×2で4Kデュアルディスプレイ",
+  "ctx": "why:desk.mon.2 (a57)"
+ },
+ {
+  "id": "s1546",
+  "ja": "Thunderbolt 5で最大120Gbps",
+  "ctx": "why:desk.mon.tb (a56)"
+ },
+ {
+  "id": "s1547",
+  "ja": "ウルトラノイズキャンセリング3.5",
+  "ctx": "why:earbuds.use.commute (b13)"
+ },
+ {
+  "id": "s1548",
+  "ja": "防塵防水IP55",
+  "ctx": "why:earbuds.use.sport (b06)"
+ },
+ {
+  "id": "s1549",
+  "ja": "防塵防水IP57",
+  "ctx": "why:earbuds.use.sport (b07)"
+ },
+ {
+  "id": "s1550",
+  "ja": "耳に掛けるイヤーフック型・IP55",
+  "ctx": "why:earbuds.use.sport (b08)"
+ },
+ {
+  "id": "s1551",
+  "ja": "防塵防水IP54",
+  "ctx": "why:earbuds.use.sport (b16)"
+ },
+ {
+  "id": "s1552",
+  "ja": "伸縮・角度調整できるイヤーフック付き・IP68",
+  "ctx": "why:earbuds.use.sport (b18)"
+ },
+ {
+  "id": "s1553",
+  "ja": "防塵防水IPX5",
+  "ctx": "why:earbuds.use.sport (b19)"
+ },
+ {
+  "id": "s1554",
+  "ja": "マイク：4マイク+AI",
+  "ctx": "why:earbuds.use.call (b06)"
+ },
+ {
+  "id": "s1555",
+  "ja": "マイク：4マイク+骨伝導センサー2基（Thus搭載）",
+  "ctx": "why:earbuds.use.call (b07)"
+ },
+ {
+  "id": "s1556",
+  "ja": "マイク：6マイク+骨伝導センサー",
+  "ctx": "why:earbuds.use.call (b10)"
+ },
+ {
+  "id": "s1557",
+  "ja": "マイク：8マイク+骨伝導センサー",
+  "ctx": "why:earbuds.use.call (b11)"
+ },
+ {
+  "id": "s1558",
+  "ja": "マイク：6マイクAI",
+  "ctx": "why:earbuds.use.call (b13)"
+ },
+ {
+  "id": "s1559",
+  "ja": "耳をふさがないオープンイヤー（イヤーカフ型）",
+  "ctx": "why:earbuds.use.aware (b06)"
+ },
+ {
+  "id": "s1560",
+  "ja": "耳をふさがないオープンイヤー（イヤーフック型）",
+  "ctx": "why:earbuds.use.aware (b08)"
+ },
+ {
+  "id": "s1561",
+  "ja": "耳をふさがないオープンイヤー",
+  "ctx": "why:earbuds.fit.open (b06)"
+ },
+ {
+  "id": "s1562",
+  "ja": "高音質のLDACに対応",
+  "ctx": "why:earbuds.prio.sound (b06)"
+ },
+ {
+  "id": "s1563",
+  "ja": "ケース込み最大32時間",
+  "ctx": "why:earbuds.prio.battery (b06)"
+ },
+ {
+  "id": "s1564",
+  "ja": "ケース込み最大42時間",
+  "ctx": "why:earbuds.prio.battery (b08)"
+ },
+ {
+  "id": "s1565",
+  "ja": "ケース込み最大26時間",
+  "ctx": "why:earbuds.prio.battery (b09)"
+ },
+ {
+  "id": "s1566",
+  "ja": "ケース込み最大27時間",
+  "ctx": "why:earbuds.prio.battery (b10)"
+ },
+ {
+  "id": "s1567",
+  "ja": "ケース込み最大40時間",
+  "ctx": "why:earbuds.prio.battery (b17)"
+ },
+ {
+  "id": "s1568",
+  "ja": "ケース込み最大48時間",
+  "ctx": "why:earbuds.prio.battery (b18)"
+ },
+ {
+  "id": "s1569",
+  "ja": "充電ケースがワイヤレス充電に対応",
+  "ctx": "why:earbuds.prio.wlc (b08)"
+ },
+ {
+  "id": "s1570",
+  "ja": "折りたためて持ち運びやすい",
+  "ctx": "why:headphones.use.move (b00)"
+ },
+ {
+  "id": "s1571",
+  "ja": "マルチポイント対応",
+  "ctx": "why:headphones.use.work (b00)"
+ },
+ {
+  "id": "s1572",
+  "ja": "ウルトラノイズキャンセリング3.0",
+  "ctx": "why:headphones.prio.quiet (b05)"
+ },
+ {
+  "id": "s1573",
+  "ja": "最大60時間（NC ONで40時間）",
+  "ctx": "why:headphones.prio.battery (b00)"
+ },
+ {
+  "id": "s1574",
+  "ja": "最大55時間（NC ONで40時間）",
+  "ctx": "why:headphones.prio.battery (b01)"
+ },
+ {
+  "id": "s1575",
+  "ja": "最大70時間（NC ONで50時間）",
+  "ctx": "why:headphones.prio.battery (b02)"
+ },
+ {
+  "id": "s1576",
+  "ja": "最大60時間（NC ONで30時間）",
+  "ctx": "why:headphones.prio.battery (b03)"
+ },
+ {
+  "id": "s1577",
+  "ja": "最大16時間・IP68",
+  "ctx": "why:speaker.where.out (b22)"
+ },
+ {
+  "id": "s1578",
+  "ja": "最大20時間・IP67",
+  "ctx": "why:speaker.where.out (b24)"
+ },
+ {
+  "id": "s1579",
+  "ja": "防水IPX7",
+  "ctx": "why:speaker.where.sea (b21)"
+ },
+ {
+  "id": "s1580",
+  "ja": "防水IP67",
+  "ctx": "why:speaker.where.sea (b24)"
+ },
+ {
+  "id": "s1581",
+  "ja": "出力12W",
+  "ctx": "why:speaker.prio.loud (b21)"
+ },
+ {
+  "id": "s1582",
+  "ja": "出力50W",
+  "ctx": "why:speaker.prio.loud (b22)"
+ },
+ {
+  "id": "s1583",
+  "ja": "出力16W",
+  "ctx": "why:speaker.prio.loud (b23)"
+ },
+ {
+  "id": "s1584",
+  "ja": "出力5W",
+  "ctx": "why:speaker.prio.loud (b24)"
+ },
+ {
+  "id": "s1585",
+  "ja": "約825g",
+  "ctx": "why:speaker.prio.light (b22)"
+ },
+ {
+  "id": "s1586",
+  "ja": "最大300インチ",
+  "ctx": "why:projector.where.living (b25)"
+ },
+ {
+  "id": "s1587",
+  "ja": "最大180インチ",
+  "ctx": "why:projector.where.living (b27)"
+ },
+ {
+  "id": "s1588",
+  "ja": "別売りのジンバルスタンドで天井投影ができる",
+  "ctx": "why:projector.where.ceiling (b25)"
+ },
+ {
+  "id": "s1589",
+  "ja": "バッテリー内蔵（約2.5時間再生）",
+  "ctx": "why:projector.where.camp (b29)"
+ },
+ {
+  "id": "s1590",
+  "ja": "バッテリー内蔵（約2.5時間再生（エコモード））",
+  "ctx": "why:projector.where.camp (b30)"
+ },
+ {
+  "id": "s1591",
+  "ja": "バッテリー内蔵（最大5時間（エコモード））",
+  "ctx": "why:projector.where.camp (b32)"
+ },
+ {
+  "id": "s1592",
+  "ja": "対応機種：Nebula X1 / Cosmos Laser 4K / Cosmos 4K SE",
+  "ctx": "why:projector.where.stand (b26)"
+ },
+ {
+  "id": "s1593",
+  "ja": "対応機種：Capsule 3 Laser / Capsule 3 / Capsule Air / Capsule II / Capsule Pro / Capsule",
+  "ctx": "why:projector.where.stand (b31)"
+ },
+ {
+  "id": "s1595",
+  "ja": "4K解像度",
+  "ctx": "why:projector.res.4k (b25)"
+ },
+ {
+  "id": "s1596",
+  "ja": "停電時の自動切替に対応",
+  "ctx": "why:power.use.outage (b33)"
+ },
+ {
+  "id": "s1597",
+  "ja": "容量2048Wh・定格2000W",
+  "ctx": "why:power.carry.stay (b33)"
+ },
+ {
+  "id": "s1598",
+  "ja": "容量1024Wh・定格1550W",
+  "ctx": "why:power.carry.stay (b34)"
+ },
+ {
+  "id": "s1599",
+  "ja": "水拭き：伸縮加圧式ローラーモップ（約1.5kg）",
+  "ctx": "why:vacuum.mop.yes (b35)"
+ },
+ {
+  "id": "s1600",
+  "ja": "水拭き：伸縮加圧式ローラーモップ（約1.6kg）",
+  "ctx": "why:vacuum.mop.yes (b36)"
+ },
+ {
+  "id": "s1601",
+  "ja": "水拭き：伸縮加圧式デュアル回転モップ（約1.0kg）",
+  "ctx": "why:vacuum.mop.yes (b37)"
+ },
+ {
+  "id": "s1602",
+  "ja": "水拭き：加圧式ローラーモップ（約1.0kg、走行中にモップ洗浄）",
+  "ctx": "why:vacuum.mop.yes (b38)"
+ },
+ {
+  "id": "s1603",
+  "ja": "自動ゴミ収集付きで手間が少ない",
+  "ctx": "why:vacuum.mop.no (b39)"
+ },
+ {
+  "id": "s1604",
+  "ja": "段差を約42mmまで乗り越える",
+  "ctx": "why:vacuum.floor.step (b35)"
+ },
+ {
+  "id": "s1605",
+  "ja": "段差を約30mmまで乗り越える",
+  "ctx": "why:vacuum.floor.step (b36)"
+ },
+ {
+  "id": "s1606",
+  "ja": "モップを約28mm持ち上げる",
+  "ctx": "why:vacuum.floor.rug (b35)"
+ },
+ {
+  "id": "s1607",
+  "ja": "モップを約11mm持ち上げる",
+  "ctx": "why:vacuum.floor.rug (b36)"
+ },
+ {
+  "id": "s1608",
+  "ja": "モップを約12mm持ち上げる",
+  "ctx": "why:vacuum.floor.rug (b37)"
+ },
+ {
+  "id": "s1609",
+  "ja": "モップを約10.8mm持ち上げる",
+  "ctx": "why:vacuum.floor.rug (b38)"
+ },
+ {
+  "id": "s1610",
+  "ja": "モップの温水洗浄・温風乾燥・洗剤の自動投入",
+  "ctx": "why:vacuum.prio.care (b35)"
+ },
+ {
+  "id": "s1611",
+  "ja": "吸引力30,000Pa",
+  "ctx": "why:vacuum.prio.suction (b35)"
+ },
+ {
+  "id": "s1612",
+  "ja": "吸引力35,000Pa",
+  "ctx": "why:vacuum.prio.suction (b36)"
+ },
+ {
+  "id": "s1613",
+  "ja": "吸引力15,000Pa",
+  "ctx": "why:vacuum.prio.suction (b38)"
+ },
+ {
+  "id": "s1614",
+  "ja": "吸引力4,000Pa",
+  "ctx": "why:vacuum.prio.suction (b39)"
+ },
+ {
+  "id": "s1615",
+  "ja": "除菌：オゾン水",
+  "ctx": "why:vacuum.prio.clean (b35)"
+ },
+ {
+  "id": "s1616",
+  "ja": "除菌：床面除菌率99%以上・アレルゲン90%以上除去（試験条件あり）",
+  "ctx": "why:vacuum.prio.clean (b36)"
+ },
+ {
+  "id": "s1617",
+  "ja": "首振り：水平360°／垂直70°・自動追尾",
+  "ctx": "why:camera.want.track (b47)"
+ },
+ {
+  "id": "s1618",
+  "ja": "首振り：水平360°／垂直75°・自動追尾",
+  "ctx": "why:camera.want.track (b50)"
+ },
+ {
+  "id": "s1619",
+  "ja": "首振り：水平360°／垂直90°・自動追尾",
+  "ctx": "why:camera.want.track (b57)"
+ },
+ {
+  "id": "s1620",
+  "ja": "夜もカラーで映る（カラーナイトビジョン）",
+  "ctx": "why:camera.want.color (b46)"
+ },
+ {
+  "id": "s1621",
+  "ja": "センサーライト一体型",
+  "ctx": "why:camera.want.light (b48)"
+ },
+ {
+  "id": "s1622",
+  "ja": "解像度：最大4K",
+  "ctx": "why:camera.want.sharp (b46)"
+ },
+ {
+  "id": "s1623",
+  "ja": "解像度：広角3K＋望遠2K（デュアルレンズ）",
+  "ctx": "why:camera.want.sharp (b47)"
+ },
+ {
+  "id": "s1624",
+  "ja": "解像度：最大2K",
+  "ctx": "why:camera.want.sharp (b48)"
+ },
+ {
+  "id": "s1625",
+  "ja": "解像度：広角4K＋望遠2K（最大8倍ズーム）",
+  "ctx": "why:camera.want.sharp (b50)"
+ },
+ {
+  "id": "s1626",
+  "ja": "解像度：記載なし",
+  "ctx": "why:camera.want.sharp (b53)"
+ },
+ {
+  "id": "s1627",
+  "ja": "解像度：フルHD",
+  "ctx": "why:camera.want.sharp (b55)"
+ },
+ {
+  "id": "s1628",
+  "ja": "解像度：4K",
+  "ctx": "why:camera.want.sharp (b59)"
+ },
+ {
+  "id": "s1629",
+  "ja": "電源ケーブルで動くので充電の手間がない",
+  "ctx": "why:camera.power.wired (b50)"
+ },
+ {
+  "id": "s1630",
+  "ja": "バッテリー約365日",
+  "ctx": "why:camera.power.battery (b46)"
+ },
+ {
+  "id": "s1631",
+  "ja": "ソーラーパネルで充電",
+  "ctx": "why:camera.power.solar (b46)"
+ },
+ {
+  "id": "s1632",
+  "ja": "Appleの「探す」に対応",
+  "ctx": "why:tracker.os.ios (a64)"
+ },
+ {
+  "id": "s1633",
+  "ja": "Googleの「Find Hub」に対応",
+  "ctx": "why:tracker.os.android (a65)"
+ },
+ {
+  "id": "s1634",
+  "ja": "キーチェーンに付けられるタグ型",
+  "ctx": "why:tracker.form.tag (a67)"
+ },
+ {
+  "id": "s1635",
+  "ja": "電池最大3年（交換不可）",
+  "ctx": "why:tracker.batt.3y (a64)"
+ },
+ {
+  "id": "s1636",
+  "ja": "充電式（1回で最長1年）",
+  "ctx": "why:tracker.batt.charge (a66)"
+ },
+ {
+  "id": "s1637",
+  "ja": "ボタン電池（CR2032）を交換できる",
+  "ctx": "why:tracker.batt.swap (a67)"
+ },
+ {
+  "id": "s1638",
+  "ja": "本体・インク・クリーニングのセット",
+  "ctx": "why:uvprinter.own.no (b41)"
+ },
+ {
+  "id": "s1639",
+  "ja": "A3サイズを超える大型シール用",
+  "ctx": "why:uvprinter.goal.film (b45)"
+ },
+ {
+  "id": "s1640",
+  "ja": "UVインク6色＋クリーニングカートリッジ",
+  "ctx": "why:uvprinter.goal.ink (b42)"
+ },
+ {
+  "id": "s1641",
+  "ja": "25000mAhのバッテリーとパスポートが入る",
+  "ctx": "why:other.what.travel (a61)"
+ },
+ {
+  "id": "s1642",
+  "ja": "コクヨ共同開発・開いた状態で自立",
+  "ctx": "why:other.what.stationery (a62)"
+ },
+ {
+  "id": "s1643",
+  "ja": "マグネットでケーブルを固定",
+  "ctx": "why:other.what.holder (a63)"
+ },
+ {
+  "id": "s1644",
+  "ja": "PowerExpand USB-C ハブ（ポート数不明）",
+  "ctx": "excluded-name"
+ },
+ {
+  "id": "s1645",
+  "ja": "公式ページ未特定（ポート数不明でスペックなし）",
+  "ctx": "excluded-reason"
+ },
+ {
+  "id": "s1646",
+  "ja": "Anker Japan公式ストアに無い（materials 調査で not_found）",
+  "ctx": "excluded-reason"
+ },
+ {
+  "id": "s1647",
+  "ja": "日本の公式ストアに無い（米国公式のみ）＝日本の公式価格がない",
+  "ctx": "excluded-reason"
+ }
+]

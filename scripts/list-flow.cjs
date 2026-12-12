@@ -3,7 +3,7 @@
 const path = require('path'), { spawn } = require('child_process');
 const { webkit } = require('/home/hatch/workspace/anker-quiz/build/tools/node_modules/playwright');
 const APP = path.resolve(__dirname, '..');
-const PORT = 4319, BASE = `http://127.0.0.1:${PORT}/`;
+const PORT = 4330, BASE = `http://127.0.0.1:${PORT}/`;
 const ok = (c, m) => { console.log(c ? 'OK ' : 'NG ', m); if (!c) process.exitCode = 1; };
 (async () => {
   const srv = spawn(path.join(APP, 'node_modules/.bin/vite'), ['preview', '--port', String(PORT), '--strictPort', '--host', '127.0.0.1'], { cwd: APP, stdio: 'ignore' });

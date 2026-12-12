@@ -1,0 +1,652 @@
+{
+"s0521": [
+"Input is up to 20W",
+"输入最大20W",
+"입력은 최대 20W"
+],
+"s0522": [
+"The connectors on your family's devices (USB-C / Lightning)",
+"家人设备的接口（USB-C／Lightning）",
+"가족 기기의 단자(USB-C／Lightning)"
+],
+"s0523": [
+"2 kinds of built-in cables",
+"一体式2种线缆",
+"2종류 케이블 일체형"
+],
+"s0524": [
+"USB-C up to 30W, Lightning up to 27W, USB-A up to 22.5W (15W total when used simultaneously)",
+"USB-C最大30W、Lightning最大27W、USB-A最大22.5W（同时使用时合计15W）",
+"USB-C 최대 30W, Lightning 최대 27W, USB-A 최대 22.5W(동시 사용 시 합계 15W)"
+],
+"s0525": [
+"USB-C cable, Lightning cable, USB-C, USB-A (4 devices at once)",
+"USB-C线、Lightning线、USB-C、USB-A（可同时4台）",
+"USB-C 케이블, Lightning 케이블, USB-C, USB-A(4대 동시)"
+],
+"s0526": [
+"Approx. 120×73×31mm",
+"约120×73×31mm",
+"약 120×73×31mm"
+],
+"s0527": [
+"Approx. 360g",
+"约360g",
+"약 360g"
+],
+"s0528": [
+"High-capacity 25000mAh for laptop PCs, 165W total",
+"面向笔记本电脑（PC）的大容量25000mAh，合计165W",
+"노트북 PC용 대용량 25000mAh·합계 165W"
+],
+"s0529": [
+"Up to 165W total (each USB-C up to 100W)",
+"合计最大165W（每个USB-C最大100W）",
+"합계 최대 165W(USB-C 각 최대 100W)"
+],
+"s0530": [
+"2 USB-C cables: retractable and built-in",
+"伸缩式和一体式USB-C线共2根",
+"릴형과 일체형 USB-C 케이블 2개"
+],
+"s0531": [
+"Charges a MacBook Air about 1 time, with display",
+"可为MacBook Air充约1次，带显示屏",
+"MacBook Air 약 1회 충전·디스플레이 탑재"
+],
+"s0532": [
+"Heavy at approx. 595g",
+"约595g，较重",
+"약 595g으로 무거움"
+],
+"s0533": [
+"Pricey at 17,990 yen",
+"17,990日元，价格偏高",
+"17,990엔으로 비싼 편"
+],
+"s0534": [
+"Airline rules if taking it on a plane",
+"带上飞机时请确认航空公司规定",
+"비행기에 가지고 탈 경우 항공사 규정"
+],
+"s0535": [
+"Display for battery level and input/output",
+"电量、输入输出显示屏",
+"잔량·입출력 디스플레이"
+],
+"s0536": [
+"Charges a MacBook Air about 1 time",
+"可为MacBook Air充约1次",
+"MacBook Air 약 1회 충전"
+],
+"s0537": [
+"25000mAh (charges an iPhone 17 about 4 times)",
+"25000mAh（可为iPhone 17充约4次）",
+"25000mAh(iPhone 17 약 4회)"
+],
+"s0538": [
+"Up to 165W total (each USB-C up to 100W, USB-A up to 33W)",
+"合计最大165W（每个USB-C最大100W，USB-A最大33W）",
+"합계 최대 165W(USB-C 각 최대 100W, USB-A 최대 33W)"
+],
+"s0539": [
+"Retractable USB-C cable, built-in USB-C cable, USB-C, USB-A (4 devices at once)",
+"伸缩式USB-C线、一体式USB-C线、USB-C、USB-A（可同时4台）",
+"릴형 USB-C 케이블, 일체형 USB-C 케이블, USB-C, USB-A(4대 동시)"
+],
+"s0540": [
+"Approx. 158×54×49mm",
+"约158×54×49mm",
+"약 158×54×49mm"
+],
+"s0541": [
+"Approx. 595g",
+"约595g",
+"약 595g"
+],
+"s0542": [
+"Magnetic 10000mAh with app support (Plus)",
+"磁吸式10000mAh，支持App（Plus）",
+"마그네틱 10000mAh·앱 지원(Plus)"
+],
+"s0543": [
+"Attaches magnetically, wireless up to 15W (Qi2)",
+"磁吸贴合，无线最大15W（Qi2）",
+"마그네틱 부착·무선 최대 15W(Qi2)"
+],
+"s0544": [
+"Neo lithium-ion battery; safety design that passes the nail penetration test",
+"采用新型锂离子电池，通过针刺测试的安全设计",
+"네오 리튬 이온 배터리, 못 관통 시험도 통과한 안전 설계"
+],
+"s0545": [
+"Check battery status in the app",
+"可在App中查看电池状态",
+"앱으로 배터리 상태 확인"
+],
+"s0546": [
+"17W total when used simultaneously",
+"同时使用时合计17W",
+"동시 사용 시 합계 17W"
+],
+"s0547": [
+"2,000 yen more than the Slim (9,990 yen)",
+"比Slim（9,990日元）贵2,000日元",
+"Slim(9,990엔)보다 2,000엔 비쌈"
+],
+"s0548": [
+"Whether your iPhone supports MagSafe / Qi2",
+"您的iPhone是否支持MagSafe／Qi2",
+"iPhone이 MagSafe／Qi2 지원인지"
+],
+"s0549": [
+"Neo lithium-ion battery",
+"采用新型锂离子电池",
+"네오 리튬 이온 배터리 채용"
+],
+"s0550": [
+"Safety design that passes the nail penetration test",
+"通过针刺测试的安全设计",
+"못 관통 시험도 통과한 안전 설계"
+],
+"s0551": [
+"10000mAh (charges a phone about 2 times)",
+"10000mAh（可为手机充约2次）",
+"10000mAh(스마트폰 약 2회)"
+],
+"s0552": [
+"Wireless up to 15W (Qi2), USB-C up to 30W (17W total when used simultaneously)",
+"无线最大15W（Qi2）、USB-C最大30W（同时使用时合计17W）",
+"무선 최대 15W(Qi2), USB-C 최대 30W(동시 사용 시 합계 17W)"
+],
+"s0553": [
+"Approx. 104×71×15mm",
+"约104×71×15mm",
+"약 104×71×15mm"
+],
+"s0554": [
+"Approx. 215g",
+"约215g",
+"약 215g"
+],
+"s0555": [
+"Compact 5000mAh that plugs straight into USB-C",
+"直接插入USB-C接口的小型5000mAh",
+"USB-C 단자에 바로 꽂는 소형 5000mAh"
+],
+"s0556": [
+"Built-in USB-C connector, no cable needed",
+"一体式USB-C接头，无需线缆",
+"USB-C 단자 일체형으로 케이블 불필요"
+],
+"s0557": [
+"5000mAh (charges a phone about 1 time)",
+"5000mAh（可为手机充约1次）",
+"5000mAh(스마트폰 약 1회)"
+],
+"s0558": [
+"Whether your phone has a USB-C port",
+"您的手机是否为USB-C接口",
+"스마트폰 단자가 USB-C인지"
+],
+"s0559": [
+"Built-in USB-C connector",
+"一体式USB-C接头",
+"USB-C 단자 일체형"
+],
+"s0560": [
+"USB-C up to 18W",
+"USB-C最大18W",
+"USB-C 최대 18W"
+],
+"s0561": [
+"Built-in USB-C connector",
+"一体式USB-C接头",
+"USB-C 단자 일체형"
+],
+"s0562": [
+"Approx. 102g",
+"约102g",
+"약 102g"
+],
+"s0563": [
+"Slim magnetic 10000mAh (Slim)",
+"磁吸薄款10000mAh（Slim）",
+"마그네틱 슬림 10000mAh(Slim)"
+],
+"s0564": [
+"10000mAh at approx. 15mm thick",
+"10000mAh，厚约15mm",
+"10000mAh에 두께 약 15mm"
+],
+"s0565": [
+"USB-C is up to 30W",
+"USB-C最大30W",
+"USB-C는 최대 30W"
+],
+"s0566": [
+"Snaps on magnetically to charge",
+"磁吸一贴即充",
+"마그네틱으로 착 붙여 충전"
+],
+"s0567": [
+"Approx. 207g",
+"约207g",
+"약 207g"
+],
+"s0568": [
+"Ultra-slim 8.6mm magnetic 5000mAh",
+"厚8.6mm的超薄磁吸5000mAh",
+"두께 8.6mm 초슬림 마그네틱 5000mAh"
+],
+"s0569": [
+"Ultra-slim, approx. 8.6mm thick",
+"厚约8.6mm的超薄款",
+"두께 약 8.6mm의 초슬림"
+],
+"s0570": [
+"Magnetic wireless up to 15W (Qi2)",
+"磁吸无线最大15W（Qi2）",
+"마그네틱 무선 최대 15W(Qi2)"
+],
+"s0571": [
+"Easy to use your phone while charging",
+"充电时也方便操作手机",
+"충전 중에도 조작하기 쉬움"
+],
+"s0572": [
+"Wireless up to 15W (Qi2), USB-C up to 20W (17W total when used simultaneously)",
+"无线最大15W（Qi2）、USB-C最大20W（同时使用时合计17W）",
+"무선 최대 15W(Qi2), USB-C 최대 20W(동시 사용 시 합계 17W)"
+],
+"s0573": [
+"Approx. 102×71×8.6mm",
+"约102×71×8.6mm",
+"약 102×71×8.6mm"
+],
+"s0574": [
+"Approx. 122g",
+"约122g",
+"약 122g"
+],
+"s0575": [
+"Gold",
+"金色",
+"골드"
+],
+"s0576": [
+"Upgraded version",
+"升级版",
+"업그레이드판"
+],
+"s0577": [
+"Magnetic 5000mAh with stand (622)",
+"带支架的磁吸5000mAh（622）",
+"스탠드 탑재 마그네틱 5000mAh(622)"
+],
+"s0578": [
+"Foldable stand makes watching videos easy",
+"折叠支架，方便看视频",
+"접이식 스탠드로 동영상 보기 편함"
+],
+"s0579": [
+"Magnetic, pass-through charging",
+"磁吸式，支持边充边放",
+"마그네틱·패스스루 충전"
+],
+"s0580": [
+"Wireless is up to 7.5W, slower than 15W Qi2 models",
+"无线最大7.5W，比15W的Qi2机型慢",
+"무선은 최대 7.5W로 Qi2 15W 모델보다 느림"
+],
+"s0581": [
+"5000mAh (about 1 charge)",
+"5000mAh（约1次）",
+"5000mAh(약 1회)"
+],
+"s0582": [
+"Whether your iPhone supports MagSafe",
+"您的iPhone是否支持MagSafe",
+"iPhone이 MagSafe 지원인지"
+],
+"s0583": [
+"Foldable stand",
+"带折叠支架",
+"접이식 스탠드 탑재"
+],
+"s0584": [
+"Magnetic",
+"磁吸式",
+"마그네틱식"
+],
+"s0585": [
+"5000mAh (charges an iPhone 14/13/12 about 1 time)",
+"5000mAh（可为iPhone 14/13/12充约1次）",
+"5000mAh(iPhone 14/13/12 약 1회)"
+],
+"s0586": [
+"Wireless up to 7.5W, USB-C up to 12W",
+"无线最大7.5W、USB-C最大12W",
+"무선 최대 7.5W, USB-C 최대 12W"
+],
+"s0587": [
+"USB-C up to 12W",
+"USB-C最大12W",
+"USB-C 최대 12W"
+],
+"s0588": [
+"Approx. 105×67×13mm",
+"约105×67×13mm",
+"약 105×67×13mm"
+],
+"s0589": [
+"Approx. 140g",
+"约140g",
+"약 140g"
+],
+"s0590": [
+"20000mAh 22.5W with built-in cable (Zolo)",
+"一体线20000mAh 22.5W（Zolo）",
+"케이블 일체형 20000mAh·22.5W(Zolo)"
+],
+"s0591": [
+"20000mAh (charges an iPhone 17 about 4 times)",
+"20000mAh（可为iPhone 17充约4次）",
+"20000mAh(iPhone 17 약 4회)"
+],
+"s0592": [
+"Approx. 391g",
+"约391g",
+"약 391g"
+],
+"s0593": [
+"Approx. 141×72×28mm",
+"约141×72×28mm",
+"약 141×72×28mm"
+],
+"s0594": [
+"20000mAh 30W with built-in cable (Zolo)",
+"一体线20000mAh 30W（Zolo）",
+"케이블 일체형 20000mAh·30W(Zolo)"
+],
+"s0595": [
+"20000mAh for 4,990 yen",
+"20000mAh仅4,990日元",
+"20000mAh에 4,990엔"
+],
+"s0596": [
+"Built-in USB-C cable (approx. 15cm)",
+"一体式USB-C线（约15cm）",
+"USB-C 케이블 일체형(약 15cm)"
+],
+"s0597": [
+"USB-C up to 30W",
+"USB-C最大30W",
+"USB-C 최대 30W"
+],
+"s0598": [
+"Built-in cable is short at approx. 15cm",
+"一体线约15cm，较短",
+"일체형 케이블은 약 15cm로 짧음"
+],
+"s0599": [
+"USB-C up to 30W, USB-A up to 22.5W (15W total when used simultaneously)",
+"USB-C最大30W、USB-A最大22.5W（同时使用时合计15W）",
+"USB-C 최대 30W, USB-A 최대 22.5W(동시 사용 시 합계 15W)"
+],
+"s0600": [
+"Built-in USB-C cable (approx. 15cm), USB-C output, USB-A output",
+"一体式USB-C线（约15cm）、USB-C输出、USB-A输出",
+"USB-C 케이블 일체형(약 15cm), USB-C 출력, USB-A 출력"
+],
+"s0601": [
+"Approx. 120×70×30mm",
+"约120×70×30mm",
+"약 120×70×30mm"
+],
+"s0602": [
+"Foldable 3-in-1 (charger included)",
+"可折叠的三合一（3-in-1，附带充电器）",
+"접이식 3-in-1(충전기 동봉)"
+],
+"s0603": [
+"Charges iPhone, Apple Watch and earbuds — 3 devices at once",
+"iPhone、Apple Watch、耳机3台同时充",
+"iPhone·Apple Watch·이어폰 3대 동시"
+],
+"s0604": [
+"Foldable for travel, adjustable angle",
+"可折叠便于携带，角度可调",
+"접이식이라 휴대에 적합·각도 조절 가능"
+],
+"s0605": [
+"USB fast charger and cable included",
+"附带USB快充充电器和线缆",
+"USB 고속 충전기와 케이블 동봉"
+],
+"s0606": [
+"iPhone up to 15W (slower than Prime's 25W)",
+"iPhone最大15W（比Prime的25W慢）",
+"iPhone은 최대 15W(Prime의 25W보다 느림)"
+],
+"s0607": [
+"3 devices at once",
+"3台同时",
+"3대 동시"
+],
+"s0608": [
+"Foldable for travel",
+"可折叠便于携带",
+"접이식이라 휴대에 적합"
+],
+"s0609": [
+"Adjustable angle",
+"角度可调",
+"각도 조절 가능"
+],
+"s0610": [
+"iPhone up to 15W (Qi2), Apple Watch up to 5W, earbuds up to 5W (25W total)",
+"iPhone最大15W（Qi2）、Apple Watch最大5W、耳机最大5W（合计25W）",
+"iPhone 최대 15W(Qi2), Apple Watch 최대 5W, 이어폰 최대 5W(합계 25W)"
+],
+"s0611": [
+"3 devices",
+"3台",
+"3대"
+],
+"s0612": [
+"Approx. 89×60×25mm",
+"约89×60×25mm",
+"약 89×60×25mm"
+],
+"s0613": [
+"Approx. 180g",
+"约180g",
+"약 180g"
+],
+"s0614": [
+"Slim side-by-side 3-in-1 (charger included)",
+"并排式薄款三合一（3-in-1，附带充电器）",
+"가로 배열 슬림 3-in-1(충전기 동봉)"
+],
+"s0615": [
+"3 devices at once; folds to about the size of an AirPods case",
+"3台同时，折叠后约AirPods充电盒大小",
+"3대 동시, 접으면 AirPods 케이스 정도 크기"
+],
+"s0616": [
+"Also works as a phone stand",
+"也可当手机支架",
+"스마트폰 스탠드도 됨"
+],
+"s0617": [
+"Charger and cable included, approx. 115g",
+"附带充电器和线缆，约115g",
+"충전기와 케이블 동봉·약 115g"
+],
+"s0618": [
+"Folds to about the size of an AirPods case",
+"折叠后约AirPods充电盒大小",
+"접으면 AirPods 케이스 정도 크기"
+],
+"s0619": [
+"Charger and cable included",
+"附带充电器和线缆",
+"충전기와 케이블 동봉"
+],
+"s0620": [
+"Approx. 213×60×12mm (approx. 6cm wide when folded)",
+"约213×60×12mm（折叠后宽约6cm）",
+"약 213×60×12mm(접으면 폭 약 6cm)"
+],
+"s0621": [
+"Approx. 115g",
+"约115g",
+"약 115g"
+],
+"s0622": [
+"Magnetic stand for upright use",
+"竖立使用的磁吸支架",
+"세워서 쓰는 마그네틱 스탠드"
+],
+"s0623": [
+"Pad rotates 360°, works in portrait or landscape",
+"充电板可360°旋转，横竖皆可",
+"패드가 360° 회전해 세로·가로 모두 가능"
+],
+"s0624": [
+"Angle adjusts 70°; lay it flat to charge earbuds too",
+"角度可调70°，放平还能给耳机充电",
+"각도 조절 70°, 수평으로 하면 이어폰도 충전 가능"
+],
+"s0625": [
+"Qi2 up to 15W",
+"Qi2最大15W",
+"Qi2 최대 15W"
+],
+"s0626": [
+"Requires a 25W+ charger, sold separately",
+"需另购25W以上的充电器",
+"25W 이상의 충전기가 별매로 필요"
+],
+"s0627": [
+"Whether you have a charger of 25W or more",
+"是否有25W以上的充电器",
+"25W 이상의 충전기를 가지고 있는지"
+],
+"s0628": [
+"Angle adjusts 70°",
+"角度可调70°",
+"각도 조절 70°"
+],
+"s0629": [
+"Lay it flat to charge earbuds too",
+"放平还能给耳机充电",
+"수평으로 하면 이어폰도 충전 가능"
+],
+"s0630": [
+"Up to 15W (Qi2)",
+"最大15W（Qi2）",
+"최대 15W(Qi2)"
+],
+"s0631": [
+"1 device",
+"1台",
+"1대"
+],
+"s0632": [
+"Sold separately (25W or more required)",
+"需另购（需25W以上）",
+"별매(25W 이상 필요)"
+],
+"s0633": [
+"Requires a charger of 25W or more (sold separately)",
+"需25W以上的充电器（另购）",
+"25W 이상의 충전기 필요(별매)"
+],
+"s0634": [
+"Approx. 152×90×90mm",
+"约152×90×90mm",
+"약 152×90×90mm"
+],
+"s0635": [
+"Slim magnetic pad (Zolo)",
+"薄款磁吸充电板（Zolo）",
+"슬림 마그네틱 패드(Zolo)"
+],
+"s0636": [
+"Slim at approx. 11mm thick and approx. 69g",
+"厚约11mm、约69g的薄款",
+"두께 약 11mm·약 69g의 슬림형"
+],
+"s0637": [
+"Built-in cable, approx. 1.5m",
+"一体式约1.5m线缆",
+"약 1.5m 케이블 일체형"
+],
+"s0638": [
+"Requires a 20W+ USB-C charger, sold separately (set with charger etc.: 4,990 yen)",
+"需另购20W以上的USB-C充电器（含充电器等的套装为4,990日元）",
+"20W 이상의 USB-C 충전기가 별매로 필요(충전기 등 세트는 4,990엔)"
+],
+"s0639": [
+"Not compatible with iPhone 16e",
+"不支持iPhone 16e",
+"iPhone 16e는 미지원"
+],
+"s0640": [
+"Your iPhone model (16e not supported)",
+"您的iPhone机型（不支持16e）",
+"iPhone 기종(16e는 미지원)"
+],
+"s0641": [
+"Whether you have a USB-C charger of 20W or more",
+"是否有20W以上的USB-C充电器",
+"20W 이상의 USB-C 충전기를 가지고 있는지"
+],
+"s0642": [
+"Slim, approx. 11mm",
+"薄款约11mm",
+"슬림 약 11mm"
+],
+"s0643": [
+"Built-in cable, approx. 1.5m",
+"一体式约1.5m线缆",
+"약 1.5m 케이블 일체형"
+],
+"s0644": [
+"Sold separately (20W or more required)",
+"需另购（需20W以上）",
+"별매(20W 이상 필요)"
+],
+"s0645": [
+"Requires a USB-C charger of 20W or more (sold separately)",
+"需20W以上的USB-C充电器（另购）",
+"20W 이상의 USB-C 충전기 필요(별매)"
+],
+"s0646": [
+"Approx. 60×60×11mm",
+"约60×60×11mm",
+"약 60×60×11mm"
+],
+"s0647": [
+"Approx. 69g",
+"约69g",
+"약 69g"
+],
+"s0648": [
+"Single item / Black",
+"单品／黑色",
+"단품 / 블랙"
+],
+"s0649": [
+"Single item / White",
+"单品／白色",
+"단품 / 화이트"
+],
+"s0650": [
+"Set / Black",
+"套装／黑色",
+"세트 / 블랙"
+]
+}

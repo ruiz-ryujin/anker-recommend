@@ -6,7 +6,7 @@ const { webkit } = require('/home/hatch/workspace/anker-quiz/build/tools/node_mo
 const AXE = fs.readFileSync('/home/hatch/workspace/tools/axetest/node_modules/axe-core/axe.min.js', 'utf8');
 const APP = path.resolve(__dirname, '..');
 const OUT = path.join(APP, 'shots');
-const PORT = 4318;
+const PORT = 4328;
 const BASE = `http://127.0.0.1:${PORT}/`;
 
 const SCENES = [

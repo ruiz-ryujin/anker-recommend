@@ -1,0 +1,652 @@
+{
+"s0261": [
+"2 USB-C ports for fast-charging 2 devices at once",
+"2个USB-C口，可同时为2台设备快充",
+"USB-C 2포트로 2대 동시 고속 충전"
+],
+"s0262": [
+"2 USB PD ports fast-charge 2 devices at once (27W + 20W)",
+"2个USB PD接口，可同时为2台设备快充（27W＋20W）",
+"USB PD 지원 포트 2개로 2대 동시 고속 충전(27W＋20W)"
+],
+"s0263": [
+"Up to 45W from a single port",
+"单口最大45W",
+"단일 포트는 최대 45W"
+],
+"s0264": [
+"No USB-A port",
+"没有USB-A接口",
+"USB-A 포트 없음"
+],
+"s0265": [
+"Whether your cable is USB-C",
+"您的线缆是否为USB-C",
+"가지고 계신 케이블이 USB-C인지"
+],
+"s0266": [
+"Fast-charges 2 devices at once",
+"可同时为2台设备快充",
+"2대 동시 고속 충전"
+],
+"s0267": [
+"Up to 45W single port / 2 ports: 27W + 20W (47W total)",
+"单口最大45W／2口同时27W＋20W（合计47W）",
+"단일 포트 최대 45W／2포트 시 27W＋20W(합계 47W)"
+],
+"s0268": [
+"USB PD ports×2",
+"USB PD接口×2",
+"USB PD 지원 포트×2"
+],
+"s0269": [
+"Approx. 53×35×35mm",
+"约53×35×35mm",
+"약 53×35×35mm"
+],
+"s0270": [
+"Approx. 87g",
+"约87g",
+"약 87g"
+],
+"s0271": [
+"Blue",
+"蓝色",
+"블루"
+],
+"s0272": [
+"Travel adapter / power strip usable in 200+ countries and regions",
+"可在200多个国家和地区使用的海外通用插座型",
+"200개 이상의 국가·지역에서 쓸 수 있는 해외 대응 멀티탭형"
+],
+"s0273": [
+"Works in 200+ countries and regions (Type A, C, G)",
+"支持200多个国家和地区（A、C、G型）",
+"200개 이상의 국가·지역(A·C·G 타입) 대응"
+],
+"s0274": [
+"AC outlet plus 4 USB ports for up to 5 devices",
+"插座口加4个USB口，最多5台",
+"콘센트 구멍과 USB 4포트로 최대 5대"
+],
+"s0275": [
+"Automatic overcurrent cutoff",
+"过电流自动切断",
+"과전류 자동 차단"
+],
+"s0276": [
+"No voltage conversion (check that your device supports 100–240V)",
+"无变压功能（需确认设备是否支持100～240V）",
+"변압 기능 없음(기기가 100~240V 대응인지 확인 필요)"
+],
+"s0277": [
+"Using multiple USB ports: up to 15W total",
+"同时使用多个USB口时合计最大15W",
+"USB 여러 개 사용 시 합계 최대 15W"
+],
+"s0278": [
+"USB-C is up to 20W, not enough for a laptop PC",
+"USB-C最大20W，不足以给笔记本电脑（PC）充电",
+"USB-C는 최대 20W로 노트북 PC에는 부족"
+],
+"s0279": [
+"The outlet type at your destination (Type A, C or G)",
+"目的地的插座类型（是否为A、C、G型）",
+"목적지 콘센트 모양(A·C·G 타입인지)"
+],
+"s0280": [
+"Whether the device you plug in supports 100–240V",
+"所插设备是否支持100～240V",
+"꽂을 기기가 100~240V 대응인지"
+],
+"s0281": [
+"200+ countries and regions (Type A, C, G)",
+"200多个国家和地区（A、C、G型）",
+"200개 이상의 국가·지역(A·C·G 타입)"
+],
+"s0282": [
+"No voltage conversion (check device supports 100–240V)",
+"无变压功能（需确认设备是否支持100～240V）",
+"변압 기능 없음(기기가 100~240V 대응인지 확인 필요)"
+],
+"s0283": [
+"USB-C single port up to 20W (multiple USB: up to 15W total)",
+"USB-C单口最大20W（多个USB同时使用时合计最大15W）",
+"USB-C 단일 포트 최대 20W(USB 여러 개 사용 시 합계 최대 15W)"
+],
+"s0284": [
+"AC outlet×1, USB-C×2, USB-A×2 (up to 5 devices at once)",
+"AC插口×1、USB-C×2、USB-A×2（最多同时5台）",
+"AC 콘센트×1, USB-C×2, USB-A×2(최대 5대 동시)"
+],
+"s0285": [
+"200+ countries and regions",
+"200多个国家和地区",
+"200개 이상의 국가·지역"
+],
+"s0286": [
+"Approx. 86×51×31mm",
+"约86×51×31mm",
+"약 86×51×31mm"
+],
+"s0287": [
+"Approx. 128g",
+"约128g",
+"약 128g"
+],
+"s0288": [
+"45W charger with a 1.8m USB-C cable",
+"附带1.8m USB-C线的45W充电器",
+"1.8m USB-C 케이블이 포함된 45W 충전기"
+],
+"s0289": [
+"USB-C & USB-C cable (1.8m) included",
+"附带USB-C & USB-C线（1.8m）",
+"USB-C & USB-C 케이블(1.8m) 동봉"
+],
+"s0290": [
+"Up to 45W (PPS supported), works with MacBook Air",
+"最大45W（支持PPS），也支持MacBook Air",
+"최대 45W(PPS 지원)로 MacBook Air에도 대응"
+],
+"s0291": [
+"Light at approx. 60g",
+"约60g，很轻",
+"약 60g으로 가벼움"
+],
+"s0292": [
+"Number of ports and simultaneous charging of multiple devices not listed",
+"未注明接口数量，也未注明可同时为多台充电",
+"포트 수 기재가 없고 여러 대 동시 충전도 기재 없음"
+],
+"s0293": [
+"USB-C & USB-C cable (1.8m) included",
+"附带USB-C & USB-C线（1.8m）",
+"USB-C & USB-C 케이블(1.8m) 동봉"
+],
+"s0294": [
+"Works with MacBook Air",
+"也支持MacBook Air",
+"MacBook Air에도 대응"
+],
+"s0295": [
+"Up to 45W (PPS supported)",
+"最大45W（支持PPS）",
+"최대 45W(PPS 지원)"
+],
+"s0296": [
+"Included",
+"附带",
+"동봉"
+],
+"s0297": [
+"Approx. 37×33×32mm",
+"约37×33×32mm",
+"약 37×33×32mm"
+],
+"s0298": [
+"Approx. 60g",
+"约60g",
+"약 60g"
+],
+"s0299": [
+"65W that fast-charges laptop PCs too",
+"也能给笔记本电脑（PC）快充的65W",
+"노트북 PC도 고속 충전 가능한 65W"
+],
+"s0300": [
+"Up to 65W, fast-charges MacBooks and PD-compatible Windows PCs",
+"最大65W，可为MacBook和支持PD的Windows PC快充",
+"최대 65W로 MacBook과 PD 지원 Windows PC도 고속 충전"
+],
+"s0301": [
+"Cable included is not listed",
+"未注明是否附带线缆",
+"케이블 동봉 기재 없음"
+],
+"s0302": [
+"The output (W) your laptop PC needs",
+"笔记本电脑（PC）所需的功率（W数）",
+"노트북 PC에 필요한 출력(W 수)"
+],
+"s0303": [
+"Uses Anker GaN II",
+"采用Anker GaN II",
+"Anker GaN II 채용"
+],
+"s0304": [
+"Fast-charges MacBooks and PD-compatible Windows PCs",
+"可为MacBook和支持PD的Windows PC快充",
+"MacBook과 PD 지원 Windows PC도 고속 충전"
+],
+"s0305": [
+"Up to 65W",
+"最大65W",
+"최대 65W"
+],
+"s0306": [
+"Approx. 44×42×36mm",
+"约44×42×36mm",
+"약 44×42×36mm"
+],
+"s0307": [
+"Approx. 112g",
+"约112g",
+"약 112g"
+],
+"s0308": [
+"Travel-ready all-in-one charger, up to 100W, 4 devices at once",
+"海外通用、最大100W、可同时充4台的万能充电器",
+"해외 대응·최대 100W·4대 동시의 만능 충전기"
+],
+"s0309": [
+"Up to 100W, 4 devices at once — charges laptop PCs and more together",
+"最大100W、可同时充4台，连笔记本电脑（PC）一起充",
+"최대 100W·4대 동시로 노트북 PC도 함께 충전"
+],
+"s0310": [
+"Built-in display",
+"带显示屏",
+"디스플레이 탑재"
+],
+"s0311": [
+"Does not support Type I outlets (e.g. Australia)",
+"不支持澳大利亚等地的I型插座",
+"호주 등의 I 타입은 미지원"
+],
+"s0312": [
+"Fairly heavy at approx. 262g",
+"约262g，偏重",
+"약 262g으로 무거운 편"
+],
+"s0313": [
+"The outlet type at your destination (Type I not supported)",
+"目的地的插座类型（不支持I型）",
+"목적지 콘센트 모양(I 타입은 미지원)"
+],
+"s0314": [
+"Built-in display",
+"配备显示屏",
+"디스플레이 탑재"
+],
+"s0315": [
+"Type I (e.g. Australia) not supported",
+"不支持澳大利亚等地的I型",
+"호주 등의 I 타입은 미지원"
+],
+"s0316": [
+"Up to 100W",
+"最大100W",
+"최대 100W"
+],
+"s0317": [
+"USB-C×3, USB-A×1 (up to 4 devices at once)",
+"USB-C×3、USB-A×1（最多同时4台）",
+"USB-C×3, USB-A×1(최대 4대 동시)"
+],
+"s0318": [
+"Approx. 95×50×40mm",
+"约95×50×40mm",
+"약 95×50×40mm"
+],
+"s0319": [
+"Approx. 262g",
+"约262g",
+"약 262g"
+],
+"s0320": [
+"Dark Gray",
+"深灰色",
+"다크 그레이"
+],
+"s0321": [
+"Ultra-compact 20W for 1 phone",
+"适合1部手机的超小型20W",
+"스마트폰 1대용 초소형 20W"
+],
+"s0322": [
+"Ultra-compact at approx. 30×30×30mm and approx. 34g",
+"约30×30×30mm、约34g的超小型",
+"약 30×30×30mm·약 34g의 초소형"
+],
+"s0323": [
+"Wide range of colors",
+"颜色选择丰富",
+"색상 구성이 다양함"
+],
+"s0324": [
+"Lowest price range",
+"价格最便宜的档位",
+"가장 저렴한 가격대"
+],
+"s0325": [
+"Plug does not fold",
+"插脚不可折叠",
+"플러그는 접을 수 없음"
+],
+"s0326": [
+"Only 1 USB-C port",
+"只有1个USB-C口",
+"USB-C 1포트뿐"
+],
+"s0327": [
+"Ultra-compact",
+"超小型",
+"초소형"
+],
+"s0328": [
+"Plug does not fold",
+"插脚不可折叠",
+"플러그 접이 불가"
+],
+"s0329": [
+"Up to 20W",
+"最大20W",
+"최대 20W"
+],
+"s0330": [
+"No (does not fold)",
+"无（不可折叠）",
+"없음(접이 불가)"
+],
+"s0331": [
+"Approx. 30×30×30mm",
+"约30×30×30mm",
+"약 30×30×30mm"
+],
+"s0332": [
+"Approx. 34g",
+"约34g",
+"약 34g"
+],
+"s0333": [
+"Purple",
+"紫色",
+"퍼플"
+],
+"s0334": [
+"Pink",
+"粉色",
+"핑크"
+],
+"s0335": [
+"Grayish Blue",
+"灰蓝色",
+"그레이시 블루"
+],
+"s0336": [
+"Compact 30W for phones and tablets",
+"适合手机和平板的小型30W",
+"스마트폰·태블릿용 소형 30W"
+],
+"s0337": [
+"Up to 30W (PPS supported) at approx. 40g",
+"最大30W（支持PPS），约40g",
+"최대 30W(PPS 지원)에 약 40g"
+],
+"s0338": [
+"Up to 30W (PPS supported)",
+"最大30W（支持PPS）",
+"최대 30W(PPS 지원)"
+],
+"s0339": [
+"Approx. 36×29×29mm",
+"约36×29×29mm",
+"약 36×29×29mm"
+],
+"s0340": [
+"Approx. 40g",
+"约40g",
+"약 40g"
+],
+"s0341": [
+"Green",
+"绿色",
+"그린"
+],
+"s0342": [
+"Palm-size 30W (Zolo)",
+"掌心大小的30W（Zolo）",
+"손바닥 크기의 30W(Zolo)"
+],
+"s0343": [
+"Compact enough to fit in your palm",
+"可握在掌心的小巧尺寸",
+"손바닥에 들어가는 컴팩트 사이즈"
+],
+"s0344": [
+"4 colors",
+"4种颜色",
+"4가지 색상"
+],
+"s0345": [
+"Size not listed on the official page",
+"官方页面未注明尺寸",
+"공식 페이지에 크기 기재 없음"
+],
+"s0346": [
+"Approx. 49g",
+"约49g",
+"약 49g"
+],
+"s0347": [
+"Compact 20W with GaN (Zolo)",
+"采用GaN的小型20W（Zolo）",
+"GaN 탑재 소형 20W(Zolo)"
+],
+"s0348": [
+"Compact GaN design (approx. 36×32×32mm)",
+"采用GaN的小巧设计（约36×32×32mm）",
+"GaN 탑재 컴팩트 설계(약 36×32×32mm)"
+],
+"s0349": [
+"Weight not listed on the official page",
+"官方页面未注明重量",
+"공식 페이지에 무게 기재 없음"
+],
+"s0350": [
+"Compact GaN design",
+"采用GaN的小巧设计",
+"GaN 탑재 컴팩트 설계"
+],
+"s0351": [
+"Approx. 36×32×32mm",
+"约36×32×32mm",
+"약 36×32×32mm"
+],
+"s0352": [
+"35W with a retractable USB-C cable",
+"带伸缩式USB-C线的35W",
+"릴형 USB-C 케이블이 달린 35W"
+],
+"s0353": [
+"Built-in retractable USB-C cable (approx. 70cm), so no cable to carry",
+"一体式约70cm伸缩USB-C线，无需另带线缆",
+"약 70cm 릴형 USB-C 케이블 일체형이라 케이블을 들고 다닐 필요 없음"
+],
+"s0354": [
+"Also has a USB-C port for charging 2 devices at once",
+"另有USB-C口，可同时充2台",
+"USB-C 포트도 있어 2대 동시 충전"
+],
+"s0355": [
+"35W total even with 2 devices",
+"同时充2台时合计也是35W",
+"2대 동시에도 합계 35W"
+],
+"s0356": [
+"Approx. 110g, heavier than standalone chargers of similar output",
+"约110g，比同功率的普通充电器重",
+"약 110g으로 같은 출력대 단독 충전기보다 무거움"
+],
+"s0357": [
+"Whether the device you charge has a USB-C port",
+"所充设备的接口是否为USB-C",
+"충전할 기기의 단자가 USB-C인지"
+],
+"s0358": [
+"Built-in cable",
+"一体式线缆",
+"케이블 일체형"
+],
+"s0359": [
+"Up to 35W (35W total with 2 ports)",
+"最大35W（2口同时也合计35W）",
+"최대 35W(2포트 시에도 합계 35W)"
+],
+"s0360": [
+"Retractable USB-C cable (approx. 70cm)×1, USB-C×1",
+"伸缩式USB-C线（约70cm）×1、USB-C×1",
+"릴형 USB-C 케이블(약 70cm)×1, USB-C×1"
+],
+"s0361": [
+"Built-in",
+"一体式",
+"일체형"
+],
+"s0362": [
+"Approx. 61×48×30mm",
+"约61×48×30mm",
+"약 61×48×30mm"
+],
+"s0363": [
+"Approx. 110g",
+"约110g",
+"약 110g"
+],
+"s0364": [
+"100W 3-port with display (cable included)",
+"带屏幕的100W 3口充电器（附带线缆）",
+"화면 탑재·100W 3포트(케이블 동봉)"
+],
+"s0365": [
+"Up to 100W single port, for laptop PCs too",
+"单口最大100W，也适用于笔记本电脑（PC）",
+"단일 포트 최대 100W로 노트북 PC에도"
+],
+"s0366": [
+"Touch display shows output and temperature",
+"触控屏可查看输出功率和温度",
+"터치 조작 모니터로 출력·온도 확인 가능"
+],
+"s0367": [
+"USB-C×2 + USB-A×1, foldable plug",
+"USB-C×2＋USB-A×1，折叠插脚",
+"USB-C×2＋USB-A×1, 접이식 플러그"
+],
+"s0368": [
+"Fairly heavy at approx. 220g",
+"约220g，偏重",
+"약 220g으로 무거운 편"
+],
+"s0369": [
+"Price differs by color (Silver 5,990 yen / Dark Gray 9,990 yen)",
+"不同颜色价格不同（银色5,990日元／深灰色9,990日元）",
+"색상에 따라 가격이 다름(실버 5,990엔／다크 그레이 9,990엔)"
+],
+"s0370": [
+"Color (prices differ)",
+"颜色（价格不同）",
+"색상(가격이 다름)"
+],
+"s0371": [
+"Touch display (shows output and temperature)",
+"触控屏（显示输出功率和温度）",
+"터치 조작 모니터(출력·온도 표시)"
+],
+"s0372": [
+"Low-current mode",
+"低电流模式",
+"저전류 모드"
+],
+"s0373": [
+"Up to 100W single port",
+"单口最大100W",
+"단일 포트 최대 100W"
+],
+"s0374": [
+"USB-C×2, USB-A×1",
+"USB-C×2、USB-A×1",
+"USB-C×2, USB-A×1"
+],
+"s0375": [
+"Approx. 69×55×34mm",
+"约69×55×34mm",
+"약 69×55×34mm"
+],
+"s0376": [
+"Approx. 220g",
+"约220g",
+"약 220g"
+],
+"s0377": [
+"Silver",
+"银色",
+"실버"
+],
+"s0378": [
+"100W 3-port with cable included (Nano II)",
+"附带线缆的100W 3口充电器（Nano II）",
+"케이블 동봉 100W·3포트(Nano II)"
+],
+"s0379": [
+"Up to 100W, charges 3 devices at once",
+"最大100W，可同时充3台",
+"최대 100W, 3대 동시 충전"
+],
+"s0380": [
+"USB-C cable (approx. 1.5m) included",
+"附带USB-C线（约1.5m）",
+"USB-C 케이블(약 1.5m) 동봉"
+],
+"s0381": [
+"Up to 93W total when using all 3 ports",
+"3口同时使用时合计最大93W",
+"3포트 동시 사용 시 합계 최대 93W"
+],
+"s0382": [
+"Fairly heavy at approx. 217g",
+"约217g，偏重",
+"약 217g으로 무거운 편"
+],
+"s0383": [
+"Charges 3 devices at once",
+"可同时充3台",
+"3대 동시 충전"
+],
+"s0384": [
+"Up to 100W (3 ports: up to 93W total)",
+"最大100W（3口同时合计最大93W）",
+"최대 100W(3포트 시 합계 최대 93W)"
+],
+"s0385": [
+"Approx. 67×57×32mm",
+"约67×57×32mm",
+"약 67×57×32mm"
+],
+"s0386": [
+"Approx. 217g (charger)",
+"约217g（充电器）",
+"약 217g(충전기)"
+],
+"s0387": [
+"140W 4-port, fast for laptop PCs too",
+"140W 4口，笔记本电脑（PC）也能快充",
+"140W·4포트로 노트북 PC도 고속으로"
+],
+"s0388": [
+"Up to 140W single port: 16-inch MacBook Pro to 50% in 30 min",
+"单口最大140W，16英寸MacBook Pro 30分钟充至50%",
+"단일 포트 최대 140W로 16인치 MacBook Pro를 30분에 50%"
+],
+"s0389": [
+"USB-C×3 + USB-A×1 for 4 devices at once",
+"USB-C×3＋USB-A×1，可同时充4台",
+"USB-C×3＋USB-A×1로 4대 동시"
+],
+"s0390": [
+"USB-C cable (approx. 1.5m) included, with display",
+"附带USB-C线（约1.5m），带显示屏",
+"USB-C 케이블(약 1.5m) 동봉·디스플레이 탑재"
+]
+}

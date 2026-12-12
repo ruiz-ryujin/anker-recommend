@@ -1,6 +1,8 @@
 @layer components {
   .wrap { display: grid; gap: var(--space-1); }
-  .price { display: flex; align-items: baseline; gap: var(--space-1); font-weight: var(--fw-num); line-height: 1.2; font-feature-settings: "palt"; }
+  .price { display: flex; flex-wrap: wrap; column-gap: var(--space-1); row-gap: 0; align-items: baseline; font-weight: var(--fw-num); line-height: 1.2; font-feature-settings: "palt"; }
+  /* 細い列（比較2件など）でも「from」「¥5,990」「incl. tax」の途中で折れない。入らない時は語ごと次の行へ */
+  .price > span { white-space: nowrap; overflow-wrap: normal; }
   .lg .price { font-size: var(--fs-display); }
   .md .price { font-size: var(--fs-title); }
   .sm .price { font-size: var(--fs-choice); font-weight: var(--fw-bold); }

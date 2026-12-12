@@ -1,0 +1,652 @@
+{
+"s1431": [
+"No telephoto lens; microSD sold separately",
+"没有长焦镜头，microSD卡需另购",
+"망원 렌즈 없음·microSD는 별매"
+],
+"s1432": [
+"Outdoor light-integrated 4K camera (Wall Light Cam S4)",
+"室外灯一体式4K摄像头（Wall Light Cam S4）",
+"실외 조명 일체형·4K(Wall Light Cam S4)"
+],
+"s1433": [
+"Built-in motion-sensor light, up to 4K",
+"感应灯一体式，最高4K",
+"센서 라이트 일체형으로 최대 4K"
+],
+"s1434": [
+"Built-in solar (can be mounted separately with an extension cable)",
+"搭载太阳能板（可用延长线分离安装）",
+"태양광 탑재(연장 케이블로 분리 설치 가능)"
+],
+"s1435": [
+"32GB built in",
+"本体内置32GB",
+"본체 32GB 내장"
+],
+"s1436": [
+"29,990 yen",
+"29,990日元",
+"29,990엔"
+],
+"s1437": [
+"Battery approx. 60 days",
+"电池约60天",
+"배터리 약 60일"
+],
+"s1438": [
+"Outdoor (built-in motion-sensor light)",
+"室外（感应灯一体）",
+"실외(센서 라이트 일체형)"
+],
+"s1439": [
+"Built-in (can be mounted separately with an extension cable)",
+"搭载（可用延长线分离安装）",
+"탑재(연장 케이블로 분리 설치 가능)"
+],
+"s1440": [
+"32GB built in",
+"本体内置32GB",
+"본체 내장 32GB"
+],
+"s1441": [
+"Stores camera footage with no monthly fee (HomeBase S380)",
+"无需月费即可存储摄像头录像（HomeBase S380）",
+"카메라 영상을 월정액 없이 저장(HomeBase S380)"
+],
+"s1442": [
+"Stores camera footage locally (no monthly fee)",
+"本地存储摄像头录像（无需月费）",
+"카메라 영상 로컬 저장(월정액 불필요)"
+],
+"s1443": [
+"Up to 16TB with an added HDD / SSD",
+"加装HDD／SSD最大16TB",
+"HDD／SSD 추가 시 최대 16TB"
+],
+"s1444": [
+"Face recognition, links multiple cameras",
+"人脸识别、多台摄像头联动",
+"얼굴 인식·여러 카메라 연동"
+],
+"s1445": [
+"Can't record on its own (compatible camera required)",
+"无法单独拍摄（需要对应的摄像头）",
+"단독으로는 촬영 불가(대응 카메라 필요)"
+],
+"s1446": [
+"Price differs by storage (16GB 29,990 yen / 64GB 34,990 yen)",
+"不同容量价格不同（16GB 29,990日元／64GB 34,990日元）",
+"용량에 따라 가격이 다름(16GB 29,990엔／64GB 34,990엔)"
+],
+"s1447": [
+"Whether your cameras are compatible",
+"您的摄像头是否兼容",
+"가지고 계신 카메라가 대응하는지"
+],
+"s1448": [
+"Local storage of camera footage (no monthly fee)",
+"本地存储摄像头录像（无需月费）",
+"카메라 영상 로컬 저장(월정액 불필요)"
+],
+"s1449": [
+"16GB (up to 16TB with an added HDD/SSD)",
+"16GB（加装HDD/SSD最大16TB）",
+"16GB(HDD/SSD 추가 시 최대 16TB)"
+],
+"s1450": [
+"8-inch screen for viewing camera footage (Smart Display E10)",
+"查看摄像头画面的8英寸屏幕（Smart Display E10）",
+"카메라 영상을 보는 8인치 화면(Smart Display E10)"
+],
+"s1451": [
+"Shows up to 4 camera feeds on 8 inches",
+"8英寸屏幕最多同时显示4路摄像头画面",
+"8인치로 카메라 영상을 최대 4개 표시"
+],
+"s1452": [
+"Battery up to 24 hours; portable / wall-mountable",
+"电池最长24小时，可携带／壁挂",
+"배터리 최대 24시간·휴대／벽걸이"
+],
+"s1453": [
+"Price differs by storage (8GB 34,990 yen / 64GB 37,990 yen)",
+"不同容量价格不同（8GB 34,990日元／64GB 37,990日元）",
+"용량에 따라 가격이 다름(8GB 34,990엔／64GB 37,990엔)"
+],
+"s1454": [
+"Portable / wall-mounted",
+"可携带／壁挂",
+"휴대／벽걸이"
+],
+"s1455": [
+"64GB built in (expandable to 512GB with microSD)",
+"内置64GB（可用microSD扩展至512GB）",
+"내장 64GB(microSD로 512GB까지 확장 가능)"
+],
+"s1456": [
+"Full HD for indoor/outdoor with magnetic mounting (C35)",
+"室内外均可、磁吸安装的全高清（Full HD）摄像头（C35）",
+"실내외 OK·마그네틱 장착 풀HD(C35)"
+],
+"s1457": [
+"For outdoor or indoor use, mounts magnetically",
+"室外室内均可，磁吸安装",
+"실외·실내 모두, 마그네틱으로 장착"
+],
+"s1458": [
+"Color night vision, IP67",
+"彩色夜视，IP67",
+"컬러 나이트 비전·IP67"
+],
+"s1459": [
+"9,990 yen",
+"9,990日元",
+"9,990엔"
+],
+"s1460": [
+"No solar, fixed",
+"无太阳能板，固定式",
+"태양광 없음·고정식"
+],
+"s1461": [
+"Outdoor / indoor (fixed, magnetic mounting)",
+"室外、室内（固定式、磁吸安装）",
+"실외·실내(고정식·마그네틱 장착)"
+],
+"s1462": [
+"microSD up to 256GB",
+"microSD最大256GB",
+"microSD 최대 256GB"
+],
+"s1463": [
+"Wired, no charging needed, indoor/outdoor, auto-tracking (C31)",
+"有线供电无需充电，室内外均可，自动追踪（C31）",
+"유선이라 충전 불필요·실내외·자동 추적(C31)"
+],
+"s1464": [
+"Wired (AC adapter), so no charging hassle",
+"有线（AC适配器）供电，无需充电",
+"유선(AC 어댑터)이라 충전 수고가 없음"
+],
+"s1465": [
+"Outdoor or indoor, pan/tilt and auto-tracking",
+"室外室内均可，云台转动、自动追踪",
+"실외·실내 모두, 회전·자동 추적"
+],
+"s1466": [
+"Color night vision, works with HomeBase S380",
+"彩色夜视，支持HomeBase S380",
+"컬러 나이트 비전·HomeBase S380 대응"
+],
+"s1467": [
+"Needs power at the installation spot; microSD sold separately",
+"安装位置需要电源，microSD卡需另购",
+"설치 장소에 전원 필요·microSD는 별매"
+],
+"s1468": [
+"Whether there's power (an outlet) at the installation spot",
+"安装位置是否有电源（插座）",
+"설치 장소에 전원(콘센트)이 있는지"
+],
+"s1469": [
+"Outdoor / indoor",
+"室外、室内",
+"실외·실내"
+],
+"s1470": [
+"Wired (AC adapter)",
+"有线（AC适配器）",
+"유선(AC 어댑터)"
+],
+"s1471": [
+"microSD up to 256GB (sold separately)",
+"microSD最大256GB（另购）",
+"microSD 최대 256GB(별매)"
+],
+"s1472": [
+"Outdoor 2K with pan/tilt and included solar (C37)",
+"室外云台转动＋附带太阳能板的2K摄像头（C37）",
+"실외·회전＋태양광 포함 2K(C37)"
+],
+"s1473": [
+"360° horizontal / 90° vertical pan/tilt, auto-tracking",
+"水平360°／垂直90°转动、自动追踪",
+"수평 360°／수직 90° 회전·자동 추적"
+],
+"s1474": [
+"Solar panel included (can be mounted separately)",
+"附带太阳能板（可分离安装）",
+"태양광 패널 포함(분리 설치 가능)"
+],
+"s1475": [
+"Don't confuse it with the separate product \"eufyCam C37 4K\"",
+"请勿与另一款商品“eufyCam C37 4K”混淆",
+"별개 상품인 'eufyCam C37 4K'와 혼동하지 않기"
+],
+"s1476": [
+"Difference from the 4K version (a separate product)",
+"与4K版（另一款商品）的区别",
+"4K판(별개 상품)과의 차이"
+],
+"s1477": [
+"360° horizontal / 90° vertical, auto-tracking",
+"水平360°／垂直90°、自动追踪",
+"수평 360°／수직 90°·자동 추적"
+],
+"s1478": [
+"Included (can be mounted separately)",
+"附带（可分离安装）",
+"포함(분리 설치 가능)"
+],
+"s1479": [
+"Indoor 4K with color at night (Indoor Cam E30)",
+"室内4K，夜间也是彩色（Indoor Cam E30）",
+"실내·4K로 밤에도 컬러(Indoor Cam E30)"
+],
+"s1480": [
+"Indoor 4K, color even at night",
+"室内用4K，夜间也是彩色画面",
+"실내용 4K·밤에도 컬러"
+],
+"s1481": [
+"Works with HomeBase S380",
+"支持HomeBase S380",
+"HomeBase S380 대응"
+],
+"s1482": [
+"Up to 33W, just right for 1 phone",
+"最大33W，正适合1部手机",
+"스마트폰 1대에 딱 맞는 최대 33W"
+],
+"s1483": [
+"Up to 45W, just right for 1 phone",
+"最大45W，正适合1部手机",
+"스마트폰 1대에 딱 맞는 최대 45W"
+],
+"s1484": [
+"Up to 20W, just right for 1 phone",
+"最大20W，正适合1部手机",
+"스마트폰 1대에 딱 맞는 최대 20W"
+],
+"s1485": [
+"Up to 30W, just right for 1 phone",
+"最大30W，正适合1部手机",
+"스마트폰 1대에 딱 맞는 최대 30W"
+],
+"s1486": [
+"Up to 35W, just right for 1 phone",
+"最大35W，正适合1部手机",
+"스마트폰 1대에 딱 맞는 최대 35W"
+],
+"s1487": [
+"2 ports for charging at the same time",
+"2个接口可同时充电",
+"2포트로 동시에 충전 가능"
+],
+"s1488": [
+"5 ports for charging at the same time",
+"5个接口可同时充电",
+"5포트로 동시에 충전 가능"
+],
+"s1489": [
+"4 ports for charging at the same time",
+"4个接口可同时充电",
+"4포트로 동시에 충전 가능"
+],
+"s1490": [
+"3 ports for charging at the same time",
+"3个接口可同时充电",
+"3포트로 동시에 충전 가능"
+],
+"s1491": [
+"6 ports for charging at the same time",
+"6个接口可同时充电",
+"6포트로 동시에 충전 가능"
+],
+"s1492": [
+"Up to 45W single port, for laptop PCs too",
+"单口最大45W，也适用于笔记本电脑（PC）",
+"단일 포트 최대 45W로 노트북 PC에도"
+],
+"s1493": [
+"Up to 65W single port, for laptop PCs too",
+"单口最大65W，也适用于笔记本电脑（PC）",
+"단일 포트 최대 65W로 노트북 PC에도"
+],
+"s1494": [
+"Up to 140W single port, for laptop PCs too",
+"单口最大140W，也适用于笔记本电脑（PC）",
+"단일 포트 최대 140W로 노트북 PC에도"
+],
+"s1495": [
+"Up to 67W single port, for laptop PCs too",
+"单口最大67W，也适用于笔记本电脑（PC）",
+"단일 포트 최대 67W로 노트북 PC에도"
+],
+"s1496": [
+"Up to 100W single port, for high-power laptop PCs too",
+"单口最大100W，也适用于高功率笔记本电脑（PC）",
+"단일 포트 최대 100W로 고출력 노트북 PC에도"
+],
+"s1497": [
+"Up to 140W single port, for high-power laptop PCs too",
+"单口最大140W，也适用于高功率笔记本电脑（PC）",
+"단일 포트 최대 140W로 고출력 노트북 PC에도"
+],
+"s1498": [
+"4 devices at once, up to 100W total",
+"可同时4台，合计最大100W",
+"4대 동시·합계 최대 100W"
+],
+"s1499": [
+"4 devices at once, up to 140W total",
+"可同时4台，合计最大140W",
+"4대 동시·합계 최대 140W"
+],
+"s1500": [
+"4 devices at once, up to 70W total",
+"可同时4台，合计最大70W",
+"4대 동시·합계 최대 70W"
+],
+"s1501": [
+"6 devices at once, up to 200W total",
+"可同时6台，合计最大200W",
+"6대 동시·합계 최대 200W"
+],
+"s1502": [
+"6 devices at once, up to 250W total",
+"可同时6台，合计最大250W",
+"6대 동시·합계 최대 250W"
+],
+"s1503": [
+"Foldable plug, easy to carry",
+"折叠插脚，方便携带",
+"접이식 플러그로 휴대하기 쉬움"
+],
+"s1504": [
+"Fits outlets in 200+ countries and regions (Type A, C, G)",
+"支持200多个国家和地区（A、C、G型）的插座",
+"200개 이상의 국가·지역(A·C·G 타입) 콘센트에 대응"
+],
+"s1505": [
+"Has a USB-A port, so your USB-A cables work too",
+"带USB-A口，现有的USB-A线也能用",
+"USB-A 포트가 있어 가지고 있는 USB-A 케이블도 사용 가능"
+],
+"s1506": [
+"USB-C cable included, ready to use right away",
+"附带USB-C线，买来即可使用",
+"USB-C 케이블 동봉으로 사서 바로 사용 가능"
+],
+"s1507": [
+"Built-in USB-C cable, so no cable to carry",
+"一体式USB-C线，无需另带线缆",
+"USB-C 케이블 일체형이라 케이블을 들고 다닐 필요 없음"
+],
+"s1508": [
+"Plugs straight into Lightning, no cable needed",
+"直接插入Lightning接口，无需线缆",
+"Lightning 단자에 바로 꽂을 수 있어 케이블 불필요"
+],
+"s1509": [
+"Built-in Lightning cable",
+"内置Lightning线",
+"Lightning 케이블 내장"
+],
+"s1510": [
+"USB-C up to 65W, for laptop PCs too",
+"USB-C最大65W，也适用于笔记本电脑（PC）",
+"USB-C 최대 65W로 노트북 PC에도"
+],
+"s1511": [
+"USB-C up to 45W, for laptop PCs too",
+"USB-C最大45W，也适用于笔记本电脑（PC）",
+"USB-C 최대 45W로 노트북 PC에도"
+],
+"s1512": [
+"USB-C up to 100W, for laptop PCs too",
+"USB-C最大100W，也适用于笔记本电脑（PC）",
+"USB-C 최대 100W로 노트북 PC에도"
+],
+"s1513": [
+"USB-C up to 140W, for laptop PCs too",
+"USB-C最大140W，也适用于笔记本电脑（PC）",
+"USB-C 최대 140W로 노트북 PC에도"
+],
+"s1514": [
+"Light at approx. 102g",
+"约102g，很轻",
+"약 102g으로 가벼움"
+],
+"s1515": [
+"Light at approx. 122g",
+"约122g，很轻",
+"약 122g으로 가벼움"
+],
+"s1516": [
+"Light at approx. 140g",
+"约140g，很轻",
+"약 140g으로 가벼움"
+],
+"s1517": [
+"High capacity: 20,000mAh",
+"20,000mAh大容量",
+"20,000mAh의 대용량"
+],
+"s1518": [
+"High capacity: 25,000mAh",
+"25,000mAh大容量",
+"25,000mAh의 대용량"
+],
+"s1519": [
+"High capacity: 20,100mAh",
+"20,100mAh大容量",
+"20,100mAh의 대용량"
+],
+"s1520": [
+"Built-in Lightning connector, no cable needed",
+"一体式Lightning接头，无需线缆",
+"Lightning 단자 일체형으로 케이블 불필요"
+],
+"s1521": [
+"Built-in retractable USB-C cable, pull it out only when needed",
+"一体式伸缩USB-C线，用时拉出即可",
+"릴형 USB-C 케이블 일체형으로 쓸 때만 꺼낼 수 있음"
+],
+"s1522": [
+"Built-in USB-C connector, no cable needed",
+"一体式USB-C接头，无需线缆",
+"USB-C 단자 일체형으로 케이블 불필요"
+],
+"s1523": [
+"Attaches magnetically, wireless up to 15W",
+"磁吸贴合，无线最大15W",
+"마그네틱으로 붙여 무선 최대 15W"
+],
+"s1524": [
+"Attaches magnetically, wireless up to 7.5W",
+"磁吸贴合，无线最大7.5W",
+"마그네틱으로 붙여 무선 최대 7.5W"
+],
+"s1525": [
+"Plug it into an outlet and it becomes a charger while recharging itself",
+"插上插座即成充电器，本体也同时充电",
+"콘센트에 꽂으면 충전기가 되고 본체도 충전됨"
+],
+"s1526": [
+"Approx. 16mm thick",
+"厚约16mm",
+"두께 약 16mm"
+],
+"s1527": [
+"Approx. 8.6mm thick",
+"厚约8.6mm",
+"두께 약 8.6mm"
+],
+"s1528": [
+"Approx. 13mm thick",
+"厚约13mm",
+"두께 약 13mm"
+],
+"s1529": [
+"Display shows remaining charge and more",
+"显示屏可查看剩余电量等",
+"디스플레이로 잔량 등을 확인 가능"
+],
+"s1530": [
+"Charges iPhone, Apple Watch and earbuds — 3 devices at once",
+"iPhone、Apple Watch、耳机3台同时充",
+"iPhone·Apple Watch·이어폰 3대를 동시에"
+],
+"s1531": [
+"Folds up for carrying",
+"可折叠携带",
+"접어서 휴대 가능"
+],
+"s1532": [
+"Mounts on the car's air vent",
+"安装在汽车空调出风口",
+"차량 에어컨 송풍구에 장착"
+],
+"s1533": [
+"Fast: phone up to 25W (Qi2 25W), with cooling",
+"手机最大25W（Qi2 25W），充得快，带散热",
+"스마트폰 최대 25W(Qi2 25W)로 빠름·냉각 탑재"
+],
+"s1534": [
+"Use it upright (works as a stand)",
+"可竖立使用（可当支架）",
+"세운 채로 사용 가능(스탠드가 됨)"
+],
+"s1535": [
+"Charger and cable included",
+"附带充电器和线缆",
+"충전기와 케이블 동봉"
+],
+"s1536": [
+"Imports photos from SD / microSD to iPhone",
+"可将SD、microSD中的照片导入iPhone",
+"SD·microSD 사진을 iPhone으로 가져올 수 있음"
+],
+"s1537": [
+"HDMI 2.1: 4K (120Hz) / 8K (60Hz)",
+"HDMI 2.1：4K（120Hz）／8K（60Hz）",
+"HDMI 2.1로 4K(120Hz)／8K(60Hz)"
+],
+"s1538": [
+"Charges a Prime Power Bank just by setting it down",
+"放上Prime Power Bank即可充电",
+"Prime Power Bank를 올려두기만 하면 충전"
+],
+"s1539": [
+"Clamps to the desktop, no tools needed",
+"无需工具，夹在桌板上固定",
+"공구 없이 책상 상판에 끼워 고정"
+],
+"s1540": [
+"Slim, good for carrying",
+"薄款，便于携带",
+"슬림형으로 휴대에 적합"
+],
+"s1541": [
+"USB up to 70W total",
+"USB合计最大70W",
+"USB 합계 최대 70W"
+],
+"s1542": [
+"USB up to 100W total",
+"USB合计最大100W",
+"USB 합계 최대 100W"
+],
+"s1543": [
+"USB up to 240W total",
+"USB合计最大240W",
+"USB 합계 최대 240W"
+],
+"s1544": [
+"Built-in retractable USB-C cable",
+"内置伸缩式USB-C线",
+"릴형 USB-C 케이블 내장"
+],
+"s1545": [
+"HDMI×2 for dual 4K displays",
+"HDMI×2，支持4K双屏",
+"HDMI×2로 4K 듀얼 디스플레이"
+],
+"s1546": [
+"Thunderbolt 5, up to 120Gbps",
+"Thunderbolt 5，最快120Gbps",
+"Thunderbolt 5로 최대 120Gbps"
+],
+"s1547": [
+"Ultra Noise Cancelling 3.5",
+"超强降噪 3.5",
+"울트라 노이즈 캔슬링 3.5"
+],
+"s1548": [
+"IP55 dust/water resistance",
+"防尘防水IP55",
+"방진 방수 IP55"
+],
+"s1549": [
+"IP57 dust/water resistance",
+"防尘防水IP57",
+"방진 방수 IP57"
+],
+"s1550": [
+"Ear-hook type that goes over the ear, IP55",
+"挂耳式，IP55",
+"귀에 거는 이어훅형·IP55"
+],
+"s1551": [
+"IP54 dust/water resistance",
+"防尘防水IP54",
+"방진 방수 IP54"
+],
+"s1552": [
+"Extendable, angle-adjustable ear hooks, IP68",
+"带可伸缩、调角度的耳挂，IP68",
+"늘이고 각도 조절되는 이어훅 탑재·IP68"
+],
+"s1553": [
+"IPX5 dust/water resistance",
+"防尘防水IPX5",
+"방진 방수 IPX5"
+],
+"s1554": [
+"Mics: 4 mics + AI",
+"麦克风：4个麦克风＋AI",
+"마이크: 4마이크+AI"
+],
+"s1555": [
+"Mics: 4 mics + 2 bone-conduction sensors (with Thus)",
+"麦克风：4个麦克风＋2个骨传导传感器（搭载Thus）",
+"마이크: 4마이크+골전도 센서 2개(Thus 탑재)"
+],
+"s1556": [
+"Mics: 6 mics + bone-conduction sensor",
+"麦克风：6个麦克风＋骨传导传感器",
+"마이크: 6마이크+골전도 센서"
+],
+"s1557": [
+"Mics: 8 mics + bone-conduction sensor",
+"麦克风：8个麦克风＋骨传导传感器",
+"마이크: 8마이크+골전도 센서"
+],
+"s1558": [
+"Mics: 6 mics with AI",
+"麦克风：6个AI麦克风",
+"마이크: 6마이크 AI"
+],
+"s1559": [
+"Open-ear, ears stay uncovered (ear-cuff type)",
+"不堵耳的开放式（耳夹式）",
+"귀를 막지 않는 오픈형(이어커프형)"
+],
+"s1560": [
+"Open-ear, ears stay uncovered (ear-hook type)",
+"不堵耳的开放式（挂耳式）",
+"귀를 막지 않는 오픈형(이어훅형)"
+]
+}

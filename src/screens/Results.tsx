@@ -9,9 +9,11 @@ import { ProductPhoto } from '../components/ProductPhoto.tsx';
 import { Price } from '../components/Price.tsx';
 import { Badges } from '../components/Badges.tsx';
 import { Button } from '../components/Button.tsx';
+import { useI18n, usePack } from '../i18n/LangContext.tsx';
 import s from './Results.module.css';
 
 export function Results({ cat, logic, answers, data }: { cat: Category; logic: CategoryLogic; answers: Answers; data: Catalog }) {
+  const { pack: { t, tx } } = useI18n();
   const out = useMemo(() => recommend(logic, data.products, answers), [logic, data, answers]);
   const byId = useMemo(() => new Map(data.products.map((p) => [p.id, p])), [data]);
   const [sel, setSel] = useState<string[]>(() => out.picks.map((x) => x.p.id));
@@ -24,17 +26,18 @@ export function Results({ cat, logic, answers, data }: { cat: Category; logic: C
   const [top, ...rest] = out.picks;
   return (
     <>
-      <TopBar title={`${cat.name}のおすすめ`} onBack={() => history.back()} onHome={() => go({ name: 'home' })} />
+      <TopBar title={t.resultsTitle(tx(cat.name))} onBack={() => history.back()} onHome={() => go({ name: 'home' })} lang backLabel={t.back} homeLabel={t.toHome} />
       <main className={['page-wide', s.page, out.picks.length ? s.hasBar : ''].join(' ')}>
-        <section aria-label="お客さまの答え" className={s.answers}>
+        <section aria-label={t.answersLabel} className={s.answers}>
           <ul className={s.chips}>
             {qs.map((q) => {
               const o = optionsWithAny(q).find((x) => x.id === answers[q.id]);
+              const v = o ? (o.id === ANY ? t.anyShort : tx(o.label)) : t.unanswered;
               return (
                 <li key={q.id}>
-                  <button type="button" className={s.chip} onClick={() => edit(q.id)} aria-label={`${q.short}：${o?.label ?? '未回答'}（変える）`}>
-                    <span className={s.chipK}>{q.short}</span>
-                    <span className={[s.chipV, o?.id === ANY ? s.muted : ''].join(' ')}>{o ? (o.id === ANY ? '特にない' : o.label) : '未回答'}</span>
+                  <button type="button" className={s.chip} onClick={() => edit(q.id)} aria-label={t.chipEdit(tx(q.short), o ? tx(o.label) : t.unanswered)}>
+                    <span className={s.chipK}>{tx(q.short)}</span>
+                    <span className={[s.chipV, o?.id === ANY ? s.muted : ''].join(' ')}>{v}</span>
                     <Pencil aria-hidden="true" />
                   </button>
                 </li>
@@ -46,36 +49,36 @@ export function Results({ cat, logic, answers, data }: { cat: Category; logic: C
         {out.picks.length === 0 && (
           <section className={s.empty} aria-live="polite">
             <SearchX aria-hidden="true" className={s.emptyIcon} />
-            <h1 className={s.emptyTitle}>この組み合わせに<wbr />合う商品はありません</h1>
+            <h1 className={s.emptyTitle}>{t.emptyTitle[0]}<wbr />{t.emptyTitle[1]}</h1>
             {out.blockers.length > 0 ? (
               <>
-                <p className={s.emptyText}>次の答えを「特にない」に変えると、候補が出ます。</p>
+                <p className={s.emptyText}>{t.emptyHint}</p>
                 <ul className={s.blockers}>
                   {out.blockers.map((b) => (
                     <li key={b.qid}>
                       <Button variant="secondary" block onClick={() => go({ name: 'r', cat: cat.id, answers: { ...answers, [b.qid]: ANY } })}>
-                        {b.ask}「{b.label}」→ 特にない（{b.count}件）
+                        {t.blocker(tx(b.ask), tx(b.label), b.count)}
                       </Button>
                     </li>
                   ))}
                 </ul>
               </>
             ) : (
-              <p className={s.emptyText}>答えを変えて、もう一度しぼってください。</p>
+              <p className={s.emptyText}>{t.emptyRetry}</p>
             )}
-            <Button variant="ghost" icon={<RotateCcw />} onClick={restart}>最初から答え直す</Button>
+            <Button variant="ghost" icon={<RotateCcw />} onClick={restart}>{t.restartFull}</Button>
           </section>
         )}
 
         {out.budgetRelaxed && out.budget !== null && (
-          <p className={s.relaxed} role="status"><Wallet aria-hidden="true" />ご予算（{yen(out.budget)}まで）に収まる商品はありません。条件に合うもののうち、ご予算に近いものを出しています。</p>
+          <p className={s.relaxed} role="status"><Wallet aria-hidden="true" />{t.relaxed(yen(out.budget))}</p>
         )}
 
         {out.cheap && out.picks.length > 0 && (
           <p className={s.relaxed} role="status"><Wallet aria-hidden="true" />
             {out.cheap.of === out.cheap.kept
-              ? `「安め」：条件に合う${out.cheap.of}件を、安いものほど上に出しています。`
-              : `「安め」：条件に合う${out.cheap.of}件のうち、安いほうの${out.cheap.kept}件から、安いものほど上に出しています。`}
+              ? t.cheapAll(out.cheap.of)
+              : t.cheapSome(out.cheap.of, out.cheap.kept)}
           </p>
         )}
 
@@ -84,8 +87,8 @@ export function Results({ cat, logic, answers, data }: { cat: Category; logic: C
             <PickCard pick={top} rank={1} relaxed={out.budgetRelaxed} byId={byId} checked={data.meta.checked}
               selected={sel.includes(top.p.id)} onToggle={() => toggle(top.p.id)} onDetail={() => compare([top.p.id])} hero />
             {rest.length > 0 && (
-              <section className={s.others} aria-label="ほかの候補">
-                <h2 className="sec-label">{out.budgetRelaxed ? 'ほかの候補' : 'ほかの候補（1位との違い）'}</h2>
+              <section className={s.others} aria-label={t.others}>
+                <h2 className="sec-label">{out.budgetRelaxed ? t.others : t.othersDiff}</h2>
                 {rest.map((x, i) => (
                   <PickCard key={x.p.id} pick={x} rank={i + 2} relaxed={out.budgetRelaxed} byId={byId} checked={data.meta.checked}
                     selected={sel.includes(x.p.id)} onToggle={() => toggle(x.p.id)} onDetail={() => compare([x.p.id])} />
@@ -99,9 +102,9 @@ export function Results({ cat, logic, answers, data }: { cat: Category; logic: C
       {out.picks.length > 0 && (
         <div className={s.bottom}>
           <div className={s.bottomInner}>
-            <Button variant="ghost" icon={<RotateCcw />} onClick={restart} className={s.restart}>やり直す</Button>
+            <Button variant="ghost" icon={<RotateCcw />} onClick={restart} className={s.restart}>{t.restart}</Button>
             <Button block icon={<Columns3 />} disabled={sel.length === 0} onClick={() => compare(out.picks.map((x) => x.p.id).filter((id) => sel.includes(id)))}>
-              {sel.length === 0 ? '比べる商品を選んでください' : sel.length === 1 ? '詳しく見る' : `${sel.length}件を比べる`}
+              {sel.length === 0 ? t.selectNone : sel.length === 1 ? t.selectOne : t.selectMany(sel.length)}
             </Button>
           </div>
         </div>
@@ -114,49 +117,50 @@ function PickCard({ pick, rank, relaxed, byId, checked, selected, onToggle, onDe
   pick: Pick; rank: number; relaxed: boolean; byId: Map<string, Product>; checked: string;
   selected: boolean; onToggle: () => void; onDetail: () => void; hero?: boolean;
 }) {
+  const { pack: { t, tx, pn } } = usePack();
   const { p } = pick;
   const addons = p.addons.map((id) => byId.get(id)).filter((x): x is Product => !!x);
-  const label = relaxed ? (rank === 1 ? 'ご予算に最も近い' : `候補 ${rank}`) : rank === 1 ? 'いちばん合う' : `候補 ${rank}`;
+  const label = relaxed ? (rank === 1 ? t.rankClosest : t.rankN(rank)) : rank === 1 ? t.rankBest : t.rankN(rank);
   return (
-    <article className={[s.card, hero ? s.hero : s.compact].join(' ')} aria-label={`${label}：${p.name}`}>
+    <article className={[s.card, hero ? s.hero : s.compact].join(' ')} aria-label={`${label}${t.colon}${pn(p.name)}`}>
       <div className={s.cardHead}>
         <span className={[s.rank, rank === 1 && !relaxed ? s.rank1 : ''].join(' ')}>{label}</span>
-        {pick.overBudget > 0 && <span className={s.over}><Wallet aria-hidden="true" />予算を{yen(pick.overBudget)}超えます</span>}
+        {pick.overBudget > 0 && <span className={s.over}><Wallet aria-hidden="true" />{t.overBudget(yen(pick.overBudget))}</span>}
       </div>
       <div className={s.main}>
-        <ProductPhoto src={p.img ?? undefined} alt={p.name} size={hero ? "lg" : "md"} priority />
+        <ProductPhoto src={p.img ?? undefined} alt={pn(p.name)} size={hero ? "lg" : "md"} priority />
         <div className={s.info}>
-          <h3 className={s.name}>{p.name}</h3>
-          <p className={s.short}>{p.short}</p>
+          <h3 className={s.name}>{pn(p.name)}</h3>
+          <p className={s.short}>{tx(p.short)}</p>
           <Price p={p} size={hero ? 'lg' : 'md'} showVariants={hero} />
           <Badges p={p} checked={checked} />
         </div>
       </div>
       {pick.diffs.length > 0 && (
-        <ul className={s.diffs} aria-label="1位との違い">{pick.diffs.map((d) => <li key={d}>{d}</li>)}</ul>
+        <ul className={s.diffs} aria-label={t.diffsLabel}>{pick.diffs.map((d) => <li key={d}>{tx(d)}</li>)}</ul>
       )}
       <div className={s.block}>
-        <h4 className={s.blockTitle}>おすすめの理由</h4>
+        <h4 className={s.blockTitle}>{t.reasons}</h4>
         <ul className={s.reasons}>
-          {(hero ? pick.reasons : pick.reasons.slice(0, 3)).map((r) => <li key={r}><CircleCheck aria-hidden="true" />{r}</li>)}
+          {(hero ? pick.reasons : pick.reasons.slice(0, 3)).map((r) => <li key={r}><CircleCheck aria-hidden="true" />{tx(r)}</li>)}
         </ul>
       </div>
       {hero && p.checks.length > 0 && (
         <div className={s.block}>
-          <h4 className={s.blockTitle}>お客さまに確認すること</h4>
-          <ul className={s.checks}>{p.checks.map((c) => <li key={c}><CircleAlert aria-hidden="true" />{c}</li>)}</ul>
+          <h4 className={s.blockTitle}>{t.checksForCustomer}</h4>
+          <ul className={s.checks}>{p.checks.map((c) => <li key={c}><CircleAlert aria-hidden="true" />{tx(c)}</li>)}</ul>
         </div>
       )}
       {addons.length > 0 && (
-        <p className={s.addons}>一緒に案内できる：{addons.map((a) => `${a.name}（${yen(a.price)}${a.priceMax > a.price ? '〜' : ''}）`).join('、')}</p>
+        <p className={s.addons}>{t.addons}{addons.map((a) => pn(a.name) + t.paren(a.priceMax > a.price ? `${t.fromPrefix}${yen(a.price)}${t.fromMark}` : yen(a.price))).join(t.addonSep)}</p>
       )}
       <div className={s.actions}>
         <label className={s.pickBox}>
           <input type="checkbox" checked={selected} onChange={onToggle} />
-          <span>比べる</span>
+          <span>{t.compareBox}</span>
         </label>
-        <button type="button" className={s.link} onClick={onDetail}>良い点・気になる点</button>
-        <a className={s.link} href={p.url} target="_blank" rel="noopener noreferrer">公式ページ<ExternalLink aria-hidden="true" /></a>
+        <button type="button" className={s.link} onClick={onDetail}>{t.prosCons}</button>
+        <a className={s.link} href={p.url} target="_blank" rel="noopener noreferrer">{t.officialPage}<ExternalLink aria-hidden="true" /></a>
       </div>
     </article>
   );

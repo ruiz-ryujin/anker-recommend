@@ -27,19 +27,22 @@ export function norm(s: string): string {
     .replace(/[\s　()（）［］\[\]・,、/／-]+/g, '');
 }
 
+/** 表示言語の文も検索の対象に足す（英語表示なら英語の説明・カテゴリ名でも探せる）。日本語だけの時は無し */
+export type ExtraHay = (p: Product, cat: Category | undefined) => string;
+
 /** 検索：空白で区切った語が、すべて（商品名・短い説明・カテゴリ名のどこかに）含まれる */
-export function matches(p: Product, cat: Category | undefined, q: string): boolean {
+export function matches(p: Product, cat: Category | undefined, q: string, extra?: ExtraHay): boolean {
   const words = q.normalize('NFKC').split(/\s+/).map(norm).filter(Boolean);
   if (!words.length) return true;
-  const hay = norm(`${p.name} ${p.short} ${cat?.name ?? ''} ${p.tag ?? ''}`);
+  const hay = norm(`${p.name} ${p.short} ${cat?.name ?? ''} ${p.tag ?? ''} ${extra ? extra(p, cat) : ''}`);
   return words.every((w) => hay.includes(w));
 }
 
-export function filterSort(data: Catalog, st: ListState): Product[] {
+export function filterSort(data: Catalog, st: ListState, extra?: ExtraHay): Product[] {
   const catIdx = new Map(data.cats.map((c, i) => [c.id, i]));
   const catById = new Map(data.cats.map((c) => [c.id, c]));
   const order = new Map(data.products.map((p, i) => [p.id, i]));
-  const items = data.products.filter((p) => (!st.cat || p.cat === st.cat) && matches(p, catById.get(p.cat), st.q));
+  const items = data.products.filter((p) => (!st.cat || p.cat === st.cat) && matches(p, catById.get(p.cat), st.q, extra));
   const tie = (a: Product, b: Product) => order.get(a.id)! - order.get(b.id)!;
   if (st.sort === 'asc') return items.sort((a, b) => a.price - b.price || tie(a, b));
   if (st.sort === 'desc') return items.sort((a, b) => b.price - a.price || tie(a, b));
@@ -47,10 +50,10 @@ export function filterSort(data: Catalog, st: ListState): Product[] {
 }
 
 /** カテゴリごとの件数（検索語を当てた後）。チップの数字に使う */
-export function countByCat(data: Catalog, q: string): Record<string, number> {
+export function countByCat(data: Catalog, q: string, extra?: ExtraHay): Record<string, number> {
   const catById = new Map(data.cats.map((c) => [c.id, c]));
   const out: Record<string, number> = {};
-  for (const p of data.products) if (matches(p, catById.get(p.cat), q)) out[p.cat] = (out[p.cat] ?? 0) + 1;
+  for (const p of data.products) if (matches(p, catById.get(p.cat), q, extra)) out[p.cat] = (out[p.cat] ?? 0) + 1;
   return out;
 }
 
@@ -76,7 +79,7 @@ export function bandOf(price: number): number {
 
 export type ListGroup =
   | { kind: 'cat'; key: string; cat: Category; items: Product[] }
-  | { kind: 'band'; key: string; label: string; items: Product[] };
+  | { kind: 'band'; key: string; label: string; band: number; items: Product[] };
 
 export function groupList(data: Catalog, st: ListState, items: Product[] = filterSort(data, st)): ListGroup[] {
   const out: ListGroup[] = [];
@@ -93,7 +96,7 @@ export function groupList(data: Catalog, st: ListState, items: Product[] = filte
     const b = bandOf(p.price);
     const last = out[out.length - 1];
     if (last && last.key === `band-${b}`) last.items.push(p);
-    else out.push({ kind: 'band', key: `band-${b}`, label: PRICE_BANDS[b].label, items: [p] });
+    else out.push({ kind: 'band', key: `band-${b}`, label: PRICE_BANDS[b].label, band: b, items: [p] });
   }
   return out;
 }

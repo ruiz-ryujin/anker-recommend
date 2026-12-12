@@ -1,0 +1,652 @@
+{
+"s0651": [
+"Set / White",
+"套装／白色",
+"세트 / 화이트"
+],
+"s0652": [
+"Just-set-it-down Qi pad (lowest price)",
+"放上即充的Qi充电板（最便宜）",
+"올려두기만 하는 Qi 패드(가장 저렴)"
+],
+"s0653": [
+"Just-set-it-down Qi pad from 1,490 yen",
+"放上即充的Qi充电板，1,490日元起",
+"올려두기만 하는 Qi 패드로 1,490엔부터"
+],
+"s0654": [
+"Charges through cases up to approx. 5mm thick",
+"约5mm以内的手机壳可直接带壳充电",
+"약 5mm까지의 케이스라면 끼운 채로 충전"
+],
+"s0655": [
+"iPhone up to 7.5W",
+"iPhone最大7.5W",
+"iPhone은 최대 7.5W"
+],
+"s0656": [
+"Fast charging requires a Quick Charge 2.0/3.0 charger",
+"快充需要支持Quick Charge 2.0/3.0的充电器",
+"고속 충전에는 Quick Charge 2.0/3.0 지원 충전기가 필요"
+],
+"s0657": [
+"Price differs by color (Black 1,490 yen / others 2,190 yen)",
+"不同颜色价格不同（黑色1,490日元／其他2,190日元）",
+"색상에 따라 가격이 다름(블랙 1,490엔／그 외 2,190엔)"
+],
+"s0658": [
+"Set-it-down pad type (Qi)",
+"放上即充的充电板（Qi）",
+"올려두는 패드형(Qi)"
+],
+"s0659": [
+"Charges through cases up to approx. 5mm thick",
+"约5mm以内的手机壳可带壳充电",
+"약 5mm까지의 케이스라면 끼운 채로 충전 가능"
+],
+"s0660": [
+"Up to 10W (Galaxy etc.), iPhone up to 7.5W, standard 5W",
+"最大10W（Galaxy等），iPhone最大7.5W，标准5W",
+"최대 10W(Galaxy 등), iPhone은 최대 7.5W, 표준 5W"
+],
+"s0661": [
+"Approx. 100×100×11mm",
+"约100×100×11mm",
+"약 100×100×11mm"
+],
+"s0662": [
+"Approx. 63g",
+"约63g",
+"약 63g"
+],
+"s0663": [
+"Records meetings, transcribes and summarizes (Soundcore Work)",
+"会议录音、转文字和摘要（Soundcore Work）",
+"회의 녹음·텍스트 변환·요약(Soundcore Work)"
+],
+"s0664": [
+"AI transcription (speaker identification) and summaries",
+"AI转文字（区分说话人）、摘要",
+"AI 텍스트 변환(화자 식별)·요약"
+],
+"s0665": [
+"Picks up sound up to 5m away; mic unit approx. 10g",
+"最远可收音5m，麦克风本体约10g",
+"최대 5m 앞까지 집음·마이크 본체 약 10g"
+],
+"s0666": [
+"Up to 32 hours with case; works with Apple's Find My",
+"含充电盒最长32小时，支持Apple“查找”",
+"케이스 포함 최대 32시간·Apple '나의 찾기' 지원"
+],
+"s0667": [
+"24,990 yen (8GB) / 26,990 yen (64GB)",
+"24,990日元（8GB）／26,990日元（64GB）",
+"24,990엔(8GB)／26,990엔(64GB)"
+],
+"s0668": [
+"Firmware for voice input mode is temporarily paused (official notice as of 11/17/2026)",
+"语音输入模式的固件推送暂停中（截至2026年11月17日的官方公告）",
+"음성 입력 모드용 펌웨어 배포 일시 중지 중(2026년 11월 17일 기준 공식 공지)"
+],
+"s0669": [
+"Storage (8GB / 64GB)",
+"容量（8GB／64GB）",
+"용량(8GB／64GB)"
+],
+"s0670": [
+"Picks up sound up to 5m away",
+"最远可收音5m",
+"최대 5m 앞까지 집음"
+],
+"s0671": [
+"Connects to the Soundcore app via Bluetooth",
+"通过Bluetooth连接Soundcore App",
+"Soundcore 앱에 Bluetooth 연결"
+],
+"s0672": [
+"Works with Apple's Find My",
+"支持Apple“查找”",
+"Apple '나의 찾기' 지원"
+],
+"s0673": [
+"Unit alone up to 8 hours, up to 32 hours with charging case",
+"本体最长8小时，含充电盒最长32小时",
+"본체만 최대 8시간, 충전 케이스 포함 최대 32시간"
+],
+"s0674": [
+"Mic unit approx. 23×23×13mm",
+"麦克风本体约23×23×13mm",
+"마이크 본체 약 23×23×13mm"
+],
+"s0675": [
+"Mic unit approx. 10g, approx. 48g with case",
+"麦克风本体约10g，含充电盒约48g",
+"마이크 본체 약 10g, 케이스 포함 약 48g"
+],
+"s0676": [
+"Black (64GB)",
+"黑色（64GB）",
+"블랙(64GB)"
+],
+"s0677": [
+"White (64GB)",
+"白色（64GB）",
+"화이트(64GB)"
+],
+"s0678": [
+"Black (8GB)",
+"黑色（8GB）",
+"블랙(8GB)"
+],
+"s0679": [
+"White (8GB)",
+"白色（8GB）",
+"화이트(8GB)"
+],
+"s0680": [
+"10-in-1 power strip that clamps to your desk (70W)",
+"夹在桌边的10-in-1插线板（70W）",
+"책상에 끼우는 10-in-1 멀티탭(70W)"
+],
+"s0681": [
+"Just clamps to the desk, no tools needed",
+"无需工具，夹在桌上即可",
+"공구 없이 책상에 끼우기만 하면 됨"
+],
+"s0682": [
+"Up to 10 devices at once (incl. USB-C×2 and USB-A×2)",
+"最多同时10台（含USB-C×2、USB-A×2）",
+"최대 10대 동시(USB-C×2·USB-A×2 포함)"
+],
+"s0683": [
+"USB-C single port up to 70W, lightning surge protection",
+"USB-C单口最大70W，防雷保护",
+"USB-C 단일 포트 최대 70W·낙뢰 보호"
+],
+"s0684": [
+"Only for desktops 15–45mm thick; not for glass",
+"仅适用于厚15～45mm的桌板，不可用于玻璃桌",
+"상판 두께 15~45mm만 가능, 유리 재질은 불가"
+],
+"s0685": [
+"Thickness and material of your desktop",
+"桌板的厚度和材质",
+"책상 상판의 두께와 재질"
+],
+"s0686": [
+"Fits desktops 15–45mm thick (not glass)",
+"适用于厚15～45mm的桌板（玻璃除外）",
+"상판 두께 15~45mm 대응(유리 재질 불가)"
+],
+"s0687": [
+"Lightning surge protection",
+"防雷保护",
+"낙뢰 보호"
+],
+"s0688": [
+"USB up to 70W total (USB-C single port up to 70W)",
+"USB合计最大70W（USB-C单口最大70W）",
+"USB 합계 최대 70W(USB-C 단일 포트 최대 70W)"
+],
+"s0689": [
+"Up to 10 devices at once (incl. USB-C×2, USB-A×2)",
+"最多同时10台（含USB-C×2、USB-A×2）",
+"최대 10대 동시(USB-C×2, USB-A×2 포함)"
+],
+"s0690": [
+"Approx. 153×101×52mm",
+"约153×101×52mm",
+"약 153×101×52mm"
+],
+"s0691": [
+"Approx. 544g",
+"约544g",
+"약 544g"
+],
+"s0692": [
+"7-in-1 strip with 2 retractable USB-C cables (100W)",
+"带2根伸缩USB-C线的7-in-1插线板（100W）",
+"릴형 USB-C 2개 탑재 7-in-1 멀티탭(100W)"
+],
+"s0693": [
+"Retractable USB-C cables (approx. 70cm)×2",
+"伸缩式USB-C线（约70cm）×2",
+"릴형 USB-C 케이블(약 70cm)×2"
+],
+"s0694": [
+"AC outlets×3, up to 7 devices at once",
+"AC插口×3，最多同时7台",
+"AC 콘센트×3, 최대 7대 동시"
+],
+"s0695": [
+"Display of each port's output and temperature",
+"显示各接口的输出功率和温度",
+"각 포트의 출력·온도 디스플레이"
+],
+"s0696": [
+"Approx. 570g",
+"约570g",
+"약 570g"
+],
+"s0697": [
+"Up to 7 devices at once",
+"最多同时7台",
+"최대 7대 동시"
+],
+"s0698": [
+"USB up to 100W total",
+"USB合计最大100W",
+"USB 합계 최대 100W"
+],
+"s0699": [
+"AC outlets×3, retractable USB-C cables (approx. 70cm)×2, USB-C×1, USB-A×1",
+"AC插口×3、伸缩式USB-C线（约70cm）×2、USB-C×1、USB-A×1",
+"AC 콘센트×3, 릴형 USB-C 케이블(약 70cm)×2, USB-C×1, USB-A×1"
+],
+"s0700": [
+"Approx. 121×73×53mm (power cord approx. 1.5m)",
+"约121×73×53mm（电源线约1.5m）",
+"약 121×73×53mm(전원 코드 약 1.5m)"
+],
+"s0701": [
+"Slim portable 6-in-1 strip",
+"可携带的薄款6-in-1插线板",
+"휴대 가능한 슬림 6-in-1 멀티탭"
+],
+"s0702": [
+"Slim square, approx. 19mm thick, good for carrying",
+"厚约19mm的薄款方形，便于携带",
+"두께 약 19mm의 슬림 정사각형으로 휴대에 적합"
+],
+"s0703": [
+"AC×2 + USB-C×2 + USB-A×2 for 6 devices at once",
+"AC×2＋USB-C×2＋USB-A×2，可同时6台",
+"AC×2＋USB-C×2＋USB-A×2로 6대 동시"
+],
+"s0704": [
+"Product name says 67W, but the official spec lists max 65W total (USB ports only)",
+"商品名为67W，但官方规格栏的合计最大输出为65W（仅USB接口）",
+"상품명은 67W지만 공식 사양란의 합계 최대 출력은 65W(USB 포트만)"
+],
+"s0705": [
+"Slim square, good for carrying",
+"薄款方形，便于携带",
+"슬림 정사각형으로 휴대에 적합"
+],
+"s0706": [
+"6 devices at once",
+"可同时6台",
+"6대 동시"
+],
+"s0707": [
+"AC outlets×2, USB-C×2, USB-A×2",
+"AC插口×2、USB-C×2、USB-A×2",
+"AC 콘센트×2, USB-C×2, USB-A×2"
+],
+"s0708": [
+"Approx. 100×93×19mm",
+"约100×93×19mm",
+"약 100×93×19mm"
+],
+"s0709": [
+"Approx. 298g (incl. cable)",
+"约298g（含线缆）",
+"약 298g(케이블 포함)"
+],
+"s0710": [
+"7-in-1 strip with AC×3 and 4 USB ports (100W)",
+"AC×3、USB 4口的7-in-1插线板（100W）",
+"AC×3·USB 4포트의 7-in-1 멀티탭(100W)"
+],
+"s0711": [
+"USB-C single port up to 100W",
+"USB-C单口最大100W",
+"USB-C 단일 포트 최대 100W"
+],
+"s0712": [
+"AC outlets×3 + USB-C×2 + USB-A×2 for 7 devices at once",
+"AC插口×3＋USB-C×2＋USB-A×2，可同时7台",
+"AC 콘센트×3＋USB-C×2＋USB-A×2로 7대 동시"
+],
+"s0713": [
+"USB on the front, AC on the back",
+"USB在正面、AC在背面",
+"전면 USB·후면 AC 배치"
+],
+"s0714": [
+"USB-A is up to 12W",
+"USB-A最大12W",
+"USB-A는 최대 12W"
+],
+"s0715": [
+"Approx. 548g",
+"约548g",
+"약 548g"
+],
+"s0716": [
+"7 devices at once",
+"可同时7台",
+"7대 동시"
+],
+"s0717": [
+"USB up to 100W total (USB-C single port up to 100W, USB-A up to 12W)",
+"USB合计最大100W（USB-C单口最大100W，USB-A最大12W）",
+"USB 합계 최대 100W(USB-C 단일 포트 최대 100W, USB-A 최대 12W)"
+],
+"s0718": [
+"AC outlets×3, USB-C×2, USB-A×2",
+"AC插口×3、USB-C×2、USB-A×2",
+"AC 콘센트×3, USB-C×2, USB-A×2"
+],
+"s0719": [
+"Approx. 117×64×44mm (power cord approx. 1.5m)",
+"约117×64×44mm（电源线约1.5m）",
+"약 117×64×44mm(전원 코드 약 1.5m)"
+],
+"s0720": [
+"SD / microSD card reader that attaches to iPhone",
+"可吸附在iPhone上的SD／microSD读卡器",
+"iPhone에 붙이는 SD／microSD 카드 리더"
+],
+"s0721": [
+"Supports SD and microSD, attaches to iPhone magnetically",
+"支持SD、microSD，磁吸贴在iPhone上",
+"SD·microSD 대응, 마그네틱으로 iPhone에 장착"
+],
+"s0722": [
+"Pass-through charging up to 42.5W",
+"边充边用最大42.5W",
+"패스스루 충전 최대 42.5W"
+],
+"s0723": [
+"For USB-C iPhones (15 and later)",
+"适用于USB-C接口的iPhone（15及以后）",
+"USB-C 탑재 iPhone(15 이후)용"
+],
+"s0724": [
+"Does not support wireless charging",
+"不支持无线充电",
+"무선 충전은 미지원"
+],
+"s0725": [
+"Your iPhone model (a USB-C model, 15 or later?)",
+"您的iPhone机型（是否为15及以后的USB-C机型）",
+"iPhone 기종(15 이후 USB-C 모델인지)"
+],
+"s0726": [
+"Attaches to iPhone magnetically",
+"磁吸贴在iPhone上",
+"마그네틱으로 iPhone에 장착"
+],
+"s0727": [
+"Pass-through charging up to 42.5W",
+"边充边用最大42.5W",
+"패스스루 충전 최대 42.5W"
+],
+"s0728": [
+"SD, microSD, USB-C charging port (USB PD)",
+"SD、microSD、支持USB PD的USB-C充电口",
+"SD, microSD, USB PD 지원 USB-C 충전 포트"
+],
+"s0729": [
+"Approx. 60×60×15mm",
+"约60×60×15mm",
+"약 60×60×15mm"
+],
+"s0730": [
+"Approx. 45g",
+"约45g",
+"약 45g"
+],
+"s0731": [
+"HDMI cable for 4K 120Hz / 8K",
+"支持4K 120Hz／8K的HDMI线",
+"4K 120Hz／8K 대응 HDMI 케이블"
+],
+"s0732": [
+"HDMI 2.1, up to 48Gbps, 8K (60Hz) / 4K (120Hz)",
+"HDMI 2.1、最大48Gbps，8K（60Hz）／4K（120Hz）",
+"HDMI 2.1·최대 48Gbps, 8K(60Hz)／4K(120Hz)"
+],
+"s0733": [
+"Ultra High Speed HDMI certified, works with PS5 and Xbox Series X/S",
+"Ultra High Speed HDMI认证，支持PS5、Xbox Series X/S",
+"Ultra High Speed HDMI 인증, PS5·Xbox Series X/S 대응"
+],
+"s0734": [
+"Only 1 length: approx. 2.0m",
+"长度只有约2.0m 1种",
+"길이는 약 2.0m 1종류"
+],
+"s0735": [
+"Whether your TV / monitor supports 4K 120Hz",
+"电视、显示器是否支持4K 120Hz",
+"TV·모니터가 4K 120Hz 대응인지"
+],
+"s0736": [
+"Ultra High Speed HDMI certified",
+"Ultra High Speed HDMI认证",
+"Ultra High Speed HDMI 인증"
+],
+"s0737": [
+"Works with PS5 and Xbox Series X/S",
+"支持PS5和Xbox Series X/S",
+"PS5와 Xbox Series X/S에 대응"
+],
+"s0738": [
+"8K (60Hz) / 4K (120Hz)",
+"8K（60Hz）／4K（120Hz）",
+"8K(60Hz)／4K(120Hz)"
+],
+"s0739": [
+"Approx. 2.0m",
+"约2.0m",
+"약 2.0m"
+],
+"s0740": [
+"Prime 67W, 3 ports",
+"Prime的67W 3口",
+"Prime의 67W·3포트"
+],
+"s0741": [
+"Up to 67W, USB-C×2 + USB-A×1 for 3 devices at once",
+"最大67W，USB-C×2＋USB-A×1可同时3台",
+"최대 67W, USB-C×2＋USB-A×1로 3대 동시"
+],
+"s0742": [
+"Pricier than the Nano Charger (70W), a similar 3-port 70W-class model",
+"比同为3口、70W级的Nano Charger (70W)贵",
+"같은 3포트·70W급 Nano Charger (70W)보다 비쌈"
+],
+"s0743": [
+"Up to 67W",
+"最大67W",
+"최대 67W"
+],
+"s0744": [
+"Approx. 50×40×39mm",
+"约50×40×39mm",
+"약 50×40×39mm"
+],
+"s0745": [
+"Approx. 144g",
+"约144g",
+"약 144g"
+],
+"s0746": [
+"Desktop 6-port, 200W total",
+"桌面型6口，合计200W",
+"책상에 두는 6포트·합계 200W"
+],
+"s0747": [
+"Desktop type, USB-C×4 + USB-A×2 for 6 devices at once",
+"桌面型，USB-C×4＋USB-A×2可同时6台",
+"탁상형으로 USB-C×4＋USB-A×2의 6대 동시"
+],
+"s0748": [
+"Fast-charges 2 MacBook Pros at once",
+"可同时为2台MacBook Pro快充",
+"MacBook Pro 2대를 동시에 고속 충전"
+],
+"s0749": [
+"Up to 200W total",
+"合计最大200W",
+"합계 최대 200W"
+],
+"s0750": [
+"Approx. 567g, not meant for carrying",
+"约567g，不适合随身携带",
+"약 567g으로 휴대용은 아님"
+],
+"s0751": [
+"1 port is up to 100W",
+"1个接口最大100W",
+"1포트는 최대 100W"
+],
+"s0752": [
+"Desktop type, 6 devices at once",
+"桌面型，可同时6台",
+"탁상형으로 6대 동시"
+],
+"s0753": [
+"Up to 200W total (1 port up to 100W)",
+"合计最大200W（1个接口最大100W）",
+"합계 최대 200W(1포트 최대 100W)"
+],
+"s0754": [
+"USB-C×4, USB-A×2",
+"USB-C×4、USB-A×2",
+"USB-C×4, USB-A×2"
+],
+"s0755": [
+"Approx. 112×76×35mm",
+"约112×76×35mm",
+"약 112×76×35mm"
+],
+"s0756": [
+"Approx. 567g",
+"约567g",
+"약 567g"
+],
+"s0757": [
+"Slim 18mm, 8-in-1, 240W (Prime)",
+"薄至18mm的8-in-1 240W（Prime）",
+"두께 18mm·8-in-1의 240W(Prime)"
+],
+"s0758": [
+"USB up to 240W total (USB-C single port up to 140W)",
+"USB合计最大240W（USB-C单口最大140W）",
+"USB 합계 최대 240W(USB-C 단일 포트 최대 140W)"
+],
+"s0759": [
+"Slim unit approx. 18mm thick, 8 devices at once",
+"本体厚约18mm的薄款，可同时8台",
+"본체 두께 약 18mm의 슬림형, 8대 동시"
+],
+"s0760": [
+"AC adapter is separate (approx. 606g)",
+"AC适配器为分体式（约606g）",
+"AC 어댑터가 별도(약 606g)"
+],
+"s0761": [
+"Pricey at 19,990 yen",
+"19,990日元，价格偏高",
+"19,990엔으로 비싼 편"
+],
+"s0762": [
+"Slim, approx. 18mm thick",
+"厚约18mm的薄款",
+"두께 약 18mm의 슬림형"
+],
+"s0763": [
+"8 devices at once",
+"可同时8台",
+"8대 동시"
+],
+"s0764": [
+"USB up to 240W total (USB-C single port up to 140W)",
+"USB合计最大240W（USB-C单口最大140W）",
+"USB 합계 최대 240W(USB-C 단일 포트 최대 140W)"
+],
+"s0765": [
+"AC outlets×2, USB-C×4, USB-A×2",
+"AC插口×2、USB-C×4、USB-A×2",
+"AC 콘센트×2, USB-C×4, USB-A×2"
+],
+"s0766": [
+"Unit approx. 140×80×18mm (separate AC adapter)",
+"本体约140×80×18mm（AC适配器分体）",
+"본체 약 140×80×18mm(AC 어댑터 별도)"
+],
+"s0767": [
+"Unit approx. 228g, AC adapter approx. 606g",
+"本体约228g、AC适配器约606g",
+"본체 약 228g, AC 어댑터 약 606g"
+],
+"s0768": [
+"160W, smaller than a credit card",
+"比信用卡还小的160W",
+"신용카드보다 작은 160W"
+],
+"s0769": [
+"Up to 140W single port / up to 160W total",
+"单口最大140W／合计最大160W",
+"단일 포트 최대 140W／합계 최대 160W"
+],
+"s0770": [
+"One of the world's smallest (as of 9/2025, Anker research)",
+"世界最小级别（截至2025年9月，Anker调查）",
+"세계 최소급(2025년 9월 기준, Anker 조사)"
+],
+"s0771": [
+"PowerIQ 5.0 distributes output automatically",
+"PowerIQ 5.0自动分配输出功率",
+"PowerIQ 5.0으로 출력 자동 배분"
+],
+"s0772": [
+"Breakdown of port types (USB-C / USB-A) not in the spec section",
+"规格栏没有接口类型（USB-C／USB-A）的明细",
+"포트 종류(USB-C／USB-A) 내역이 사양란에 없음"
+],
+"s0773": [
+"Port types (check the official page)",
+"接口类型（请在官方页面确认）",
+"포트 종류(공식 페이지에서 확인)"
+],
+"s0774": [
+"Smaller than a credit card",
+"比信用卡还小",
+"신용카드보다 작음"
+],
+"s0775": [
+"3 ports",
+"3个接口",
+"3포트"
+],
+"s0776": [
+"Approx. 65×52×35mm",
+"约65×52×35mm",
+"약 65×52×35mm"
+],
+"s0777": [
+"65W that also works as a charger (Prime Fusion)",
+"也能当充电器用的65W（Prime Fusion）",
+"충전기도 되는 65W(Prime Fusion)"
+],
+"s0778": [
+"Up to 65W both as a charger and as a battery",
+"作为充电器和电池均最大65W",
+"충전기로도 배터리로도 최대 65W"
+],
+"s0779": [
+"Display for battery level and output",
+"电量、输出功率显示屏",
+"잔량·출력 디스플레이"
+],
+"s0780": [
+"Capacity is 9600mAh",
+"容量为9600mAh",
+"용량은 9600mAh"
+]
+}

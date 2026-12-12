@@ -1,0 +1,23 @@
+// 翻訳元の文字列（お客さまの目に入る日本語）を集めて i18n-work/strings.json に書く（EXTRACT=1 の時だけ）。
+// 既にある id は変えない（途中まで訳したチャンクがずれないように）。新しい文字列は末尾に足す。
+import { it } from 'vitest';
+import { existsSync, readFileSync, writeFileSync } from 'node:fs';
+import type { Catalog } from '../src/logic/types.ts';
+import { collectSources } from '../src/i18n/sources.ts';
+
+const catalog = JSON.parse(readFileSync(new URL('../public/data/catalog.json', import.meta.url), 'utf8')) as Catalog;
+const OUT = new URL('../i18n-work/strings.json', import.meta.url);
+
+it.runIf(process.env.EXTRACT === '1')('extract', () => {
+  const prev: { id: string; ja: string; ctx: string }[] = existsSync(OUT) ? JSON.parse(readFileSync(OUT, 'utf8')) : [];
+  const have = new Set(prev.map((x) => x.ja));
+  let n = prev.length;
+  const out = [...prev];
+  for (const { ja, ctx } of collectSources(catalog)) {
+    if (have.has(ja)) continue;
+    have.add(ja);
+    out.push({ id: `s${String(++n).padStart(4, '0')}`, ja, ctx });
+  }
+  writeFileSync(OUT, JSON.stringify(out, null, 1) + '\n');
+  console.log(`strings: ${out.length}（新規 ${out.length - prev.length}）`);
+});

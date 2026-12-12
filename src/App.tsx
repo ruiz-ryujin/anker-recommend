@@ -16,6 +16,7 @@ import { ProductList } from './screens/ProductList.tsx';
 import { TopBar } from './components/TopBar.tsx';
 import { Button } from './components/Button.tsx';
 import { ErrorScreen, Loading } from './screens/Status.tsx';
+import { LangProvider, useI18n } from './i18n/LangContext.tsx';
 
 export function App() {
   const [load, setLoad] = useState<LoadState>({ status: 'loading' });
@@ -27,7 +28,7 @@ export function App() {
   useEffect(() => { if (load.status !== 'loading') finishBoot(); }, [load.status]);
   if (load.status === 'loading') return <Loading />;
   if (load.status === 'error') return <ErrorScreen detail={load.detail} onRetry={reload} />;
-  return <Ready data={load.data} />;
+  return <LangProvider><Ready data={load.data} /></LangProvider>;
 }
 
 function routeDepth(r: Route) {
@@ -74,14 +75,15 @@ function Ready({ data }: { data: Catalog }) {
 
 /** 商品一覧から開いた1商品の詳細（比較画面の1件表示を流用） */
 function Item({ data, id, list }: { data: Catalog; id: string; list: ListState }) {
+  const { pack: { t, tx } } = useI18n();
   const p = data.products.find((x) => x.id === id);
   const cat = p && data.cats.find((c) => c.id === p.cat);
   const back = () => (history.length > 1 ? history.back() : go({ name: 'list', list }));
   if (!p || !cat) {
     return (
       <>
-        <TopBar title="商品の詳細" onBack={back} onHome={() => go({ name: 'home' })} />
-        <main className="page"><p>この商品は見つかりません（一覧から外れた可能性があります）。</p><Button onClick={() => go({ name: 'list', list })}>商品一覧に戻る</Button></main>
+        <TopBar title={t.detailTitle} onBack={back} onHome={() => go({ name: 'home' })} lang backLabel={t.back} homeLabel={t.toHome} />
+        <main className="page"><p>{t.itemMissing}</p><Button onClick={() => go({ name: 'list', list })}>{t.backToList}</Button></main>
       </>
     );
   }
@@ -93,15 +95,15 @@ function Item({ data, id, list }: { data: Catalog; id: string; list: ListState }
   const full = sameCat && !inPick && list.pick.length >= PICK_MAX;
   const nextPick = !sameCat ? [p.id] : inPick || full ? list.pick : [...list.pick, p.id];
   return (
-    <Compare cat={cat} answers={{}} ids={[p.id]} data={data} title="商品の詳細" onBack={back}
+    <Compare cat={cat} answers={{}} ids={[p.id]} data={data} title={t.detailTitle} onBack={back}
       after={
         <div className="stack-actions">
           <Button block icon={<Columns3 />} onClick={() => go({ name: 'list', list: { ...list, cat: p.cat, pick: nextPick } })}>
-            {full ? `比べる商品を選び直す（${PICK_MAX}つ選択中）` : `この商品をほかの${cat.name}と比べる`}
+            {full ? t.repick(PICK_MAX) : t.compareWithOthers(tx(cat.name))}
           </Button>
           {first && (
             <Button variant="secondary" block onClick={() => go({ name: 'q', cat: cat.id, qid: first.id, answers: {} })}>
-              {cat.name}のおすすめを質問でしぼる
+              {t.askMore(tx(cat.name))}
             </Button>
           )}
         </div>
@@ -111,6 +113,7 @@ function Item({ data, id, list }: { data: Catalog; id: string; list: ListState }
 
 /** 商品一覧で選んだ2〜4個の比較（比較表はおすすめ結果からの比較と同じ） */
 function ListCompare({ data, list }: { data: Catalog; list: ListState }) {
+  const { pack: { t, tx } } = useI18n();
   const pick = cleanPick(data, list.pick);
   const toList = () => go({ name: 'list', list: { ...list, pick } });
   const back = () => (history.length > 1 ? history.back() : toList());
@@ -119,13 +122,13 @@ function ListCompare({ data, list }: { data: Catalog; list: ListState }) {
   if (!cat) {
     return (
       <>
-        <TopBar title="比べる" onBack={back} onHome={() => go({ name: 'home' })} />
-        <main className="page"><p>比べる商品が見つかりません（一覧から外れた可能性があります）。</p><Button onClick={toList}>商品一覧に戻って選ぶ</Button></main>
+        <TopBar title={t.compareTitle} onBack={back} onHome={() => go({ name: 'home' })} lang backLabel={t.back} homeLabel={t.toHome} />
+        <main className="page"><p>{t.pickMissing}</p><Button onClick={toList}>{t.backToListPick}</Button></main>
       </>
     );
   }
   return (
-    <Compare cat={cat} answers={{}} ids={pick} data={data} title={pick.length === 1 ? '商品の詳細' : `${cat.name} ${pick.length}件を比べる`} onBack={back}
-      after={<Button variant="secondary" block icon={<ListChecks />} onClick={back}>商品一覧に戻って選び直す</Button>} />
+    <Compare cat={cat} answers={{}} ids={pick} data={data} title={pick.length === 1 ? t.detailTitle : t.pickCompareTitle(tx(cat.name), pick.length)} onBack={back}
+      after={<Button variant="secondary" block icon={<ListChecks />} onClick={back}>{t.backToListRepick}</Button>} />
   );
 }

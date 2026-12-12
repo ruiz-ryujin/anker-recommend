@@ -1,0 +1,22 @@
+@layer components {
+  /* 表示言語の切り替え。押せる高さは 44px、見た目は細い枠の小さなピル */
+  .btn {
+    position: relative;
+    display: inline-flex; align-items: center; gap: 6px;
+    min-height: var(--target-min); padding: 0 12px;
+    border-radius: 999px;
+    border: 1px solid var(--color-line-strong);
+    background: var(--color-bg);
+    color: var(--color-text);
+    font-size: var(--fs-small, 0.875rem); font-weight: var(--fw-bold); line-height: 1;
+    white-space: nowrap;
+    transition: background-color var(--dur-fade) var(--ease-out);
+    touch-action: manipulation;
+  }
+  .btn svg { width: 18px; height: 18px; flex: none; color: var(--color-primary-text); }
+  .btn:active { background: var(--color-bg-sunken); }
+  @media (hover: hover) { .btn:hover { background: var(--color-bg-sunken); } }
+  .btn[aria-busy='true'] { opacity: 0.7; }
+  /* 3言語以上：見えない select を全面に重ねて、端末の選択リストを出す */
+  .select { position: absolute; inset: 0; opacity: 0; width: 100%; height: 100%; font-size: 16px; cursor: pointer; }
+}
