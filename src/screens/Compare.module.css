@@ -45,3 +45,12 @@
   .single td, .single .head { overflow-wrap: anywhere; }
   .single .head > span:first-child { max-width: 200px; margin: 0; }
 }
+@layer components {
+  /* 2件（「これとこれは何が違う？」）はスマホでも横スクロールなしで2列とも見せる */
+  @media (max-width: 959px) {
+    .table.two { width: 100%; table-layout: fixed; }
+    .two td, .two .head { width: auto; min-width: 0; max-width: none; overflow-wrap: anywhere; }
+    .two th[scope="row"], .two .corner { width: 76px; min-width: 76px; padding-left: var(--space-2); padding-right: var(--space-2); }
+    .two td, .two .head { padding-left: var(--space-2); padding-right: var(--space-2); }
+  }
+}

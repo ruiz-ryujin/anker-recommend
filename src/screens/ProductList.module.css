@@ -59,6 +59,29 @@
 
   /* ---------- 表 ---------- */
   .hint { font-size: var(--fs-micro); color: var(--color-text-muted); line-height: 1.6; margin-top: calc(-1 * var(--space-2)); }
+  .hintIcon { display: inline-block; width: 14px; height: 14px; vertical-align: -2px; margin-right: 2px; color: var(--color-primary-text); }
+
+  /* ---------- 比べるトレイ（選んでいる間だけ下に出る） ---------- */
+  .hasTray { padding-bottom: calc(176px + env(safe-area-inset-bottom)); }
+  @media (min-width: 720px) { .hasTray { padding-bottom: calc(120px + env(safe-area-inset-bottom)); } }
+  .tray {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 10;
+    background: var(--color-bg); border-top: var(--border) solid var(--color-primary-strong); box-shadow: var(--shadow-sheet);
+    padding: var(--space-3) var(--space-4) calc(var(--space-3) + env(safe-area-inset-bottom));
+  }
+  .trayInner {
+    display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "info clear" "go go";
+    gap: var(--space-2) var(--space-3); align-items: center; max-width: calc(var(--wide-max) - 2 * var(--space-4)); margin: 0 auto;
+  }
+  .trayInfo { grid-area: info; min-width: 0; }
+  .trayClear { grid-area: clear; }
+  .trayGo { grid-area: go; width: 100%; }
+  @media (min-width: 720px) {
+    .trayInner { grid-template-columns: minmax(0, 1fr) auto minmax(240px, auto); grid-template-areas: "info clear go"; }
+  }
+  .trayTitle { font-weight: var(--fw-bold); font-size: var(--fs-body); line-height: 1.4; }
+  .trayCat { font-weight: var(--fw-regular); font-size: var(--fs-small); color: var(--color-text-muted); }
+  .trayMsg { font-size: var(--fs-micro); color: var(--color-text-muted); line-height: 1.5; }
   .group { display: grid; }
   .group + .group { margin-top: var(--space-4); }
   /* 塊の見出し：青い左帯＋カテゴリアイコン。スクロール中も上に残る */
@@ -77,10 +100,25 @@
   @media (min-width: 960px) { .gHead { font-size: var(--fs-choice); } }
 
   .list { display: grid; }
-  .list > li + li { border-top: 1px solid var(--color-line); }
+  /* 行＝［比べるチェック］＋［商品（タップで詳細）］。チェックは行とは別のボタン */
+  .item { display: grid; grid-template-columns: 48px minmax(0, 1fr); align-items: stretch; transition: background-color var(--dur-fade) var(--ease-out); }
+  .picked { background: var(--color-primary-wash); }
+  .pick { display: grid; place-items: center; min-width: 48px; min-height: 48px; border-radius: var(--radius-control); touch-action: manipulation; }
+  .box {
+    display: grid; place-items: center; width: 26px; height: 26px; border-radius: 8px;
+    border: var(--border) solid var(--color-line-strong); background: var(--color-bg); color: transparent;
+    font-size: var(--fs-small); font-weight: var(--fw-bold); line-height: 1;
+    transition: background-color var(--dur-fade) var(--ease-out), border-color var(--dur-fade) var(--ease-out);
+  }
+  .box svg { width: 16px; height: 16px; }
+  @media (hover: hover) { .pick:hover .box { border-color: var(--color-primary); color: var(--color-primary-text); } }
+  .pick[aria-pressed="true"] .box { background: var(--color-primary); border-color: var(--color-primary); color: var(--color-on-primary); }
+  .pickOff .box { opacity: 0.35; }
+  .pick:active .box { transform: scale(0.92); }
+  .list > li + li { box-shadow: 0 -1px 0 var(--color-line); }
   .row {
     display: grid; grid-template-columns: 56px minmax(0, 1fr) auto; gap: var(--space-3); align-items: center;
-    min-height: 72px; padding: var(--space-2) var(--space-1);
+    min-height: 72px; padding: var(--space-2) var(--space-1) var(--space-2) 0;
     color: inherit; text-decoration: none; border-radius: var(--radius-control);
     transition: background-color var(--dur-fade) var(--ease-out);
     touch-action: manipulation;
@@ -102,7 +140,8 @@
 
   /* PC：列をそろえた表に（写真｜商品名・説明｜価格｜›） */
   @media (min-width: 960px) {
-    .row { grid-template-columns: 64px minmax(0, 1fr) 140px 20px; padding: var(--space-2) var(--space-3); gap: var(--space-4); }
+    .row { grid-template-columns: 64px minmax(0, 1fr) 140px 20px; padding: var(--space-2) var(--space-3) var(--space-2) var(--space-1); gap: var(--space-4); }
+    .item { grid-template-columns: 56px minmax(0, 1fr); }
     .row > span:first-child { width: 64px; }
     .name { font-size: var(--fs-body); }
     .short { font-size: var(--fs-small); }

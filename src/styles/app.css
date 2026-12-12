@@ -12,3 +12,8 @@
   .page-wide { width: 100%; max-width: var(--wide-max); margin: 0 auto; padding: var(--space-6) var(--space-4) var(--space-12); }
   .sec-label { font-size: var(--fs-small); font-weight: var(--fw-bold); color: var(--color-text-muted); line-height: 1.5; }
 }
+@layer components {
+  /* 表の下に縦に並べるボタン（PCは横並び） */
+  .stack-actions { display: grid; gap: var(--space-3); }
+  @media (min-width: 720px) { .stack-actions { grid-template-columns: repeat(auto-fit, minmax(0, 1fr)); } }
+}

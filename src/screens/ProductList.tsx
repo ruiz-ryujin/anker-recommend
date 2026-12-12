@@ -1,8 +1,8 @@
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
-import { ChevronRight, Info, Search, SearchX, X } from 'lucide-react';
+import { Check, ChevronRight, Columns3, Info, Search, SearchX, X } from 'lucide-react';
 import type { Catalog, Product } from '../logic/types.ts';
 import { yen } from '../logic/engine.ts';
-import { countByCat, filterSort, groupList, LIST_SORTS, type ListState } from '../logic/list.ts';
+import { cleanPick, countByCat, filterSort, groupList, LIST_SORTS, pickBlock, pickCat, PICK_MAX, PICK_MIN, togglePick, type ListState } from '../logic/list.ts';
 import { go, href } from '../lib/route.ts';
 import { TopBar } from '../components/TopBar.tsx';
 import { ProductPhoto } from '../components/ProductPhoto.tsx';
@@ -17,7 +17,10 @@ const SCROLL_KEY = 'navi:list-scroll';
  * 絞り込み・並び・検索語は URL に持つ（詳細から「戻る」で同じ一覧・同じ位置に戻る）。
  */
 export function ProductList({ data, initial }: { data: Catalog; initial: ListState }) {
-  const [st, setSt] = useState<ListState>(initial);
+  const [st, setSt] = useState<ListState>(() => ({ ...initial, pick: cleanPick(data, initial.pick) }));
+  const [notice, setNotice] = useState('');
+  /** 1つ目を選んで一覧をそのカテゴリにしぼった時、選んだ行が指の下から動かないように位置を合わせる */
+  const keepRow = useRef<{ id: string; top: number } | null>(null);
   const items = useMemo(() => filterSort(data, st), [data, st]);
   const groups = useMemo(() => groupList(data, st, items), [data, st, items]);
   const counts = useMemo(() => countByCat(data, st.q), [data, st.q]);
@@ -43,6 +46,29 @@ export function ProductList({ data, initial }: { data: Catalog; initial: ListSta
   }, []);
 
   const set = (patch: Partial<ListState>) => setSt((v) => ({ ...v, ...patch }));
+  const pc = pickCat(data, st.pick);
+  const pickCatName = pc ? catById.get(pc)?.name : undefined;
+  const onPick = (p: Product) => {
+    const r = togglePick(data, st.pick, p);
+    if (r.blocked === 'cat') { setNotice(`${catById.get(p.cat)?.name}は選べません。比べられるのは${pickCatName}どうしです（「解除」で選び直せます）`); return; }
+    if (r.blocked === 'max') { setNotice(`比べられるのは${PICK_MAX}つまでです。どれかを外してから選んでください`); return; }
+    // 1つ目を選んだら、一覧をそのカテゴリにしぼる（2つ目をすぐ探せる。ほかのカテゴリはどうせ選べない）
+    const narrow = st.pick.length === 0 && r.pick.length === 1 && !st.cat;
+    if (narrow) {
+      const el = document.querySelector<HTMLElement>(`[data-pid="${p.id}"]`);
+      if (el) keepRow.current = { id: p.id, top: el.getBoundingClientRect().top };
+    }
+    setNotice(narrow ? `一覧を${catById.get(p.cat)?.name}にしぼりました` : '');
+    set(narrow ? { pick: r.pick, cat: p.cat } : { pick: r.pick });
+  };
+  useLayoutEffect(() => {
+    const k = keepRow.current;
+    if (!k) return;
+    keepRow.current = null;
+    const el = document.querySelector<HTMLElement>(`[data-pid="${k.id}"]`);
+    if (el) window.scrollBy(0, el.getBoundingClientRect().top - k.top);
+  }, [st.cat]);
+  const compare = () => { remember(); go({ name: 'lc', list: st }); };
   const remember = () => {
     try { sessionStorage.setItem(SCROLL_KEY, JSON.stringify({ h: href({ name: 'list', list: st }), y: window.scrollY })); } catch { /* 無視 */ }
   };
@@ -50,8 +76,15 @@ export function ProductList({ data, initial }: { data: Catalog; initial: ListSta
   const grouped = st.sort === 'cat';
   const curCat = st.cat ? catById.get(st.cat) : undefined;
 
-  const row = (p: Product) => (
-    <li key={p.id}>
+  const row = (p: Product) => {
+    const n = st.pick.indexOf(p.id) + 1;
+    const block = pickBlock(data, st.pick, p);
+    return (
+    <li key={p.id} data-pid={p.id} className={[s.item, n ? s.picked : ''].join(' ')}>
+      <button type="button" className={[s.pick, block ? s.pickOff : ''].join(' ')} aria-pressed={n > 0} aria-disabled={block ? true : undefined}
+        aria-label={`比べる：${p.name}`} onClick={() => onPick(p)}>
+        <span className={s.box} aria-hidden="true">{n ? <span className="num">{n}</span> : <Check />}</span>
+      </button>
       <a className={s.row} href={href({ name: 'item', id: p.id, list: st })} onClick={remember}>
         <ProductPhoto src={p.img ?? undefined} alt="" size="sm" />
         <span className={s.body}>
@@ -71,12 +104,13 @@ export function ProductList({ data, initial }: { data: Catalog; initial: ListSta
         <ChevronRight className={s.chev} aria-hidden="true" />
       </a>
     </li>
-  );
+    );
+  };
 
   return (
     <>
       <TopBar title="商品一覧" onBack={() => go({ name: 'home' })} onHome={() => go({ name: 'home' })} />
-      <main className={['page-wide', s.page].join(' ')}>
+      <main className={['page-wide', s.page, st.pick.length ? s.hasTray : ''].join(' ')}>
         <div className={s.controls}>
           <div className={s.searchRow}>
             <label className={s.search}>
@@ -125,6 +159,7 @@ export function ProductList({ data, initial }: { data: Catalog; initial: ListSta
           </section>
         ) : (
           <>
+            <p className={s.hint}><Check aria-hidden="true" className={s.hintIcon} />左の□で{PICK_MIN}〜{PICK_MAX}個選ぶと、良い点・気になる点・スペックを並べて比べられます（同じカテゴリどうし）。</p>
             {!grouped && <p className={s.hint}>{st.sort === 'asc' ? '安い順' : '高い順'}の時は、価格帯で区切っています。カテゴリごとに見るなら「カテゴリ順」へ。</p>}
             {groups.map((g) => (
               <section key={g.key} className={s.group} aria-labelledby={`g-${g.key}`}>
@@ -154,6 +189,21 @@ export function ProductList({ data, initial }: { data: Catalog; initial: ListSta
           </details>
         </footer>
       </main>
+
+      {st.pick.length > 0 && (
+        <div className={s.tray} role="region" aria-label="比べる商品">
+          <div className={s.trayInner}>
+            <div className={s.trayInfo}>
+              <p className={s.trayTitle}><span className="num">{st.pick.length}</span>/{PICK_MAX} 選択中<span className={s.trayCat}>（{pickCatName}どうし）</span></p>
+              <p className={s.trayMsg} aria-live="polite">{notice || (st.pick.length < PICK_MIN ? 'もう1つ選ぶと比べられます' : '「比べる」で表にします')}</p>
+            </div>
+            <Button variant="ghost" size="md" icon={<X />} className={s.trayClear} onClick={() => { setNotice(''); set({ pick: [] }); }}>解除</Button>
+            <Button size="md" icon={<Columns3 />} className={s.trayGo} disabled={st.pick.length < PICK_MIN} onClick={compare}>
+              {st.pick.length < PICK_MIN ? '比べる' : `${st.pick.length}件を比べる`}
+            </Button>
+          </div>
+        </div>
+      )}
     </>
   );
 }

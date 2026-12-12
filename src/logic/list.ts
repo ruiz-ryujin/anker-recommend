@@ -10,8 +10,9 @@ export const LIST_SORTS: { id: ListSort; label: string }[] = [
   { id: 'asc', label: '安い順' },
   { id: 'desc', label: '高い順' },
 ];
-export interface ListState { cat: string; sort: ListSort; q: string }
-export const LIST_DEFAULT: ListState = { cat: '', sort: 'cat', q: '' };
+/** pick：比べるために選んだ商品 id（選んだ順。2026-12-12 本人指示「商品選択して比べる機能」） */
+export interface ListState { cat: string; sort: ListSort; q: string; pick: string[] }
+export const LIST_DEFAULT: ListState = { cat: '', sort: 'cat', q: '', pick: [] };
 
 export function isSort(x: string | null | undefined): x is ListSort {
   return x === 'cat' || x === 'asc' || x === 'desc';
@@ -95,4 +96,48 @@ export function groupList(data: Catalog, st: ListState, items: Product[] = filte
     else out.push({ kind: 'band', key: `band-${b}`, label: PRICE_BANDS[b].label, items: [p] });
   }
   return out;
+}
+
+/**
+ * 一覧から選んで比べる（2026-12-12 本人指示「これとこれは何が違うの？って時に使える」）。
+ *   ・2〜4個まで（比較表は商品が列。スマホで横スクロールして読めるのは4列まで＝おすすめ結果の最大件数と同じ）
+ *   ・同じカテゴリどうしだけ。スペックの行（出力・容量・再生時間…）はカテゴリごとに違い、比較表は
+ *     同じ行を横に並べて「いちばん良い値」に印を付ける作りなので、カテゴリをまたぐと行がそろわず表が壊れる
+ */
+export const PICK_MAX = 4;
+export const PICK_MIN = 2;
+
+/** URL から来た選択を正す：存在する商品だけ・重複なし・最初の商品と同じカテゴリだけ・4個まで */
+export function cleanPick(data: Catalog, ids: string[]): string[] {
+  const byId = new Map(data.products.map((p) => [p.id, p]));
+  const out: string[] = [];
+  let cat: string | undefined;
+  for (const id of ids) {
+    const p = byId.get(id);
+    if (!p || out.includes(id) || out.length >= PICK_MAX) continue;
+    cat ??= p.cat;
+    if (p.cat === cat) out.push(id);
+  }
+  return out;
+}
+
+/** 選択中のカテゴリ（未選択なら undefined） */
+export function pickCat(data: Catalog, pick: string[]): string | undefined {
+  return pick.length ? data.products.find((p) => p.id === pick[0])?.cat : undefined;
+}
+
+export type PickBlock = 'cat' | 'max';
+/** この商品を今選べないなら、その理由（選択済みの商品は外せるので常に null） */
+export function pickBlock(data: Catalog, pick: string[], p: Product): PickBlock | null {
+  if (pick.includes(p.id)) return null;
+  if (pick.length && pickCat(data, pick) !== p.cat) return 'cat';
+  if (pick.length >= PICK_MAX) return 'max';
+  return null;
+}
+
+/** 選ぶ／外す。選べない時は pick をそのまま返し、理由を付ける */
+export function togglePick(data: Catalog, pick: string[], p: Product): { pick: string[]; blocked: PickBlock | null } {
+  if (pick.includes(p.id)) return { pick: pick.filter((x) => x !== p.id), blocked: null };
+  const blocked = pickBlock(data, pick, p);
+  return blocked ? { pick, blocked } : { pick: [...pick, p.id], blocked: null };
 }

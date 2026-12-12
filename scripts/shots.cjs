@@ -31,6 +31,11 @@ const SCENES = [
   ['20-item-detail', '#/list/b17?cat=earbuds'],
   ['21-list-desc-all', '#/list?sort=desc'],
   ['22-list-earbuds-cat', '#/list?cat=earbuds'],
+  ['23-list-pick1', '#/list?cat=charger&pick=a03'],
+  ['24-list-pick2', '#/list?cat=earbuds&pick=b17,b14'],
+  ['25-list-compare2', '#/list/compare?cat=earbuds&pick=b17,b14'],
+  ['26-list-compare4', '#/list/compare?cat=charger&pick=a03,a11,a04,a16'],
+  ['27-list-pick-all', '#/list?pick=b17,b14'],
 ];
 
 (async () => {
@@ -54,7 +59,10 @@ const SCENES = [
           await Promise.all(imgs.map((i) => (i.complete ? i.decode().catch(() => {}) : new Promise((r) => { i.onload = i.onerror = r; }))));
         });
         await page.waitForTimeout(600);
-        await page.screenshot({ path: path.join(OUT, `${name}-${tag}.png`), fullPage: true });
+        // 全商品の一覧はスマホ（2倍）だと画像の上限 32767px を超えるので、上から切って撮る
+        const fullH = await page.evaluate(() => document.documentElement.scrollHeight);
+        const opt = fullH * dsf > 32000 ? { clip: { x: 0, y: 0, width: w, height: Math.floor(32000 / dsf) }, fullPage: true } : { fullPage: true };
+        await page.screenshot({ path: path.join(OUT, `${name}-${tag}.png`), ...opt });
         if (tag === 'm') {
           await page.addScriptTag({ content: AXE });
           const res = await page.evaluate(async () => {

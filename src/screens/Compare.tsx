@@ -38,9 +38,9 @@ export function Compare({ cat, answers, ids, data, onBack, title, after }: {
     <>
       <TopBar title={title ?? (single ? '良い点・気になる点' : `${items.length}件を比べる`)} onBack={back} onHome={() => go({ name: 'home' })} />
       <main className={['page-wide', s.page].join(' ')}>
-        {!single && <p className={s.legend}><Trophy aria-hidden="true" />＝比べた中でいちばん良い値。横にスクロールできます。</p>}
+        {!single && <p className={s.legend}><Trophy aria-hidden="true" />＝比べた中でいちばん良い値。{items.length > 2 ? '横にスクロールできます。' : ''}</p>}
         <div className={s.scroller} role="region" aria-label="比較表" tabIndex={0}>
-          <table className={[s.table, single ? s.single : ''].join(' ')}>
+          <table className={[s.table, single ? s.single : '', items.length === 2 ? s.two : ''].join(' ')}>
             <thead>
               <tr>
                 <th scope="col" className={s.corner}><span className="visually-hidden">項目</span></th>

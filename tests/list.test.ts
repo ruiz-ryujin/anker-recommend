@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { readFileSync } from 'node:fs';
 import type { Catalog } from '../src/logic/types.ts';
-import { bandOf, countByCat, filterSort, groupList, LIST_DEFAULT, LIST_SORTS, matches, norm, PRICE_BANDS, type ListState } from '../src/logic/list.ts';
+import { bandOf, cleanPick, pickBlock, pickCat, PICK_MAX, togglePick, countByCat, filterSort, groupList, LIST_DEFAULT, LIST_SORTS, matches, norm, PRICE_BANDS, type ListState } from '../src/logic/list.ts';
 import { href, parse } from '../src/lib/route.ts';
 import { LOGIC } from '../src/logic/categories.ts';
 
@@ -23,7 +23,7 @@ describe('商品一覧', () => {
   it('カテゴリで絞ると、そのカテゴリの全商品（ホームの件数と同じ）だけが出る', () => {
     for (const c of catalog.cats) {
       for (const { id: sort } of LIST_SORTS) {
-        const r = filterSort(catalog, { cat: c.id, sort, q: '' });
+        const r = filterSort(catalog, { cat: c.id, sort, q: '', pick: [] });
         expect(r.length, c.id).toBe(c.count);
         expect(r.every((p) => p.cat === c.id)).toBe(true);
       }
@@ -77,7 +77,7 @@ describe('商品一覧', () => {
     for (const cat of ['', ...catalog.cats.map((c) => c.id)]) {
       for (const { id: sort } of LIST_SORTS) {
         for (const q of ['', 'anker', 'zzz']) {
-          const st: ListState = { cat, sort, q };
+          const st: ListState = { cat, sort, q, pick: [] };
           const r = filterSort(catalog, st);
           if (r.length === 0) {
             const total = Object.values(countByCat(catalog, q)).reduce((a, b) => a + b, 0);
@@ -92,7 +92,7 @@ describe('商品一覧', () => {
 
 describe('URL（一覧・詳細）', () => {
   it('一覧の状態は URL を行き来しても同じ', () => {
-    const cases: ListState[] = [LIST_DEFAULT, { cat: 'charger', sort: 'asc', q: '' }, { cat: '', sort: 'desc', q: 'Anker 737 ＆?#' }];
+    const cases: ListState[] = [LIST_DEFAULT, { cat: 'charger', sort: 'asc', q: '', pick: [] }, { cat: '', sort: 'desc', q: 'Anker 737 ＆?#', pick: ['a03', 'a11'] }];
     for (const l of cases) {
       expect(parse(href({ name: 'list', list: l }))).toEqual({ name: 'list', list: l });
       expect(parse(href({ name: 'item', id: 'a05', list: l }))).toEqual({ name: 'item', id: 'a05', list: l });
@@ -111,7 +111,7 @@ describe('一覧の見出し（塊）', () => {
   const QS = ['', 'anker', 'soundcore', '100w', 'ケーブル', 'zzz'];
   const allStates = (): ListState[] => {
     const out: ListState[] = [];
-    for (const cat of ['', ...catalog.cats.map((c) => c.id)]) for (const { id: sort } of LIST_SORTS) for (const q of QS) out.push({ cat, sort, q });
+    for (const cat of ['', ...catalog.cats.map((c) => c.id)]) for (const { id: sort } of LIST_SORTS) for (const q of QS) out.push({ cat, sort, q, pick: [] });
     return out;
   };
   it('全カテゴリ×全並び×検索語：塊をつなげると一覧の並びと完全に同じ（抜け・重複・順番の入れ替わりなし）', () => {
@@ -139,7 +139,7 @@ describe('一覧の見出し（塊）', () => {
     expect(gs.length).toBe(catalog.cats.length);
     for (const g of gs) if (g.kind === 'cat') expect(g.items.length, g.cat.id).toBe(g.cat.count);
     // 1カテゴリに絞った時も、そのカテゴリの見出しが1つ出る
-    expect(groupList(catalog, { cat: 'earbuds', sort: 'cat', q: '' }).map((g) => g.key)).toEqual(['cat-earbuds']);
+    expect(groupList(catalog, { cat: 'earbuds', sort: 'cat', q: '', pick: [] }).map((g) => g.key)).toEqual(['cat-earbuds']);
   });
   it('安い順・高い順は価格帯の見出しで区切る（全体の価格の並びは崩さない）', () => {
     for (const st of allStates().filter((x) => x.sort !== 'cat')) {
@@ -156,5 +156,54 @@ describe('一覧の見出し（塊）', () => {
   });
   it('価格帯の境目', () => {
     expect([0, 4999, 5000, 9999, 10000, 19999, 20000, 49999, 50000, 449900].map(bandOf)).toEqual([0, 0, 1, 1, 2, 2, 3, 3, 4, 4]);
+  });
+});
+
+describe('一覧から選んで比べる（2026-12-12）', () => {
+  const byId = new Map(P.map((p) => [p.id, p]));
+  const inCat = (c: string) => P.filter((p) => p.cat === c);
+  it('同じカテゴリなら4つまで選べて、5つ目は「max」で止まる', () => {
+    for (const c of catalog.cats) {
+      let pick: string[] = [];
+      for (const p of inCat(c.id)) {
+        const r = togglePick(catalog, pick, p);
+        if (pick.length < PICK_MAX) { expect(r.blocked).toBeNull(); expect(r.pick).toEqual([...pick, p.id]); }
+        else { expect(r.blocked).toBe('max'); expect(r.pick).toBe(pick); }
+        pick = r.pick;
+      }
+      expect(pick.length).toBe(Math.min(PICK_MAX, c.count));
+      expect(pickCat(catalog, pick)).toBe(c.id);
+    }
+  });
+  it('ほかのカテゴリの商品は「cat」で止まり、選択は変わらない。選んだ物はいつでも外せる', () => {
+    const a = inCat('charger')[0], b = inCat('earbuds')[0];
+    const r = togglePick(catalog, [a.id], b);
+    expect(r).toEqual({ pick: [a.id], blocked: 'cat' });
+    expect(pickBlock(catalog, [a.id], b)).toBe('cat');
+    const full = inCat('charger').slice(0, PICK_MAX).map((p) => p.id);
+    expect(togglePick(catalog, full, byId.get(full[1])!)).toEqual({ pick: full.filter((x) => x !== full[1]), blocked: null });
+    expect(togglePick(catalog, [], b)).toEqual({ pick: [b.id], blocked: null });
+  });
+  it('URLの選択を正す：無い商品・重複・別カテゴリ・5つ目以降は落とす', () => {
+    const ch = inCat('charger').map((p) => p.id);
+    const eb = inCat('earbuds')[0].id;
+    expect(cleanPick(catalog, ['zzz', ch[0], eb, ch[0], ch[1], ch[2], ch[3], ch[4]])).toEqual(ch.slice(0, 4));
+    expect(cleanPick(catalog, [eb, ch[0]])).toEqual([eb]);
+    expect(cleanPick(catalog, [])).toEqual([]);
+  });
+  it('同じカテゴリの商品は、スペックの行がそろっている（比較表が崩れない＝同カテゴリに限る根拠）', () => {
+    for (const c of catalog.cats) {
+      const keys = new Set(inCat(c.id).map((p) => p.rows.map((r) => r.k).join('|')));
+      expect(keys.size, c.id).toBe(1);
+    }
+    // カテゴリが違うと行がそろわない（だから混ぜない）
+    expect(inCat('charger')[0].rows.map((r) => r.k)).not.toEqual(inCat('earbuds')[0].rows.map((r) => r.k));
+  });
+  it('比較の URL（#/list/compare）：選択と一覧の状態が行き来で消えない', () => {
+    const l: ListState = { cat: 'charger', sort: 'asc', q: 'nano', pick: ['a03', 'a11'] };
+    expect(href({ name: 'lc', list: l })).toBe('#/list/compare?cat=charger&sort=asc&q=nano&pick=a03%2Ca11');
+    expect(parse(href({ name: 'lc', list: l }))).toEqual({ name: 'lc', list: l });
+    expect(parse(href({ name: 'list', list: l }))).toEqual({ name: 'list', list: l });
+    expect(parse('#/list?pick=a03,,a11')).toMatchObject({ list: { pick: ['a03', 'a11'] } });
   });
 });
